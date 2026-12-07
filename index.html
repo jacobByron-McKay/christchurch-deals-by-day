@@ -538,7 +538,7 @@
 
 <!-- Info banner -->
 <div class="text-xs text-center py-1.5 px-4" style="background:#e6f2f4;border-bottom:1px solid #b9dcc7;color:#0d5c6b;">
-  413 deals across 145 venues &middot; What's on in Ōtautahi &mdash; the Central City, Riccarton, Addington &amp; greater Christchurch &middot; Updated August 2026
+  413 deals across 145 venues &middot; What's on in Ōtautahi &mdash; the Central City, Riccarton, Addington &amp; greater Christchurch &middot; Updated December 2026
 </div>
 
 <!-- Header -->
@@ -1785,7 +1785,13 @@ function refreshWoapCardPhotos(slug) {
 // ---------- UTILS ----------
 function formatTime(t) {
   if (!t) return "";
-  const [h, m] = t.split(":").map(Number);
+  // Accepts "17:00" and the looser values that slipped into the data ("5pm", "5.30pm", "5:30 pm").
+  const tm = String(t).trim().toLowerCase().match(/^(\d{1,2})(?:[:.](\d{2}))?\s*(am|pm)?/);
+  if (!tm) return String(t);
+  let h = Number(tm[1]);
+  const m = tm[2] ? Number(tm[2]) : 0;
+  if (tm[3] === "pm" && h < 12) h += 12;
+  if (tm[3] === "am" && h === 12) h = 0;
   const period = h >= 12 ? "pm" : "am";
   const h12 = h % 12 === 0 ? 12 : h % 12;
   return m === 0 ? `${h12}${period}` : `${h12}:${String(m).padStart(2,"0")}${period}`;
@@ -3007,6 +3013,7 @@ loadData().then(() => {
 // visitor opens the panel, and re-lights whenever a newer id appears. tag: "New" | "Added" | "Update".
 (function(){
   var SITE_UPDATES = [
+    { id:"2026-12-08-summer-events", date:"2026-12-08", tag:"Update", text:"What's on has had a big top up. 140 events added from now to the end of February, including the World Buskers Festival, Electric Avenue, Christmas markets, New Year's Eve and weekly quiz, karaoke and live music nights, all sorted by day and suburb." },
     { id:"2026-08-17-showfilter", date:"2026-08-17", tag:"New", text:"New Show row at the top of the filters. Tap Events only to see just the events and activities on a day, or Food only and Drinks only to skip straight to the eating and drinking. Suggested by a reader on Facebook, and it works the same way on every one of our city sites." },
     { id:"2026-07-25-launch", date:"2026-07-25", tag:"New", text:"Kia ora Ōtautahi — Christchurch Deals by Day is live. Weekly deals, happy hours, quiz nights and events across the Central City, Riccarton, Addington, Sydenham, the coastal east and the outer towns. Browse the whole week, filter by suburb, add stops to a plan, and follow us on Facebook so you never miss what's on." }
   ];
