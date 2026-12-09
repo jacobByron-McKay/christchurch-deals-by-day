@@ -2513,5 +2513,462 @@
     ],
     "recurrence": "weekly",
     "runs_from": "2027-02-03"
+  },
+  {
+    "venue": "Rangiora RSA Club and Spitfire Restaurant",
+    "suburb": "Rangiora",
+    "address": "82 Victoria Street, Rangiora 7400",
+    "date": "2027-01-20",
+    "title": "Free Quiz Night at the Rangiora RSA",
+    "desc": "Free quiz night from 7pm, teams of up to 6. Register your team at the bar.",
+    "start": "19:00",
+    "end": null,
+    "category": "entertainment",
+    "annual": false,
+    "source_url": "https://rangiorarsa.nz/whats-on.html",
+    "source_quote": "Free Quiz Night Join us for a fun night Wednesday 20th January 2027, 7pm. Free entry, max of 6 per team. Register your team now at the bar.",
+    "verified_date": "2026-12-08",
+    "confidence": "high"
+  },
+  {
+    "venue": "A Rolling Stone",
+    "suburb": "Sydenham",
+    "address": "579 Colombo Street, Sydenham, Christchurch 8023",
+    "date": null,
+    "title": "Believe It or Not Quiz at A Rolling Stone",
+    "desc": "Weekly Believe It or Not quiz on Mondays at 7pm. Free entry, all welcome including dogs. Phone 03 377 4787 to book a table.",
+    "start": "19:00",
+    "end": null,
+    "category": "entertainment",
+    "annual": false,
+    "source_url": "https://www.arollingstone.co.nz/gig-guide",
+    "source_quote": "Monday 7th December, 7pm - Believe It or Not Quiz, phone 03-377-4787 for table bookings, all welcome including doggos, free;",
+    "verified_date": "2026-12-08",
+    "confidence": "high",
+    "days": [
+      "Monday"
+    ],
+    "recurrence": "weekly"
+  },
+  {
+    "venue": "Avonhead Tavern",
+    "suburb": "Ilam",
+    "address": "120 Withells Road, Avonhead, Christchurch 8042",
+    "date": null,
+    "title": "Quiz Night at Avonhead Tavern",
+    "desc": "Weekly Monday quiz night from 7pm, on the same night as $10 starters.",
+    "start": "19:00",
+    "end": null,
+    "category": "entertainment",
+    "annual": false,
+    "source_url": "https://www.avonheadtavern.co.nz/avonhead/whats-on/",
+    "source_quote": "Monday $10 Starters (Excludes Creamy Garlic Prawns). QUIZ NIGHT from 7pm",
+    "verified_date": "2026-12-08",
+    "confidence": "high",
+    "days": [
+      "Monday"
+    ],
+    "recurrence": "weekly"
+  },
+  {
+    "venue": "Carlton Bar & Steakhouse",
+    "suburb": "Merivale",
+    "address": "1 Papanui Road, Merivale, Christchurch 8014",
+    "date": null,
+    "title": "The Great Carlton Quiz",
+    "desc": "Weekly quiz every Tuesday at 7pm sharp, run with Believe It or Not trivia. Prizes on the night.",
+    "start": "19:00",
+    "end": null,
+    "category": "entertainment",
+    "annual": false,
+    "source_url": "https://carltonbar.co.nz/events/the-great-carlton-quiz/",
+    "source_quote": "The Great Carlton Quiz Every Tuesday at 7PM ... Every Tuesday night at 7pm sharp, in conjunction with Believe It or Not trivia.",
+    "verified_date": "2026-12-08",
+    "confidence": "high",
+    "days": [
+      "Tuesday"
+    ],
+    "recurrence": "weekly"
+  },
+  {
+    "venue": "Coasters Tavern",
+    "suburb": "Papanui",
+    "address": "1 Daniels Road, Redwood, Christchurch 8051",
+    "date": null,
+    "title": "Trivia Night at Coasters",
+    "desc": "Weekly Wednesday trivia from 7pm with $150 in prizes. Meat raffle at 5:30pm the same night.",
+    "start": "19:00",
+    "end": null,
+    "category": "entertainment",
+    "annual": false,
+    "source_url": "https://coasterstavern.co.nz/events/trivia-night/",
+    "source_quote": "Trivia Night Every Wednesday ... Get ready to put your knowledge to the test with trivia starting at 7:00pm, with $150 in prizes up for grabs.",
+    "verified_date": "2026-12-08",
+    "confidence": "high",
+    "days": [
+      "Wednesday"
+    ],
+    "recurrence": "weekly"
+  },
+  {
+    "venue": "Crazy Horse Hammersley",
+    "suburb": "St Albans",
+    "address": "8 Shirley Road, Shirley, Christchurch 8013",
+    "date": null,
+    "title": "Quiz Wednesday at Crazy Horse",
+    "desc": "Weekly Wednesday quiz night from 6:30pm. Reserve a table on the venue site.",
+    "start": "18:30",
+    "end": null,
+    "category": "entertainment",
+    "annual": false,
+    "source_url": "https://crazyhorse.nz/events",
+    "source_quote": "QUIZ WEDNESDAY CRAZY HORSE 6:30pm: Latest Christchurch Quiz Night! ... 9th December 2026",
+    "verified_date": "2026-12-08",
+    "confidence": "high",
+    "days": [
+      "Wednesday"
+    ],
+    "recurrence": "weekly"
+  },
+  {
+    "venue": "Fat Eddie's",
+    "suburb": "Christchurch CBD",
+    "address": "Level 1/76 Hereford Street, Christchurch Central City, Christchurch 8011",
+    "date": null,
+    "title": "Quiz Night at Fat Eddie's",
+    "desc": "Weekly quiz night every Tuesday from 7pm. Book a quiz table online. Not on public holidays.",
+    "start": "19:00",
+    "end": null,
+    "category": "entertainment",
+    "annual": false,
+    "source_url": "https://fateddiesbar.co.nz/events/quiz-night/",
+    "source_quote": "QUIZ NIGHT Every Tuesday ... Quiz Night kicks off every Tuesday from 7pm. ... Please be aware that this offer is unavailable on public holidays.",
+    "verified_date": "2026-12-08",
+    "confidence": "high",
+    "days": [
+      "Tuesday"
+    ],
+    "recurrence": "weekly"
+  },
+  {
+    "venue": "Fox & Ferret The Palms",
+    "suburb": "St Albans",
+    "address": "Palms Shopping Centre, 1 New Brighton Road, Shirley, Christchurch 8061",
+    "date": null,
+    "title": "Quiz Night at Fox & Ferret",
+    "desc": "Weekly Tuesday pub quiz, book for 6:30pm, kicks off at 7pm sharp, with prizes and jackpots. R18 venue. Summer break: final quiz of 2026 is Tuesday 15 December, back Tuesday 12 January 2027.",
+    "start": "19:00",
+    "end": null,
+    "category": "entertainment",
+    "annual": false,
+    "source_url": "https://www.foxandferret.co.nz/quiz",
+    "source_quote": "Every Tuesday night from 7pm at Fox & Ferret the Palms. ... Final quiz of the year is Tuesday, December 15. We'll return on Tuesday, January 12.",
+    "verified_date": "2026-12-08",
+    "confidence": "high",
+    "days": [
+      "Tuesday"
+    ],
+    "recurrence": "weekly"
+  },
+  {
+    "venue": "Monteith's Rangiora",
+    "suburb": "Rangiora",
+    "address": "75 Victoria Street, Rangiora 7400",
+    "date": null,
+    "title": "Free Public Quiz Night at Monteith's",
+    "desc": "Weekly free public quiz every Tuesday, starting sharp at 6:30pm. Pizza and a pint for $30 from 4pm the same night. Table bookings recommended.",
+    "start": "18:30",
+    "end": null,
+    "category": "entertainment",
+    "annual": false,
+    "source_url": "https://www.monteithsrangiora.com/weekly-deals-events",
+    "source_quote": "Tuesday Special: Free Public Quiz Night & Pizza and Pint for $30 ... Quiz starts sharp at 6:30 PM.",
+    "verified_date": "2026-12-08",
+    "confidence": "high",
+    "days": [
+      "Tuesday"
+    ],
+    "recurrence": "weekly"
+  },
+  {
+    "venue": "Muy Muy",
+    "suburb": "Christchurch CBD",
+    "address": "44 Welles Street, Christchurch Central City",
+    "date": null,
+    "title": "Themed Quiz Night at Muy Muy",
+    "desc": "Weekly themed quiz every Wednesday from 6:30pm. Free entry, group booking essential.",
+    "start": "18:30",
+    "end": null,
+    "category": "entertainment",
+    "annual": false,
+    "source_url": "https://www.muymuy.co.nz/events",
+    "source_quote": "Themed Quiz Night Every Wednesday from 6.30pm Join us every week for our themed quiz night",
+    "verified_date": "2026-12-08",
+    "confidence": "high",
+    "days": [
+      "Wednesday"
+    ],
+    "recurrence": "weekly"
+  },
+  {
+    "venue": "No.4 on Mansfield",
+    "suburb": "St Albans",
+    "address": "4 Mansfield Ave, St Albans, Christchurch 8014",
+    "date": null,
+    "title": "Quiz Night at No. 4 Bar",
+    "desc": "Weekly Monday quiz night from 6:30pm.",
+    "start": "18:30",
+    "end": null,
+    "category": "entertainment",
+    "annual": false,
+    "source_url": "https://no4bar.co.nz/whats-on/",
+    "source_quote": "Monday Quiz Night from 6.30pm",
+    "verified_date": "2026-12-08",
+    "confidence": "high",
+    "days": [
+      "Monday"
+    ],
+    "recurrence": "weekly"
+  },
+  {
+    "venue": "Papanui Club",
+    "suburb": "Papanui",
+    "address": "310 Sawyers Arms Road, Bishopdale, Christchurch 8053",
+    "date": null,
+    "title": "Quiz Night at the Papanui Club",
+    "desc": "Weekly Tuesday quiz night at 7pm. Free to enter a team, with prizes randomly drawn for vouchers and goods.",
+    "start": "19:00",
+    "end": null,
+    "category": "entertainment",
+    "annual": false,
+    "source_url": "https://papanuiclub.co.nz/",
+    "source_quote": "Tuesday Quiz Night - 7pm Christchurch's most popular weekly Quiz Night! Prizes randomly drawn for vouchers and goods. Start a team and enter for free.",
+    "verified_date": "2026-12-08",
+    "confidence": "high",
+    "days": [
+      "Tuesday"
+    ],
+    "recurrence": "weekly"
+  },
+  {
+    "venue": "Pegasus Arms",
+    "suburb": "Christchurch CBD",
+    "address": "14 Oxford Terrace, Christchurch Central City, Christchurch 8011",
+    "date": null,
+    "title": "The Pegasus Quiz",
+    "desc": "Long-standing weekly pub quiz every Tuesday from 7pm, with prizes and specials. Book your team in.",
+    "start": "19:00",
+    "end": null,
+    "category": "entertainment",
+    "annual": false,
+    "source_url": "https://pegasusarms.co.nz/what-on",
+    "source_quote": "TUESDAY NIGHTS THE PEGASUS QUIZ A long standing Quiz Night held every Tuesday from 7pm until late! Prizes and Specials.",
+    "verified_date": "2026-12-08",
+    "confidence": "high",
+    "days": [
+      "Tuesday"
+    ],
+    "recurrence": "weekly"
+  },
+  {
+    "venue": "Rowdy Kitchen Bar & Eatery",
+    "suburb": "Parklands",
+    "address": "420 Marshland Road, Marshland, Christchurch 8051",
+    "date": null,
+    "title": "Quiz Night at Rowdy Kitchen",
+    "desc": "Weekly Tuesday quiz night from 7pm to 8:30pm, alongside the daily 4 to 6pm happy hour.",
+    "start": "19:00",
+    "end": "20:30",
+    "category": "entertainment",
+    "annual": false,
+    "source_url": "https://rowdykitchen.co.nz/whats-on/",
+    "source_quote": "Tuesday Quiz night - 7pm - 8:30pm, Daily Happy Hour 4-6pm",
+    "verified_date": "2026-12-08",
+    "confidence": "high",
+    "days": [
+      "Tuesday"
+    ],
+    "recurrence": "weekly"
+  },
+  {
+    "venue": "The Bealey",
+    "suburb": "Christchurch CBD",
+    "address": "263 Bealey Avenue, Christchurch Central City, Christchurch 8013",
+    "date": null,
+    "title": "Monday Night Quiz at The Bealey",
+    "desc": "Weekly Monday quiz at 7pm, free to play. Book a table, it fills up fast. Chips and dip special on the night.",
+    "start": "19:00",
+    "end": null,
+    "category": "entertainment",
+    "annual": false,
+    "source_url": "https://bealeyquarter.co.nz/events/quiz/",
+    "source_quote": "MONDAY NIGHT QUIZ at The Bealey! Every Monday | 7:00PM | Free to Play",
+    "verified_date": "2026-12-08",
+    "confidence": "high",
+    "days": [
+      "Monday"
+    ],
+    "recurrence": "weekly"
+  },
+  {
+    "venue": "The Bog Irish Bar",
+    "suburb": "Christchurch CBD",
+    "address": "50 Victoria Street, Christchurch Central City, Christchurch 8013",
+    "date": null,
+    "title": "Quiz Night at The Bog",
+    "desc": "Weekly quiz night every Thursday from 7pm at the Irish bar on Victoria Street.",
+    "start": "19:00",
+    "end": null,
+    "category": "entertainment",
+    "annual": false,
+    "source_url": "https://thebog.co.nz/events/quiz-night/",
+    "source_quote": "Put your thinking caps on and join us for Quiz Night every Thursday at The Bog! ... The fun kicks off at 7pm.",
+    "verified_date": "2026-12-08",
+    "confidence": "high",
+    "days": [
+      "Thursday"
+    ],
+    "recurrence": "weekly"
+  },
+  {
+    "venue": "The Elmwood Trading Co.",
+    "suburb": "Merivale",
+    "address": "1 Normans Road, Strowan, Christchurch 8052",
+    "date": null,
+    "title": "Trivia Tuesdays at The Elmwood",
+    "desc": "Weekly Tuesday trivia, quiz starts at 6:30pm. $30 pizza and a pint the same night.",
+    "start": "18:30",
+    "end": null,
+    "category": "entertainment",
+    "annual": false,
+    "source_url": "https://theelmwood.co.nz/",
+    "source_quote": "TUES Trivia Tuesdays Pizza and Pint Quiz starts at 6.30pm $30",
+    "verified_date": "2026-12-08",
+    "confidence": "high",
+    "days": [
+      "Tuesday"
+    ],
+    "recurrence": "weekly"
+  },
+  {
+    "venue": "The Fox",
+    "suburb": "Riccarton",
+    "address": "28 Rotherham St, Riccarton, Christchurch",
+    "date": null,
+    "title": "Quiz Night at The Fox",
+    "desc": "Weekly pub quiz every Tuesday from 7pm. Teams of up to 6. Book on 03 348 6677.",
+    "start": "19:00",
+    "end": null,
+    "category": "entertainment",
+    "annual": false,
+    "source_url": "https://www.thefoxriccarton.co.nz/whats-on.html",
+    "source_quote": "QUIZ NIGHT Tuesday's from 7pm We hold a pub quiz every Tuesday night from 7pm at The Fox.",
+    "verified_date": "2026-12-08",
+    "confidence": "high",
+    "days": [
+      "Tuesday"
+    ],
+    "recurrence": "weekly"
+  },
+  {
+    "venue": "The Pedal Pusher Addington",
+    "suburb": "Addington",
+    "address": "286 Lincoln Road, Addington, Christchurch 8024",
+    "date": null,
+    "title": "Quiz Night at The Pedal Pusher",
+    "desc": "Quiz night every Tuesday and Thursday from 7pm, with a $36 quiz special of any burger and any tap beer.",
+    "start": "19:00",
+    "end": null,
+    "category": "entertainment",
+    "annual": false,
+    "source_url": "https://www.pedalpusheraddington.co.nz/whats-on",
+    "source_quote": "Quiz Night Every Tuesday & Thursday from 7:00 PM. Enjoy our $36 Quiz Special featuring any burger and any tap beer while you compete for prizes.",
+    "verified_date": "2026-12-08",
+    "confidence": "high",
+    "days": [
+      "Tuesday",
+      "Thursday"
+    ],
+    "recurrence": "weekly"
+  },
+  {
+    "venue": "The Turf and One Good Horse Parklands",
+    "suburb": "Parklands",
+    "address": "6 Inwoods Road, Parklands, Christchurch 8083",
+    "date": null,
+    "title": "Quiz Night in The Turf",
+    "desc": "Weekly Tuesday quiz night in The Turf bar from 7pm, on the same night as the $30 ribeye steak special.",
+    "start": "19:00",
+    "end": null,
+    "category": "entertainment",
+    "annual": false,
+    "source_url": "https://www.onegoodhorse.co.nz/parklands/whats-on/",
+    "source_quote": "Tuesday $30 Ribeye Steak. QUIZ NIGHT in The Turf from 7pm!",
+    "verified_date": "2026-12-08",
+    "confidence": "high",
+    "days": [
+      "Tuesday"
+    ],
+    "recurrence": "weekly"
+  },
+  {
+    "venue": "Two Thumb Brewing - Redcliffs",
+    "suburb": "Ferrymead / Redcliffs",
+    "address": "101 Main Road, Redcliffs, Christchurch",
+    "date": null,
+    "title": "Quiz Night at Two Thumb Redcliffs",
+    "desc": "Weekly quiz every Wednesday at 7:30pm. Book your team.",
+    "start": "19:30",
+    "end": null,
+    "category": "entertainment",
+    "annual": false,
+    "source_url": "https://www.twothumb.com/redcliffs",
+    "source_quote": "QUIZ NIGHT Quiz every Wednesday night, 7:30PM. Book your team now.",
+    "verified_date": "2026-12-08",
+    "confidence": "high",
+    "days": [
+      "Wednesday"
+    ],
+    "recurrence": "weekly"
+  },
+  {
+    "venue": "Two Thumb Brewing Co. on Manchester",
+    "suburb": "Christchurch CBD",
+    "address": "352 Manchester Street, Christchurch Central City",
+    "date": null,
+    "title": "Quiz Night at Two Thumb on Manchester",
+    "desc": "Weekly quiz every Wednesday at 7pm. Book your team.",
+    "start": "19:00",
+    "end": null,
+    "category": "entertainment",
+    "annual": false,
+    "source_url": "https://www.twothumb.com/manchester",
+    "source_quote": "QUIZ NIGHT Quiz night every Wednesday night, 7PM. Book your team now.",
+    "verified_date": "2026-12-08",
+    "confidence": "high",
+    "days": [
+      "Wednesday"
+    ],
+    "recurrence": "weekly"
+  },
+  {
+    "venue": "Winnie Bagoes Ferrymead",
+    "suburb": "Ferrymead / Redcliffs",
+    "address": "2 Waterman Place, Ferrymead, Christchurch",
+    "date": null,
+    "title": "Gee Quiz at Winnie Bagoes Ferrymead",
+    "desc": "Weekly Gee Quiz every Thursday at 7pm. Questions on history, pop culture and more.",
+    "start": "19:00",
+    "end": null,
+    "category": "entertainment",
+    "annual": false,
+    "source_url": "https://www.winniebagoes.co.nz/whats-on-ferrymead",
+    "source_quote": "QUIZ NIGHT EVERY THURSDAY Every Thursday at 7pm Winnie Bagoes Ferrymead. Gather your mates and test your brain power with our Gee Quiz event night.",
+    "verified_date": "2026-12-08",
+    "confidence": "high",
+    "days": [
+      "Thursday"
+    ],
+    "recurrence": "weekly"
   }
 ]
