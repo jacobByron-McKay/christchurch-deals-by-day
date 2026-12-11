@@ -9050,5 +9050,23 @@
     "source_quote": "Student Deal 20% Off Online only deal. Use code: STUDENT at checkout. T&C: Show student id while pickup",
     "verified_date": "2026-12-11",
     "confidence": "medium"
+  },
+  {
+    "venue": "Sai Touch of Spice",
+    "suburb": "Cashmere / Barrington",
+    "address": "82 Barrington Street, Somerfield, Christchurch 8024",
+    "day": null,
+    "date": null,
+    "month_day": null,
+    "type": "weekly",
+    "title": "$15 curries when you bring your own container",
+    "desc": "Bring your own containers and any curry is $15 (menu price is mostly $20). Call ahead first. Applies any day the shop is open.",
+    "start": null,
+    "end": null,
+    "category": "discount",
+    "source_url": "https://www.saitouchofspice.com/",
+    "source_quote": "Save some plastic and bring in your own containers to receive $15 curries. Just make sure to call ahead!",
+    "verified_date": "2026-12-11",
+    "confidence": "medium"
   }
 ]

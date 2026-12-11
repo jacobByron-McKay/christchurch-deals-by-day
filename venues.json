@@ -702,9 +702,10 @@
     "is_chain": false,
     "google_rating": 4.4,
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Cashmere+Fish+Supply+8+Cashmere+Rd+Cashmere+Christchurch",
-    "notes": "Scanned 2026-07-25: well-regarded fish & chip takeaway, no dedicated social page surfaced beyond review mentions. No day+time+price deals found.",
+    "notes": "Scanned 2026-07-25: well-regarded fish & chip takeaway, no dedicated social page surfaced beyond review mentions. No day+time+price deals found. Checked 2026-12-11: no website, Facebook or Instagram found. Neighbourhood fish and chip shop with no own channels; verified nil, phone only.",
     "lat": -43.56694,
-    "lng": 172.63068
+    "lng": 172.63068,
+    "phone": "03 337 2882"
   },
   {
     "venue": "The Bakehouse Cashmere",
@@ -878,14 +879,15 @@
     "address": "234a Centaurus Rd, Huntsbury, Christchurch 8022",
     "category_hint": "takeaway",
     "website": null,
-    "facebook": null,
+    "facebook": "https://www.facebook.com/huntsbury.seafoods/",
     "instagram": null,
     "is_chain": false,
     "google_rating": 4.2,
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Huntsbury+Seafoods+234a+Centaurus+Rd+Christchurch",
-    "notes": "Scanned 2026-07-25: long-running fish & chip shop. A third-party FB group mentioned a 'this week's special' rotating item (lobster) but with no day/time specificity - doesn't clear the deal bar. No qualifying deals. NOTE: one directory source tags this venue's suburb as 'Saint Martins' rather than Huntsbury - flagged for awareness, kept per official geocode (Huntsbury).",
+    "notes": "Scanned 2026-07-25: long-running fish & chip shop. A third-party FB group mentioned a 'this week's special' rotating item (lobster) but with no day/time specificity - doesn't clear the deal bar. No qualifying deals. NOTE: one directory source tags this venue's suburb as 'Saint Martins' rather than Huntsbury - flagged for awareness, kept per official geocode (Huntsbury). Checked 2026-12-11: no own website, Facebook or Instagram still to be read. Fish and chip shop. July notes mention a rotating 'this week's special' item seen in a community group; worth a quick look at its Facebook page for any fixed-day special.",
     "lat": -43.5629637,
-    "lng": 172.6570214
+    "lng": 172.6570214,
+    "phone": "03 337 2619"
   },
   {
     "venue": "Cafe Mosaic",
@@ -973,9 +975,10 @@
     "is_chain": false,
     "google_rating": 4.4,
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Hong+Kong+Star+Chinese+Takeaway+242A+Barrington+St+Christchurch",
-    "notes": "Scanned 2026-07-25: no active FB/IG business page found. No deals.",
+    "notes": "Scanned 2026-07-25: no active FB/IG business page found. No deals. Checked 2026-12-11: no website, Facebook or Instagram found. Small Chinese takeaway with no online channels; nothing to read for deals. Phone is the only route.",
     "lat": -43.5578745,
-    "lng": 172.6198002
+    "lng": 172.6198002,
+    "phone": "03 331 8288"
   },
   {
     "venue": "Sushi Hut",
@@ -1012,15 +1015,16 @@
     "suburb": "Cashmere / Barrington",
     "address": "82 Barrington Street, Somerfield, Christchurch 8024",
     "category_hint": "takeaway",
-    "website": null,
+    "website": "https://www.saitouchofspice.com/",
     "facebook": null,
     "instagram": null,
     "is_chain": false,
     "google_rating": 3.9,
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Sai+Touch+of+Spice+82+Barrington+St+Christchurch",
-    "notes": "Scanned 2026-07-25: Indian takeaway. No active social specials found. No deals.",
+    "notes": "Scanned 2026-07-25: Indian takeaway. No active social specials found. No deals. Checked 2026-12-11: website read, deals recorded. BYO-container $15 curry recorded at medium confidence: standing offer with no day or time limit, on an undated page with a 2023 footer. Opening hours per Bing card: daily 11:30am to 9:30pm (Sun 12:30pm to 9pm).",
     "lat": -43.5635542,
-    "lng": 172.6261594
+    "lng": 172.6261594,
+    "phone": "03 332 7885"
   },
   {
     "venue": "Thai Rendezvous on Barrington",
@@ -1063,9 +1067,10 @@
     "is_chain": false,
     "google_rating": 4.2,
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Hillview+Fish+Supply+80+Barrington+St+Christchurch",
-    "notes": "Scanned 2026-07-25: fish & chip shop, Uber Eats-listed combo meals ($12 Snap Pak) are standard menu items, not day-specific discounts. No active FB/IG page found. No deals recorded.",
+    "notes": "Scanned 2026-07-25: fish & chip shop, Uber Eats-listed combo meals ($12 Snap Pak) are standard menu items, not day-specific discounts. No active FB/IG page found. No deals recorded. Checked 2026-12-11: no website, Facebook or Instagram found. Fish and chip shop known for its mixed grill; no own channels. Verified nil, phone only.",
     "lat": -43.5636325,
-    "lng": 172.6262537
+    "lng": 172.6262537,
+    "phone": "03 332 4385"
   },
   {
     "venue": "Little High Eatery",
@@ -2146,7 +2151,8 @@
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Stadium%20Pirate%20Grill%20183%20Madras%20St%20Christchurch",
     "notes": "Discovered via Maps sweep 2026-07-25. Mediterranean/kebab takeaway, not individually deep-scanned for deals in this pass due to scope - recommend follow-up. Checked 2026-12-11: check could not be finished. Shawarma and grill takeaway, appears to be trading (Uber Eats, TripAdvisor). Retry its website in a few days; the hosting looks misconfigured tonight.",
     "lat": -43.5380832,
-    "lng": 172.6441846
+    "lng": 172.6441846,
+    "phone": "022 351 0380"
   },
   {
     "venue": "Petra Kebab House Ltd",
@@ -3040,14 +3046,15 @@
     "address": "346 Halswell Road, Halswell, Christchurch 8025",
     "category_hint": "takeaway",
     "website": null,
-    "facebook": null,
+    "facebook": "https://www.facebook.com/p/Halswell-Seafood-Centre-100072041238398/",
     "instagram": null,
     "is_chain": false,
     "google_rating": 4.0,
     "google_maps_url": "https://www.google.com/maps/search/Halswell+Seafood+Centre+346+Halswell+Rd",
-    "notes": "Scanned 2026-07-25: fish & chips takeaway, only has a POS ordering link (no real website), no Facebook/Instagram found via search. No deals or events found.",
+    "notes": "Scanned 2026-07-25: fish & chips takeaway, only has a POS ordering link (no real website), no Facebook/Instagram found via search. No deals or events found. Checked 2026-12-11: no own website, Facebook or Instagram still to be read. Fish and chips takeaway with an active Facebook page (posting in Dec 2026); the POS ordering page is not an own website and holds no deal.",
     "lat": -43.5804408,
-    "lng": 172.5665252
+    "lng": 172.5665252,
+    "phone": "03 322 9239"
   },
   {
     "venue": "Halswell Village Fisheries",
@@ -3286,9 +3293,10 @@
     "is_chain": false,
     "google_rating": 4.5,
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Hornby+Chinese+Takeaways+Main+South+Rd",
-    "notes": "Scanned 2026-07-25: no FB/IG page found with an active deal; no confirmed recurring weekly special. No deals or events found.",
+    "notes": "Scanned 2026-07-25: no FB/IG page found with an active deal; no confirmed recurring weekly special. No deals or events found. Checked 2026-12-11: no website, Facebook or Instagram found. Chinese and fish and chip takeaway with standard set meals; no own online channels. Phone only.",
     "lat": -43.5435975,
-    "lng": 172.5262564
+    "lng": 172.5262564,
+    "phone": "03 349 7456"
   },
   {
     "venue": "Banh Mi Factory Hornby",
@@ -3331,9 +3339,10 @@
     "is_chain": false,
     "google_rating": 4.5,
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=The+Kebab+Company+The+Hub+Hornby",
-    "notes": "Scanned 2026-07-25: The Hub Hornby's own FB/IG posted a '$5 classic burger or $6 cheese burger' promo (23 Jul 2026) but it reads as a today-only flash promo with no stated day-of-week recurrence - not recorded as a weekly deal per the day+time test. No deals or events found.",
+    "notes": "Scanned 2026-07-25: The Hub Hornby's own FB/IG posted a '$5 classic burger or $6 cheese burger' promo (23 Jul 2026) but it reads as a today-only flash promo with no stated day-of-week recurrence - not recorded as a weekly deal per the day+time test. No deals or events found. Checked 2026-12-11: no website, Facebook or Instagram found. No own channels. Tenant promos, if any, appear on The Hub Hornby's Facebook page (third party, leads only).",
     "lat": -43.5353685,
-    "lng": 172.4979183
+    "lng": 172.4979183,
+    "phone": "03 344 5302"
   },
   {
     "venue": "Tex Mex Hornby",
@@ -3356,14 +3365,15 @@
     "address": "3/418 Main South Rd, The Hub Hornby, Christchurch 8042",
     "category_hint": "takeaway",
     "website": null,
-    "facebook": null,
+    "facebook": "https://www.facebook.com/p/DOSHIRAC-100087462902741/",
     "instagram": null,
     "is_chain": false,
     "google_rating": 4.0,
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=DOSHIRAC+Chicken+%26+Bowl+The+Hub+Hornby",
-    "notes": "Scanned 2026-07-25: no FB/IG activity surfaced with a confirmable deal. No deals or events found.",
+    "notes": "Scanned 2026-07-25: no FB/IG activity surfaced with a confirmable deal. No deals or events found. Checked 2026-12-11: no own website, Facebook or Instagram still to be read. Korean chicken and bowl counter in The Hub Hornby food court; Facebook is the only channel.",
     "lat": -43.5425984,
-    "lng": 172.5240405
+    "lng": 172.5240405,
+    "phone": "03 972 5004"
   },
   {
     "venue": "RE Burger Hornby",
@@ -3462,14 +3472,15 @@
     "address": "385 Main South Rd, Hornby, Christchurch 8042",
     "category_hint": "takeaway",
     "website": null,
-    "facebook": null,
+    "facebook": "https://www.facebook.com/p/Biryanis-61578932225850/",
     "instagram": null,
     "is_chain": false,
     "google_rating": 4.5,
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Biryanis+385+Main+South+Rd+Hornby",
-    "notes": "Scanned 2026-07-25: search results returned only unrelated biryani venues in other suburbs/cities - no dedicated active page or deal found for this specific Hornby venue. No deals or events found.",
+    "notes": "Scanned 2026-07-25: search results returned only unrelated biryani venues in other suburbs/cities - no dedicated active page or deal found for this specific Hornby venue. No deals or events found. Checked 2026-12-11: no own website, Facebook or Instagram still to be read. Indian takeaway; website is a placeholder, so its Facebook page is the only channel to read.",
     "lat": -43.5435663,
-    "lng": 172.5266748
+    "lng": 172.5266748,
+    "phone": "022 106 5003"
   },
   {
     "venue": "Nana's Indian Cuisine",
@@ -3507,15 +3518,16 @@
     "suburb": "Hornby",
     "address": "418 Main South Rd, The Hub Hornby, Christchurch 8042",
     "category_hint": "takeaway",
-    "website": null,
+    "website": "https://www.sushiland.co.nz/",
     "facebook": null,
     "instagram": null,
     "is_chain": false,
     "google_rating": 3.8,
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Sushiland+Hornby+The+Hub",
-    "notes": "Scanned 2026-07-25: no usable social presence/deal found (search returned unrelated Japanese job-listing content). No deals or events found.",
+    "notes": "Scanned 2026-07-25: no usable social presence/deal found (search returned unrelated Japanese job-listing content). No deals or events found. Checked 2026-12-11: website read, no weekly deals or events listed. Sushi kiosk in The Hub Hornby with its own simple website and no deals; no social channels found, nothing more to read.",
     "lat": -43.5425984,
-    "lng": 172.5240405
+    "lng": 172.5240405,
+    "phone": "03 349 2616"
   },
   {
     "venue": "Ichiban",
@@ -3523,12 +3535,12 @@
     "address": "7/418 Main South Rd, The Hub Hornby, Christchurch 8042",
     "category_hint": "takeaway",
     "website": null,
-    "facebook": null,
-    "instagram": null,
+    "facebook": "https://www.facebook.com/ichiban.chch/",
+    "instagram": "https://www.instagram.com/ichiban.nz/",
     "is_chain": false,
     "google_rating": 4.2,
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Ichiban+The+Hub+Hornby",
-    "notes": "Scanned 2026-07-25: only standard combo-box menu pricing found, no day-specific discount; one 'Super Deal Lunch Set' result was actually a different overseas Ichiban Ramen store (priced in RM, Malaysian Ringgit) - not this venue. No deals or events found.",
+    "notes": "Scanned 2026-07-25: only standard combo-box menu pricing found, no day-specific discount; one 'Super Deal Lunch Set' result was actually a different overseas Ichiban Ramen store (priced in RM, Malaysian Ringgit) - not this venue. No deals or events found. Checked 2026-12-11: no own website, Facebook or Instagram still to be read. Japanese fusion counter in The Hub Hornby food court. Not the Tauranga 'Ichiban Pokedon' (loveichiban.co.nz), which is a different business.",
     "lat": -43.5425984,
     "lng": 172.5240405
   },
@@ -3558,9 +3570,10 @@
     "is_chain": false,
     "google_rating": 4.3,
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Springs+Rd+Takeaways+66+Springs+Rd+Hornby",
-    "notes": "Scanned 2026-07-25: no official social page found (community reviews only, no deal). No deals or events found.",
+    "notes": "Scanned 2026-07-25: no official social page found (community reviews only, no deal). No deals or events found. Checked 2026-12-11: no website, Facebook or Instagram found. Fish and chips, burger and Chinese takeaway; no own online channels. Phone only.",
     "lat": -43.5483616,
-    "lng": 172.5402512
+    "lng": 172.5402512,
+    "phone": "03 349 6454"
   },
   {
     "venue": "Witham Fish Supply",
@@ -3573,9 +3586,10 @@
     "is_chain": false,
     "google_rating": 3.6,
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Witham+Fish+Supply+9+Witham+St+Hornby",
-    "notes": "Scanned 2026-07-25: community group chatter/reviews only, standard menu pricing, no confirmable deal. No deals or events found.",
+    "notes": "Scanned 2026-07-25: community group chatter/reviews only, standard menu pricing, no confirmable deal. No deals or events found. Checked 2026-12-11: no website, Facebook or Instagram found. Fish and chips takeaway with no own online channels. Phone only.",
     "lat": -43.551617,
-    "lng": 172.5307345
+    "lng": 172.5307345,
+    "phone": "03 349 8213"
   },
   {
     "venue": "Gorgeous Food Specialist Bakery",
@@ -3874,9 +3888,10 @@
     "is_chain": false,
     "google_rating": 4.5,
     "google_maps_url": "https://www.google.com/maps/place/Yum+Wok",
-    "notes": "Scanned 2026-07-25: no dedicated FB/IG page found; no specials surfaced via search. No deals or events found.",
+    "notes": "Scanned 2026-07-25: no dedicated FB/IG page found; no specials surfaced via search. No deals or events found. Checked 2026-12-11: no website, Facebook or Instagram found. Chinese restaurant with buffet and takeaway; no own online channels. Phone only.",
     "lat": -43.387323,
-    "lng": 172.6547361
+    "lng": 172.6547361,
+    "phone": "03 327 7976"
   },
   {
     "venue": "Kaikanui Fish & Chip and Chinese Restaurant",
@@ -3889,9 +3904,10 @@
     "is_chain": false,
     "google_rating": 4.1,
     "google_maps_url": "https://www.google.com/maps/place/Kaikanui+Fish+%26+Chip+and+Chinese+Restaurant",
-    "notes": "Scanned 2026-07-25: no dedicated social page surfaced; no specials found via search. No deals or events found.",
+    "notes": "Scanned 2026-07-25: no dedicated social page surfaced; no specials found via search. No deals or events found. Checked 2026-12-11: no website, Facebook or Instagram found. Long-running Chinese and fish and chip restaurant and takeaway with no own online channels. Phone only.",
     "lat": -43.3891445,
-    "lng": 172.6540401
+    "lng": 172.6540401,
+    "phone": "03 327 7782"
   },
   {
     "venue": "Indian Food Court",
@@ -4082,14 +4098,15 @@
     "address": "162 Williams St, Kaiapoi 7630",
     "category_hint": "takeaway",
     "website": null,
-    "facebook": null,
+    "facebook": "https://www.facebook.com/pages/Kaiapoi-Fish-n-Chips/104305427936163/",
     "instagram": null,
     "is_chain": false,
     "google_rating": 4.3,
     "google_maps_url": "https://www.google.com/maps/place/Kaiapoi+Fish+%26+Chips+%26+Burgers",
-    "notes": "Scanned 2026-07-25: no specials found via search. No deals or events found.",
+    "notes": "Scanned 2026-07-25: no specials found via search. No deals or events found. Checked 2026-12-11: no own website, Facebook or Instagram still to be read. Fish, chips and burgers takeaway; two Facebook entries carry the same 2025 notice, so either may be the live one (alternate: https://www.facebook.com/profile.php/?id=100071724761318).",
     "lat": -43.3839071,
-    "lng": 172.6567059
+    "lng": 172.6567059,
+    "phone": "03 327 8107"
   },
   {
     "venue": "Ohoka Rd Fish & Chips",
@@ -4117,9 +4134,10 @@
     "is_chain": false,
     "google_rating": 4.0,
     "google_maps_url": "https://www.google.com/maps/place/Kaiapoi+Village+Fish+N+Chips",
-    "notes": "Scanned 2026-07-25: no dedicated social page surfaced with specials. No deals or events found.",
+    "notes": "Scanned 2026-07-25: no dedicated social page surfaced with specials. No deals or events found. Checked 2026-12-11: no website, Facebook or Instagram found. Fish, chips and hamburger takeaway with no own online channels. Phone only.",
     "lat": -43.3815582,
-    "lng": 172.6594655
+    "lng": 172.6594655,
+    "phone": "03 925 9557"
   },
   {
     "venue": "Rivertown Cafe",
@@ -4633,9 +4651,10 @@
     "is_chain": false,
     "google_rating": 4.2,
     "google_maps_url": "https://www.google.com/maps/search/London+Fish+%26+Chips+and+Chinese+Lyttelton",
-    "notes": "Scanned 2026-07-25: No active FB/IG presence found; standard fish & chips / Chinese takeaway menu, no day+time+price deal. No deals or events found.",
+    "notes": "Scanned 2026-07-25: No active FB/IG presence found; standard fish & chips / Chinese takeaway menu, no day+time+price deal. No deals or events found. Checked 2026-12-11: no website, Facebook or Instagram found. Fish and chips and Chinese takeaway; only an ordering-platform page, which holds no deal. Phone only.",
     "lat": -43.6024756,
-    "lng": 172.7213686
+    "lng": 172.7213686,
+    "phone": "03 328 8819"
   },
   {
     "venue": "El Greko",
@@ -5116,9 +5135,10 @@
     "is_chain": false,
     "google_rating": 3.2,
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Sushi+World+Merivale+Mall+189+Papanui+Rd+Christchurch",
-    "notes": "Scanned 2026-07-25: Sushi takeaway counter in Merivale Mall food court. No recurring day+time+price deal found.",
+    "notes": "Scanned 2026-07-25: Sushi takeaway counter in Merivale Mall food court. No recurring day+time+price deal found. Checked 2026-12-11: no website, Facebook or Instagram found. Merivale Mall sushi counter, trading, no channels of its own; verified nil.",
     "lat": -43.5125,
-    "lng": 172.6212151
+    "lng": 172.6212151,
+    "phone": "03 964 3813"
   },
   {
     "venue": "New Brighton Cafe & Eatery",
@@ -5268,9 +5288,10 @@
     "is_chain": false,
     "google_rating": 4.4,
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Seaview+Rd+Fisheries+108+Seaview+Road+New+Brighton+Christchurch",
-    "notes": "Scanned 2026-07-25: Fish & chips shop, voted local favourite on community FB groups. Only standard menu pricing found (no day-specific discount). No deal found.",
+    "notes": "Scanned 2026-07-25: Fish & chips shop, voted local favourite on community FB groups. Only standard menu pricing found (no day-specific discount). No deal found. Checked 2026-12-11: no website, Facebook or Instagram found. Fish and chip shop with no own channels; the owner uses Google Maps 'From the owner' posts, so any offer would show there. Verified nil, phone only.",
     "lat": -43.5078363,
-    "lng": 172.7265627
+    "lng": 172.7265627,
+    "phone": "03 388 0441"
   },
   {
     "venue": "Phad Thai Restaurant",
@@ -5313,9 +5334,10 @@
     "is_chain": false,
     "google_rating": 4.4,
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Moon+Wah+Takeaways+8+Bower+Avenue+New+Brighton+Christchurch",
-    "notes": "Scanned 2026-07-25: Chinese takeaway, no day-specific priced special found in community FB discussion threads. No deal found.",
+    "notes": "Scanned 2026-07-25: Chinese takeaway, no day-specific priced special found in community FB discussion threads. No deal found. Checked 2026-12-11: no website, Facebook or Instagram found. Chinese and Kiwi grill takeaway known for big portions; no own channels. CNFood mentions 'meal deals' (set menu combos), not a dated offer. Verified nil, phone only.",
     "lat": -43.5034556,
-    "lng": 172.7098912
+    "lng": 172.7098912,
+    "phone": "03 388 0005"
   },
   {
     "venue": "Hong Kong Tastes Takeaways",
@@ -5328,9 +5350,10 @@
     "is_chain": false,
     "google_rating": 4.4,
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Hong+Kong+Tastes+Takeaways+109B+Seaview+Road+New+Brighton+Christchurch",
-    "notes": "Scanned 2026-07-25: Fish & chips shop, next door to New Brighton Cafe & Eatery. Only standard menu pricing found. No deal found.",
+    "notes": "Scanned 2026-07-25: Fish & chips shop, next door to New Brighton Cafe & Eatery. Only standard menu pricing found. No deal found. Checked 2026-12-11: no website, Facebook or Instagram found. Chinese and fish and chip takeaway with no own online channels; verified nil, phone only.",
     "lat": -43.5080898,
-    "lng": 172.7265023
+    "lng": 172.7265023,
+    "phone": "03 388 5457"
   },
   {
     "venue": "Chanakya South Indian Cuisine",
@@ -5382,15 +5405,16 @@
     "suburb": "New Brighton",
     "address": "207 Marine Parade, New Brighton, Christchurch 8083",
     "category_hint": "takeaway",
-    "website": null,
-    "facebook": null,
+    "website": "https://bigbrotherssouvlaki.co.nz/",
+    "facebook": "https://www.facebook.com/p/Big-Brothers-Souvlaki-61556783972027/",
     "instagram": null,
     "is_chain": false,
     "google_rating": 4.5,
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Big+Brothers+Souvlaki+207+Marine+Parade+New+Brighton+Christchurch",
-    "notes": "Scanned 2026-07-25: Greek/Turkish kebab & souvlaki takeaway, right by the pier next to Sand Art Alley. No day-specific priced special found. No deal found.",
+    "notes": "Scanned 2026-07-25: Greek/Turkish kebab & souvlaki takeaway, right by the pier next to Sand Art Alley. No day-specific priced special found. No deal found. Checked 2026-12-11: website read, no weekly deals or events listed. Souvlaki and kebab takeaway by the New Brighton pier, trading. The site hints at specials it does not show; a Facebook look may find them.",
     "lat": -43.5040656,
-    "lng": 172.7302197
+    "lng": 172.7302197,
+    "phone": "022 525 3111"
   },
   {
     "venue": "Fast Camel Souvlaki Takeaway",
@@ -5398,14 +5422,15 @@
     "address": "14b Bower Avenue, New Brighton, Christchurch 8083",
     "category_hint": "takeaway",
     "website": null,
-    "facebook": null,
+    "facebook": "https://www.facebook.com/110664475126821/",
     "instagram": null,
     "is_chain": false,
     "google_rating": 3.1,
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Fast+Camel+Souvlaki+Takeaway+14b+Bower+Avenue+New+Brighton+Christchurch",
-    "notes": "Scanned 2026-07-25: Kofta/souvlaki takeaway, open since 2019. Google's own AI overview confirms no active online special. No deal found.",
+    "notes": "Scanned 2026-07-25: Kofta/souvlaki takeaway, open since 2019. Google's own AI overview confirms no active online special. No deal found. Checked 2026-12-11: no own website, Facebook or Instagram still to be read. Souvlaki takeaway, trading. Only channel is a Facebook page of unknown activity; low priority, phone if needed.",
     "lat": -43.5032463,
-    "lng": 172.7098824
+    "lng": 172.7098824,
+    "phone": "03 925 9436"
   },
   {
     "venue": "The Burger Joint",
@@ -5433,9 +5458,10 @@
     "is_chain": false,
     "google_rating": 3.9,
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=New+Brighton+Burger+Bar+185a+Shaw+Avenue+New+Brighton+Christchurch",
-    "notes": "Scanned 2026-07-25: Burger/fish & chips takeaway. A '$25 Burger and Beverage' Sunday deal was found but from a 6-year-old post under the shop's former name (Burger Bonanza/Big Ed's) - beyond the 24-month cutoff and possibly a different operator. No current deal found.",
+    "notes": "Scanned 2026-07-25: Burger/fish & chips takeaway. A '$25 Burger and Beverage' Sunday deal was found but from a 6-year-old post under the shop's former name (Burger Bonanza/Big Ed's) - beyond the 24-month cutoff and possibly a different operator. No current deal found. Checked 2026-12-11: no website, Facebook or Instagram found. Burger, fish and chips and Chinese takeaway; the July note's $25 Sunday deal was from the former Burger Bonanza era. No own channels found; phone only.",
     "lat": -43.5075553,
-    "lng": 172.7267728
+    "lng": 172.7267728,
+    "phone": "03 388 1672"
   },
   {
     "venue": "The Brighton Cantina",
@@ -5473,14 +5499,15 @@
     "address": "New Brighton, Christchurch 8061 (Seaview Rd area - exact unit number not published on Google)",
     "category_hint": "takeaway",
     "website": null,
-    "facebook": null,
+    "facebook": "https://www.facebook.com/p/Fish-N-Chicken-100064108421594/",
     "instagram": null,
     "is_chain": false,
     "google_rating": 3.9,
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Fish+%27n%27+Chicken+New+Brighton+Christchurch",
-    "notes": "Scanned 2026-07-25: Fish & chips/fried chicken takeaway, well reviewed on community FB groups. Only standard menu pricing found, no day-specific special. No deal found.",
+    "notes": "Scanned 2026-07-25: Fish & chips/fried chicken takeaway, well reviewed on community FB groups. Only standard menu pricing found, no day-specific special. No deal found. Checked 2026-12-11: no own website, Facebook or Instagram still to be read. Fish and chips, Chinese and pizza shop at 72 New Brighton Mall (the batch address only says Seaview Rd area). Small Facebook page; low priority.",
     "lat": -43.5068941,
-    "lng": 172.7284464
+    "lng": 172.7284464,
+    "phone": "03 388 2569"
   },
   {
     "venue": "Coupland's Bakeries - New Brighton",
@@ -5868,9 +5895,10 @@
     "is_chain": false,
     "google_rating": 3.8,
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Cleveland%20Chinese%20Takeaways%20489%20Papanui%20Road%20Papanui%20Christchurch",
-    "notes": "Scanned 2026-07-25: no independent website or social account found (only historical shop-directory records). A review mentions deep-fried mussels 'on promotion sometimes' but no day/time/price confirmed. No deals or events found.",
+    "notes": "Scanned 2026-07-25: no independent website or social account found (only historical shop-directory records). A review mentions deep-fried mussels 'on promotion sometimes' but no day/time/price confirmed. No deals or events found. Checked 2026-12-11: no website, Facebook or Instagram found. Trading Chinese and fish and chip takeaway with no channels. A Google review hints at a cheaper 12pm to 2pm lunch; worth one phone call (03 352 9638).",
     "lat": -43.4977819,
-    "lng": 172.6083254
+    "lng": 172.6083254,
+    "phone": "03 352 9638"
   },
   {
     "venue": "North Road Fish",
@@ -5878,15 +5906,16 @@
     "address": "93 Main North Road, Papanui, Christchurch 8052 (Northlands Shopping Centre)",
     "category_hint": "takeaway",
     "website": null,
-    "facebook": null,
+    "facebook": "https://www.facebook.com/nrf.papanui/",
     "instagram": null,
     "is_chain": false,
     "google_rating": 4.2,
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=North%20Road%20Fish%2093%20Main%20North%20Road%20Papanui%20Christchurch",
-    "notes": "Scanned 2026-07-25: Google Maps flags this venue TEMPORARILY CLOSED. Not scanned further per rules (skip closed venues). Recorded for future DB status tracking only.",
+    "notes": "Scanned 2026-07-25: Google Maps flags this venue TEMPORARILY CLOSED. Not scanned further per rules (skip closed venues). Recorded for future DB status tracking only. Checked 2026-12-11: no own website, Facebook or Instagram still to be read. Fish and chip shop now under a new owner (reviews mention the sale). Its Facebook page may be dormant since the sale; worth one look for any fixed-day special, otherwise phone.",
     "status": "temporarily_closed",
     "lat": -43.4927458,
-    "lng": 172.6099115
+    "lng": 172.6099115,
+    "phone": "03 352 9184"
   },
   {
     "venue": "Silver Dolphin Fish n Chips@ Parklands",
@@ -6410,15 +6439,16 @@
     "suburb": "Rangiora",
     "address": "100 Victoria Street, Rangiora 7400",
     "category_hint": "takeaway",
-    "website": null,
+    "website": "https://www.kongming.co.nz/",
     "facebook": null,
     "instagram": null,
     "is_chain": false,
     "google_rating": 4.0,
     "google_maps_url": "https://www.google.com/maps/search/Chinese+restaurant+Rangiora",
-    "notes": "Scanned 2026-07-25 (Maps listing only): no deals or events found.",
+    "notes": "Scanned 2026-07-25 (Maps listing only): no deals or events found. Checked 2026-12-11: website read, no weekly deals or events listed. Long-running Chinese takeaway (35 years). Set menus are standard menu items, not a deal. Nothing for a social pass.",
     "lat": -43.304662,
-    "lng": 172.595917
+    "lng": 172.595917,
+    "phone": "03 313 5857"
   },
   {
     "venue": "Makks Roasts Chinese Meals",
@@ -6426,14 +6456,15 @@
     "address": "88 High Street, Rangiora 7400",
     "category_hint": "takeaway",
     "website": null,
-    "facebook": null,
+    "facebook": "https://www.facebook.com/p/Makks-Roast-Chinese-meals-100057127463385/",
     "instagram": null,
     "is_chain": false,
     "google_rating": 4.0,
     "google_maps_url": "https://www.google.com/maps/search/Chinese+restaurant+Rangiora",
-    "notes": "Scanned 2026-07-25 (Maps listing only): no deals or events found.",
+    "notes": "Scanned 2026-07-25 (Maps listing only): no deals or events found. Checked 2026-12-11: no own website, Facebook or Instagram still to be read. Roast meals and Chinese takeaway; its Facebook page is its main channel and posts notices, so worth one look for a fixed-day special or buffet price.",
     "lat": -43.3031883,
-    "lng": 172.5956715
+    "lng": 172.5956715,
+    "phone": "03 313 9119"
   },
   {
     "venue": "Umai Sushi Rangiora",
@@ -6442,13 +6473,14 @@
     "category_hint": "takeaway",
     "website": null,
     "facebook": null,
-    "instagram": null,
+    "instagram": "https://www.instagram.com/umaisushirangiora/",
     "is_chain": false,
     "google_rating": 4.2,
     "google_maps_url": "https://www.google.com/maps/search/sushi+Japanese+Rangiora",
-    "notes": "Scanned 2026-07-25 (Maps + web search): no deals or events found.",
+    "notes": "Scanned 2026-07-25 (Maps + web search): no deals or events found. Checked 2026-12-11: no own website, Facebook or Instagram still to be read. Sushi train and teppanyaki shop (formerly Sushi Ya). Instagram is new and small; low priority.",
     "lat": -43.3032934,
-    "lng": 172.5949183
+    "lng": 172.5949183,
+    "phone": "03 310 7035"
   },
   {
     "venue": "wabi-sabi",
@@ -6531,28 +6563,29 @@
     "suburb": "Rangiora",
     "address": "9 Durham Street, Rangiora 7400",
     "category_hint": "takeaway",
-    "website": null,
-    "facebook": null,
+    "website": "https://www.altkitchen.co.nz/",
+    "facebook": "https://www.facebook.com/p/ALT-Kitchen-100028971056536/",
     "instagram": null,
     "is_chain": false,
     "google_rating": 4.6,
     "google_maps_url": "https://www.google.com/maps/search/burger+Rangiora",
-    "notes": "Scanned 2026-07-25 (Maps listing only): no deals or events found.",
+    "notes": "Scanned 2026-07-25 (Maps listing only): no deals or events found. Checked 2026-12-11: website read, no weekly deals or events listed. Burger kitchen beside The Good Drop bar; specials are posted 'when advertised', so its Facebook page is where any dated special would appear.",
     "lat": -43.3030473,
-    "lng": 172.5918041
+    "lng": 172.5918041,
+    "phone": "027 589 8258"
   },
   {
     "venue": "PNP Farms' Smokehouse",
     "suburb": "Rangiora",
     "address": "84 High Street, Rangiora 7400",
     "category_hint": "takeaway",
-    "website": null,
-    "facebook": null,
-    "instagram": null,
+    "website": "https://www.pnpnz.com/butchery",
+    "facebook": "https://www.facebook.com/people/PNP-Farms-Smoke-House/100083310250605/",
+    "instagram": "https://www.instagram.com/pnpfarmsbutchery/",
     "is_chain": false,
     "google_rating": 5.0,
     "google_maps_url": "https://www.google.com/maps/search/burger+Rangiora",
-    "notes": "Scanned 2026-07-25 (Maps listing only, few reviews): no deals or events found.",
+    "notes": "Scanned 2026-07-25 (Maps listing only, few reviews): no deals or events found. Checked 2026-12-11: website read, no weekly deals or events listed. Smoked-meat takeaway window of a small family farm-to-butchery group (7 sites in Canterbury and Auckland, not a chain). Runs weekly day items (Saturday pork belly lollipops, a Wednesday-night glazed item); its Facebook p",
     "lat": -43.3031955,
     "lng": 172.5956476
   },
@@ -6567,9 +6600,10 @@
     "is_chain": false,
     "google_rating": 4.1,
     "google_maps_url": "https://www.google.com/maps/search/fish+and+chips+Rangiora",
-    "notes": "Scanned 2026-07-25 (Maps + web search): no deals or events found.",
+    "notes": "Scanned 2026-07-25 (Maps + web search): no deals or events found. Checked 2026-12-11: no website, Facebook or Instagram found. Fish and chip shop with no own channels; verified nil, phone only.",
     "lat": -43.2977618,
-    "lng": 172.598086
+    "lng": 172.598086,
+    "phone": "03 313 7150"
   },
   {
     "venue": "The Fish Bowl",
@@ -6577,14 +6611,15 @@
     "address": "397 High Street, Rangiora 7400",
     "category_hint": "takeaway",
     "website": null,
-    "facebook": null,
+    "facebook": "https://www.facebook.com/p/The-Fish-Bowl-Rangiora-100083082291464/",
     "instagram": null,
     "is_chain": false,
     "google_rating": 3.8,
     "google_maps_url": "https://www.google.com/maps/search/fish+and+chips+Rangiora",
-    "notes": "Scanned 2026-07-25 (Maps + web search): no deals or events found.",
+    "notes": "Scanned 2026-07-25 (Maps + web search): no deals or events found. Checked 2026-12-11: no own website, Facebook or Instagram still to be read. Fish and chip shop with a small Facebook page; low priority, phone if needed.",
     "lat": -43.2977618,
-    "lng": 172.598086
+    "lng": 172.598086,
+    "phone": "03 313 7810"
   },
   {
     "venue": "Victoria Seafood Bar",
@@ -6592,29 +6627,31 @@
     "address": "96 Victoria Street, Rangiora 7400",
     "category_hint": "takeaway",
     "website": null,
-    "facebook": null,
+    "facebook": "https://www.facebook.com/pages/Victoria-Seafood-Bar-Pizza/109949322414151/",
     "instagram": null,
     "is_chain": false,
     "google_rating": 3.6,
     "google_maps_url": "https://www.google.com/maps/search/fish+and+chips+Rangiora",
-    "notes": "Scanned 2026-07-25 (Maps listing only): no deals or events found.",
+    "notes": "Scanned 2026-07-25 (Maps listing only): no deals or events found. Checked 2026-12-11: no own website, Facebook or Instagram still to be read. Fish and chips and pizza takeaway. The Facebook page may be a check-in page with no owner posts; low priority, phone if needed.",
     "lat": -43.3037178,
-    "lng": 172.5954219
+    "lng": 172.5954219,
+    "phone": "03 313 8116"
   },
   {
     "venue": "North Canterbury Seafood Market",
     "suburb": "Rangiora",
     "address": "2 High Street, Rangiora 7400",
     "category_hint": "takeaway",
-    "website": null,
-    "facebook": null,
+    "website": "https://seafoodmarket.co.nz/",
+    "facebook": "https://www.facebook.com/NCSeafoodMarket/",
     "instagram": null,
     "is_chain": false,
     "google_rating": 4.6,
     "google_maps_url": "https://www.google.com/maps/search/fish+and+chips+Rangiora",
-    "notes": "Scanned 2026-07-25 (Maps listing only): a retail fishmonger rather than a dine-in/takeaway eatery, but recorded per the 'scan every venue' rule. No deals or events found.",
+    "notes": "Scanned 2026-07-25 (Maps listing only): a retail fishmonger rather than a dine-in/takeaway eatery, but recorded per the 'scan every venue' rule. No deals or events found. Checked 2026-12-11: not a walk-in food or drink venue. Retail fish shop, not a place to buy a meal to eat (the July note said the same); keep off the deals site. Shop is trading on weekdays despite a Feb 2026 Facebook notice about Saturday trading moving to the Amberley mark",
     "lat": -43.3025117,
-    "lng": 172.6000598
+    "lng": 172.6000598,
+    "phone": "03 310 6544"
   },
   {
     "venue": "The Pie Bin",
@@ -7685,15 +7722,16 @@
     "suburb": "Riccarton",
     "address": "Westfield Riccarton, 129 Riccarton Rd, Riccarton, Christchurch",
     "category_hint": "takeaway",
-    "website": null,
+    "website": "https://www.seoulmate.co.nz/",
     "facebook": null,
-    "instagram": null,
+    "instagram": "https://www.instagram.com/seoulmatenz/",
     "is_chain": false,
     "google_rating": 3.8,
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Seoul+Mate+Westfield+Riccarton+Christchurch",
-    "notes": "Scanned 2026-07-25: discovery only, deal scan pending. Westfield food court.",
+    "notes": "Scanned 2026-07-25: discovery only, deal scan pending. Westfield food court. Checked 2026-12-11: website read, no weekly deals or events listed. Multi-city mall chain (7 stores in Christchurch, Auckland, Tauranga); flagged under chains for an ethos call. Phone from the Westfield directory snippet.",
     "lat": -43.530944,
-    "lng": 172.6003038
+    "lng": 172.6003038,
+    "phone": "03 341 2129"
   },
   {
     "venue": "Korean Noodle Lounge",
@@ -7716,15 +7754,16 @@
     "suburb": "Riccarton",
     "address": "33 Riccarton Rd, Riccarton, Christchurch",
     "category_hint": "takeaway",
-    "website": null,
-    "facebook": null,
+    "website": "https://yfc.nz/",
+    "facebook": "https://www.facebook.com/p/Yangs-Fried-Chicken-61583881240485/",
     "instagram": null,
     "is_chain": false,
     "google_rating": 4.5,
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Yangs+Fried+Chicken+33+Riccarton+Rd+Christchurch",
-    "notes": "Scanned 2026-07-25: discovery only, deal scan pending.",
+    "notes": "Scanned 2026-07-25: discovery only, deal scan pending. Checked 2026-12-11: website read, no weekly deals or events listed. Korean fried chicken takeaway inside Mobil Riccarton (same address as Sweet Oasis); a sister brand 'Yang's Burgers' is mentioned on Facebook. Worth a look for the Christchurch fried chicken board, but no deal on its own",
     "lat": -43.5292809,
-    "lng": 172.605214
+    "lng": 172.605214,
+    "phone": "022 375 6586"
   },
   {
     "venue": "Saigon Star",
@@ -7779,15 +7818,16 @@
     "suburb": "Riccarton",
     "address": "251b Riccarton Rd, Riccarton, Christchurch",
     "category_hint": "takeaway",
-    "website": null,
-    "facebook": null,
-    "instagram": null,
+    "website": "https://pothichor.nz/",
+    "facebook": "https://www.facebook.com/pothichorchch/",
+    "instagram": "https://www.instagram.com/pothichor_nz/",
     "is_chain": false,
     "google_rating": 4.4,
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Pothichor+251b+Riccarton+Rd+Christchurch",
-    "notes": "Scanned 2026-07-25: discovery only, deal scan pending.",
+    "notes": "Scanned 2026-07-25: discovery only, deal scan pending. Checked 2026-12-11: website read, no weekly deals or events listed. Kerala restaurant and takeaway, also a Rolleston branch (10b Chaucer St). Facebook says it posts daily menus there; menu items, not a recurring deal, so not queued for a social read.",
     "lat": -43.5292809,
-    "lng": 172.605214
+    "lng": 172.605214,
+    "phone": "03 341 6700"
   },
   {
     "venue": "Ceylon Kitchen",
@@ -7840,30 +7880,32 @@
     "suburb": "Riccarton",
     "address": "129 Riccarton Rd, Riccarton, Christchurch",
     "category_hint": "takeaway",
-    "website": null,
+    "website": "https://www.sushiland.co.nz/",
     "facebook": null,
     "instagram": null,
     "is_chain": false,
     "google_rating": 5.0,
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Sushiland+Riccarton+129+Riccarton+Rd+Christchurch",
-    "notes": "Scanned 2026-07-25: discovery only, deal scan pending. Westfield food court.",
+    "notes": "Scanned 2026-07-25: discovery only, deal scan pending. Westfield food court. Checked 2026-12-11: website read, no weekly deals or events listed. Small local sushi group (Riccarton and Hornby). Own site shows no deals; no Facebook or Instagram found. Verified nil.",
     "lat": -43.530944,
-    "lng": 172.6003038
+    "lng": 172.6003038,
+    "phone": "03 341 1368"
   },
   {
     "venue": "Sushi Shop Riccarton",
     "suburb": "Riccarton",
     "address": "129 Riccarton Rd, Riccarton, Christchurch",
     "category_hint": "takeaway",
-    "website": null,
-    "facebook": null,
+    "website": "http://www.sushishop.co.nz/",
+    "facebook": "https://www.facebook.com/p/Sushi-Shop-Riccarton-Westfield-61569677965649/",
     "instagram": null,
     "is_chain": false,
     "google_rating": 4.4,
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Sushi+Shop+Riccarton+129+Riccarton+Rd+Christchurch",
-    "notes": "Scanned 2026-07-25: discovery only, deal scan pending. Westfield food court.",
+    "notes": "Scanned 2026-07-25: discovery only, deal scan pending. Westfield food court. Checked 2026-12-11: website read, no weekly deals or events listed. Food court sushi bar opened 8 Mar 2026, a branch of a small Sushi Shop group. Own site has no deals.",
     "lat": -43.530944,
-    "lng": 172.6003038
+    "lng": 172.6003038,
+    "phone": "03 341 2388"
   },
   {
     "venue": "SUMO'S Restaurant and Cafe",
@@ -7932,15 +7974,16 @@
     "suburb": "Riccarton",
     "address": "Westfield Riccarton, 129 Riccarton Rd, Riccarton, Christchurch",
     "category_hint": "takeaway",
-    "website": null,
+    "website": "https://www.sushi.co.nz/",
     "facebook": null,
     "instagram": null,
     "is_chain": false,
     "google_rating": 3.4,
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Sushi+Express+Westfield+Riccarton+Christchurch",
-    "notes": "Scanned 2026-07-25: discovery only, deal scan pending. Westfield food court.",
+    "notes": "Scanned 2026-07-25: discovery only, deal scan pending. Westfield food court. Checked 2026-12-11: website read, no weekly deals or events listed. Westfield food court sushi counter; own site has no deals, no socials found. Verified nil.",
     "lat": -43.530944,
-    "lng": 172.6003038
+    "lng": 172.6003038,
+    "phone": "03 343 2488"
   },
   {
     "venue": "Maki Mono",
@@ -8084,15 +8127,16 @@
     "suburb": "Riccarton",
     "address": "82 Riccarton Rd, Riccarton, Christchurch",
     "category_hint": "takeaway",
-    "website": null,
+    "website": "https://www.theosfisheries.co.nz/",
     "facebook": null,
-    "instagram": null,
+    "instagram": "https://www.instagram.com/theos.fisheries/",
     "is_chain": false,
     "google_rating": 4.3,
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Theos+Fisheries+82+Riccarton+Rd+Christchurch",
-    "notes": "Scanned 2026-07-25: discovery only, deal scan pending.",
+    "notes": "Scanned 2026-07-25: discovery only, deal scan pending. Checked 2026-12-11: website read, no weekly deals or events listed. Family fishmonger and chippie since 1950. 'Special of the Day' is phone-only with no price, so not a deal. No Bing search spent on this one; the site settled it.",
     "lat": -43.5292809,
-    "lng": 172.605214
+    "lng": 172.605214,
+    "phone": "03 348 5632"
   },
   {
     "venue": "Fresco Fisheries",
@@ -8155,7 +8199,8 @@
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Kebab+Bites+249A+Riccarton+Rd+Christchurch",
     "notes": "Scanned 2026-07-25: discovery only, deal scan pending. Checked 2026-12-11: no own website, Facebook or Instagram still to be read. Student-belt kebab shop. Facebook may show a standing in-store challenge or prize wheel; confirm days and terms there before anything is added.",
     "lat": -43.5309796,
-    "lng": 172.5859492
+    "lng": 172.5859492,
+    "phone": "03 926 3346"
   },
   {
     "venue": "Crispy Chicken",
@@ -8247,9 +8292,10 @@
     "is_chain": false,
     "google_rating": 4.7,
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Riccarton+Fish+and+Chips+249B+Riccarton+Rd+Christchurch",
-    "notes": "Scanned 2026-07-25: discovery only, deal scan pending.",
+    "notes": "Scanned 2026-07-25: discovery only, deal scan pending. Checked 2026-12-11: no website, Facebook or Instagram found. Trading fish and chip shop at the former Big Gary's site; no channels online, verified nil. Big Gary's Facebook (facebook.com/biggarys) is the old business, not this one.",
     "lat": -43.530985,
-    "lng": 172.5858988
+    "lng": 172.5858988,
+    "phone": "03 341 8266"
   },
   {
     "venue": "Pepe's Mexican Grill",
@@ -8791,13 +8837,14 @@
     "category_hint": "takeaway",
     "website": null,
     "facebook": null,
-    "instagram": null,
+    "instagram": "https://www.instagram.com/sweeet.oasis/",
     "is_chain": false,
     "google_rating": 3.9,
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Sweet+Oasis+33+Riccarton+Rd+Christchurch",
-    "notes": "Scanned 2026-07-25: discovery only, deal scan pending.",
+    "notes": "Scanned 2026-07-25: discovery only, deal scan pending. Checked 2026-12-11: no own website, Facebook or Instagram still to be read. Bubble tea and dessert counter inside Mobil Riccarton (opened Feb 2025). Only a Facebook reel surfaced (facebook.com/reel/1163393858765445/, 10 Feb 2025 opening post), not a page URL; read the Instagram for any weekly of",
     "lat": -43.5292809,
-    "lng": 172.605214
+    "lng": 172.605214,
+    "phone": "022 183 9189"
   },
   {
     "venue": "Hey! I am yogost Christchurch",
@@ -8836,14 +8883,15 @@
     "address": "111A Riccarton Rd, Riccarton, Christchurch",
     "category_hint": "takeaway",
     "website": null,
-    "facebook": null,
+    "facebook": "https://www.facebook.com/wuchachch/",
     "instagram": null,
     "is_chain": false,
     "google_rating": 3.8,
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Wucha+Christchurch+111A+Riccarton+Rd+Christchurch",
-    "notes": "Scanned 2026-07-25: discovery only, deal scan pending.",
+    "notes": "Scanned 2026-07-25: discovery only, deal scan pending. Checked 2026-12-11: no own website, Facebook or Instagram still to be read. WuCha is a multi-city bubble tea brand; flagged under chains, so no social read queued.",
     "lat": -43.5298852,
-    "lng": 172.6001037
+    "lng": 172.6001037,
+    "phone": "03 222 2989"
   },
   {
     "venue": "Ben Gong Queen's Tea Church Corner",
@@ -8943,12 +8991,12 @@
     "address": "Westfield Riccarton, 129 Riccarton Rd, Riccarton, Christchurch",
     "category_hint": "takeaway",
     "website": null,
-    "facebook": null,
-    "instagram": null,
+    "facebook": "https://www.facebook.com/p/Phat-Phillip-100066992282975/",
+    "instagram": "https://www.instagram.com/phatphillipnz/",
     "is_chain": false,
     "google_rating": 4.2,
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Phat+Phillip+Westfield+Riccarton+Christchurch",
-    "notes": "Scanned 2026-07-25: discovery only, deal scan pending. Westfield food court.",
+    "notes": "Scanned 2026-07-25: discovery only, deal scan pending. Westfield food court. Checked 2026-12-11: no own website, Facebook or Instagram still to be read. Mall dessert chain with 8 NZ stores in 4 regions; flagged as a national chain, no deal scan needed.",
     "lat": -43.530944,
     "lng": 172.6003038
   },
@@ -8963,7 +9011,7 @@
     "is_chain": false,
     "google_rating": 5.0,
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Smelvins+7+Centennial+Ave+Christchurch",
-    "notes": "Scanned 2026-07-25: discovery only, deal scan pending. Novelty name (barbershop + pizzeria + dog kennel combo), only 11 reviews - very new.",
+    "notes": "Scanned 2026-07-25: discovery only, deal scan pending. Novelty name (barbershop + pizzeria + dog kennel combo), only 11 reviews - very new. Checked 2026-12-11: not a walk-in food or drink venue. Novelty 'barbershop + pizzeria + dog kennel' listing that has since vanished from Google Maps; almost certainly a joke listing at a private address. Suggest dropping it rather than keeping it as a venue.",
     "lat": -43.5349669,
     "lng": 172.5911241
   },
@@ -9162,9 +9210,10 @@
     "is_chain": false,
     "google_rating": null,
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Roast+Ease+Bush+Inn+Centre+Christchurch",
-    "notes": "Scanned 2026-07-25: found via Bush Inn Centre store directory. Discovery only.",
+    "notes": "Scanned 2026-07-25: found via Bush Inn Centre store directory. Discovery only. Checked 2026-12-11: no website, Facebook or Instagram found. Still trading; now sells Sichuan dishes beside the roasts (Maps name carries 成都味, reviews mention Chengdu food). No channels of its own; verified nil.",
     "lat": -43.5303935,
-    "lng": 172.5753045
+    "lng": 172.5753045,
+    "phone": "03 348 8045"
   },
   {
     "venue": "The Sushi Company",
@@ -9172,14 +9221,15 @@
     "address": "Bush Inn Centre, cnr Riccarton Rd & Waimairi Rd, Upper Riccarton, Christchurch",
     "category_hint": "takeaway",
     "website": null,
-    "facebook": null,
+    "facebook": "https://www.facebook.com/thesushicompanynz/",
     "instagram": null,
     "is_chain": false,
     "google_rating": null,
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=The+Sushi+Company+Bush+Inn+Centre+Christchurch",
-    "notes": "Scanned 2026-07-25: found via Bush Inn Centre store directory. Discovery only.",
+    "notes": "Scanned 2026-07-25: found via Bush Inn Centre store directory. Discovery only. Checked 2026-12-11: no own website, Facebook or Instagram still to be read. Bush Inn Centre sushi and poke bowl counter, daytime only. Facebook is its only channel; read it for any weekday lunch offer.",
     "lat": -43.5353685,
-    "lng": 172.4979183
+    "lng": 172.4979183,
+    "phone": "03 348 8468"
   },
   {
     "venue": "Shanghai Street Dumplings",
@@ -9797,14 +9847,15 @@
     "address": "11/35 Illinois Dr, Rolleston",
     "category_hint": "takeaway",
     "website": null,
-    "facebook": null,
+    "facebook": "https://www.facebook.com/sushifactoryrolleston/",
     "instagram": null,
     "is_chain": false,
     "google_rating": 4.2,
     "google_maps_url": null,
-    "notes": "Scanned 2026-07-25: no active social presence found beyond delivery-app listings. No deal found.",
+    "notes": "Scanned 2026-07-25: no active social presence found beyond delivery-app listings. No deal found. Checked 2026-12-11: no own website, Facebook or Instagram still to be read. Weekday lunch sushi takeaway in the Izone business park; Facebook is its only channel. Low priority.",
     "lat": -43.5810805,
-    "lng": 172.3661843
+    "lng": 172.3661843,
+    "phone": "03 420 6669"
   },
   {
     "venue": "St Pierres Sushi (Rolleston)",
@@ -9856,13 +9907,13 @@
     "suburb": "Rolleston",
     "address": "Selwyn Rd, Rolleston",
     "category_hint": "takeaway",
-    "website": null,
-    "facebook": null,
-    "instagram": null,
+    "website": "https://burgerone.nz/",
+    "facebook": "https://www.facebook.com/burgeronenz",
+    "instagram": "https://www.instagram.com/burgeronenz",
     "is_chain": false,
     "google_rating": 5.0,
     "google_maps_url": null,
-    "notes": "Scanned 2026-07-25: very new/low-review-count listing (2 reviews); no clear dedicated social page found distinguishable from noise - no deal confirmed. Flagged for a future recheck.",
+    "notes": "Scanned 2026-07-25: very new/low-review-count listing (2 reviews); no clear dedicated social page found distinguishable from noise - no deal confirmed. Flagged for a future recheck. Checked 2026-12-11: not a walk-in food or drink venue. Delivery-only burger kitchen (a directory puts it at 14 Dodd Road). Not a walk-in venue; keep off the deals site unless it opens a counter.",
     "lat": -43.600721,
     "lng": 172.3999216
   },
@@ -9932,14 +9983,15 @@
     "address": "8 Chaucer St, Rolleston",
     "category_hint": "takeaway",
     "website": null,
-    "facebook": null,
+    "facebook": "https://www.facebook.com/Rolleston-Food-Bar-309242476644082/",
     "instagram": null,
     "is_chain": false,
     "google_rating": 3.9,
     "google_maps_url": null,
-    "notes": "Scanned 2026-07-25: no specials publicly listed; no active social media found.",
+    "notes": "Scanned 2026-07-25: no specials publicly listed; no active social media found. Checked 2026-12-11: no own website, Facebook or Instagram still to be read. Fish and chip takeaway. The July note found no active social; the Facebook page exists but its activity is unknown. Low priority.",
     "lat": -43.5924438,
-    "lng": 172.3766244
+    "lng": 172.3766244,
+    "phone": "03 347 8640"
   },
   {
     "venue": "Rolleston Bakery",
@@ -10546,7 +10598,7 @@
     "is_chain": false,
     "google_rating": 3.3,
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Burger+Junction+159+Cranford+St+Christchurch",
-    "notes": "Scanned 2026-07-25: no active social media found; marked closed on Uber Eats as of 30 Jan 2026. Possibly closed/defunct - flagged, not confirmed. No deals or events found.",
+    "notes": "Scanned 2026-07-25: no active social media found; marked closed on Uber Eats as of 30 Jan 2026. Possibly closed/defunct - flagged, not confirmed. No deals or events found. Checked 2026-12-11: not a walk-in food or drink venue. Delivery-app burger brand run out of a shared kitchen at 159 Cranford St, not a walk-in venue. Not confirmed closed; drop from the venue list unless a shopfront turns up.",
     "lat": -43.5063035,
     "lng": 172.6358792
   },
@@ -10555,15 +10607,16 @@
     "suburb": "St Albans",
     "address": "159 Cranford St, St Albans, Christchurch",
     "category_hint": "takeaway",
-    "website": null,
-    "facebook": null,
+    "website": "https://www.souvlakilicious.co.nz/",
+    "facebook": "https://www.facebook.com/jagdhillonz/",
     "instagram": null,
     "is_chain": false,
     "google_rating": 4.0,
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Souvlaki+Licious+159+Cranford+St+Christchurch",
-    "notes": "Scanned 2026-07-25: Uber Eats app shows a 'buy 1 get 1 free cheesy bread' promo but that is a delivery-app-specific offer, not confirmed on the venue's own channel. No deals or events found.",
+    "notes": "Scanned 2026-07-25: Uber Eats app shows a 'buy 1 get 1 free cheesy bread' promo but that is a delivery-app-specific offer, not confirmed on the venue's own channel. No deals or events found. Checked 2026-12-11: website read, no weekly deals or events listed. Late-night kebab takeaway, trading. The July 'buy 1 get 1 free cheesy bread' was an Uber Eats promo and is not on its own site.",
     "lat": -43.5063035,
-    "lng": 172.6358792
+    "lng": 172.6358792,
+    "phone": "03 386 1177"
   },
   {
     "venue": "Black Dice Eatery",
@@ -10951,14 +11004,15 @@
     "address": "22A Esplanade, Sumner, Christchurch 8081",
     "category_hint": "takeaway",
     "website": null,
-    "facebook": null,
+    "facebook": "https://www.facebook.com/pages/Sumner-Icecream-Parlour-Takeaways/2401106623307688/",
     "instagram": null,
     "is_chain": false,
     "google_rating": 4.0,
     "google_maps_url": null,
-    "notes": "Scanned 2026-07-25: No working website found; the one Facebook page candidate found (christchurchrealfruiticecream) is private/inaccessible. No Instagram account found. No deal information available via any channel - low online footprint.",
+    "notes": "Scanned 2026-07-25: No working website found; the one Facebook page candidate found (christchurchrealfruiticecream) is private/inaccessible. No Instagram account found. No deal information available via any channel - low online footprint. Checked 2026-12-11: no own website, Facebook or Instagram still to be read. Beachfront ice cream and fish and chip takeaway. The only channel is a thin Facebook page (the July run's christchurchrealfruiticecream candidate was private). Low priority.",
     "lat": -43.5670723,
-    "lng": 172.7591533
+    "lng": 172.7591533,
+    "phone": "03 326 5358"
   },
   {
     "venue": "Red Snapper",
@@ -11236,15 +11290,16 @@
     "suburb": "Sydenham",
     "address": "3/303 Colombo Street, Sydenham, Christchurch 8023",
     "category_hint": "takeaway",
-    "website": null,
-    "facebook": null,
+    "website": "https://onesushi.co.nz/",
+    "facebook": "https://www.facebook.com/OneSushiNZ/",
     "instagram": null,
     "is_chain": false,
     "google_rating": 4.9,
     "google_maps_url": null,
-    "notes": "Scanned 2026-07-25: only offer found is an Uber Eats platform promo (30% off $25+ delivery) - a delivery-platform discount, not a venue-run day+time deal, so not recorded.",
+    "notes": "Scanned 2026-07-25: only offer found is an Uber Eats platform promo (30% off $25+ delivery) - a delivery-platform discount, not a venue-run day+time deal, so not recorded. Checked 2026-12-11: website read, no weekly deals or events listed. Christchurch outlet of a Wellington-based sushi franchise (9+ stores); flagged under chains. Only offer seen in July was an Uber Eats platform promo.",
     "lat": -43.5494681,
-    "lng": 172.6362636
+    "lng": 172.6362636,
+    "phone": "03 271 0400"
   },
   {
     "venue": "Little Vietnam Colombo",
@@ -11266,16 +11321,17 @@
     "suburb": "Sydenham",
     "address": "239d Colombo Street, Sydenham, Christchurch 8023",
     "category_hint": "takeaway",
-    "website": null,
-    "facebook": null,
+    "website": "https://brothersmediterranean.co.nz/",
+    "facebook": "https://www.facebook.com/p/Brothers-mediterranean-kitchen-61569881931622/",
     "instagram": null,
     "is_chain": false,
     "google_rating": 4.6,
     "google_maps_url": null,
     "status": "rebranded",
-    "notes": "Scanned 2026-07-25: this Google Maps listing ('Mediterranean Kitchen') appears to have rebranded on the ground - current signage/socials found under 'Aslan 57 Mediterranean Kitchen' and more recently 'Brothers Mediterranean Kitchen', same 239d Colombo St address. A 'Buy 1 Get 2nd 50% off' kebab promo was seen but with no day/time restriction stated and rebrand history unclear, so not recorded as a deal - flagged for a DB name update.",
+    "notes": "Scanned 2026-07-25: this Google Maps listing ('Mediterranean Kitchen') appears to have rebranded on the ground - current signage/socials found under 'Aslan 57 Mediterranean Kitchen' and more recently 'Brothers Mediterranean Kitchen', same 239d Colombo St address. A 'Buy 1 Get 2nd 50% off' kebab promo was seen but with no day/time restriction stated and rebrand history unclear, so not recorded as a deal - flagged for a DB name update. Checked 2026-12-11: website read, no weekly deals or events listed. Same business now trading as Brothers Mediterranean Kitchen (earlier Aslan 57); DB name update still wanted. Only the Facebook 'special offers' post could hold a real day deal.",
     "lat": -43.5439366,
-    "lng": 172.636868
+    "lng": 172.636868,
+    "phone": "03 420 1102"
   },
   {
     "venue": "Formaggio's",
@@ -11297,13 +11353,13 @@
     "suburb": "Sydenham",
     "address": "15 Sandyford Street, Sydenham, Christchurch 8023",
     "category_hint": "takeaway",
-    "website": null,
-    "facebook": null,
+    "website": "https://gussyspizza.co.nz/",
+    "facebook": "https://www.facebook.com/p/Gussys-Pizza-61596172553763/",
     "instagram": null,
     "is_chain": false,
     "google_rating": 5.0,
     "google_maps_url": null,
-    "notes": "Scanned 2026-07-25: shares an address with Papa's Smashies (same garage-kitchen site, possibly a rotating/pop-up food operation). Google rate-limited mid-scan before a deal check could be completed - flagged for a recheck.",
+    "notes": "Scanned 2026-07-25: shares an address with Papa's Smashies (same garage-kitchen site, possibly a rotating/pop-up food operation). Google rate-limited mid-scan before a deal check could be completed - flagged for a recheck. Checked 2026-12-11: website read, no weekly deals or events listed. Trading and well reviewed (NZ Herald best new openings 2026). Uber Eats also lists a 'Gussys Pizza (St Asaph)' store, possibly a second kitchen. Not a pop-up: it has its own site and hours.",
     "lat": -43.5424695,
     "lng": 172.6333431
   },
@@ -11423,9 +11479,10 @@
     "is_chain": false,
     "google_rating": 4.5,
     "google_maps_url": null,
-    "notes": "Scanned 2026-07-25: rice-ball/teriyaki takeaway, hours 8am-8pm daily. No current promotions found; Google's own AI summary confirms none advertised.",
+    "notes": "Scanned 2026-07-25: rice-ball/teriyaki takeaway, hours 8am-8pm daily. No current promotions found; Google's own AI summary confirms none advertised. Checked 2026-12-11: no website, Facebook or Instagram found. Trading sushi and rice-ball shop with no channels of its own; verified nil.",
     "lat": -43.5499106,
-    "lng": 172.6361448
+    "lng": 172.6361448,
+    "phone": "03 337 5678"
   },
   {
     "venue": "Papa's Smashies",
@@ -11538,14 +11595,15 @@
     "address": "119 Wordsworth Street, Sydenham, Christchurch 8023",
     "category_hint": "takeaway",
     "website": null,
-    "facebook": null,
+    "facebook": "https://www.facebook.com/p/Huks-Premium-Takeaway-61563182564679/",
     "instagram": null,
     "is_chain": false,
     "google_rating": 4.3,
     "google_maps_url": null,
-    "notes": "Scanned 2026-07-25: halal takeaway, very small web/social footprint - no search results returned at all for a deal/special query. No deal found.",
+    "notes": "Scanned 2026-07-25: halal takeaway, very small web/social footprint - no search results returned at all for a deal/special query. No deal found. Checked 2026-12-11: no own website, Facebook or Instagram still to be read. Fijian-Indian style halal takeaway, still trading. Facebook is the only channel to read for a weekday special.",
     "lat": -43.5446016,
-    "lng": 172.6403782
+    "lng": 172.6403782,
+    "phone": "021 863 416"
   },
   {
     "venue": "Sydenham Bakery",
@@ -11722,15 +11780,16 @@
     "suburb": "Sydenham",
     "address": "363 Colombo Street, Sydenham, Christchurch 8023",
     "category_hint": "takeaway",
-    "website": null,
-    "facebook": null,
-    "instagram": null,
+    "website": "https://theserioussandwich.nz/",
+    "facebook": "https://www.facebook.com/theserioussandwich",
+    "instagram": "https://www.instagram.com/theserious.sandwich/",
     "is_chain": false,
     "google_rating": null,
     "google_maps_url": null,
-    "notes": "Discovered 2026-07-25 via The Colombo mall directory. Confirmed address via Google Maps. Google rate-limited the session before a deal check could run - flagged for a recheck.",
+    "notes": "Discovered 2026-07-25 via The Colombo mall directory. Confirmed address via Google Maps. Google rate-limited the session before a deal check could run - flagged for a recheck. Checked 2026-12-11: website read, no weekly deals or events listed. Gourmet sandwich and coffee counter in The Colombo; any recurring special would be on Instagram (a second handle, instagram.com/theserioussandwich/, is also linked).",
     "lat": -43.546116,
-    "lng": 172.636538
+    "lng": 172.636538,
+    "phone": "022 593 2902"
   },
   {
     "venue": "Mr Sushi",
