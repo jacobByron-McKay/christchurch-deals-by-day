@@ -8,51 +8,51 @@ The site deliberately lists small independent local businesses. Deals from very 
 
 ## What is on the site right now
 
-As at 2026-12-10:
+As at 2026-12-11:
 
-- **438 deals** across **142 venues**
-- **824 venues** tracked in total
-- **166 dated events** in the community calendar
+- **494 deals** across **152 venues**
+- **819 venues** tracked in total
+- **185 dated events** in the community calendar
 
 ### Deals by day of the week
 
-- **Monday**: 40 deals
-- **Tuesday**: 76 deals
-- **Wednesday**: 65 deals
-- **Thursday**: 60 deals
-- **Friday**: 52 deals
-- **Saturday**: 34 deals
-- **Sunday**: 53 deals
-- **Every day** (runs all week): 58 deals
+- **Monday**: 47 deals
+- **Tuesday**: 84 deals
+- **Wednesday**: 75 deals
+- **Thursday**: 67 deals
+- **Friday**: 60 deals
+- **Saturday**: 40 deals
+- **Sunday**: 60 deals
+- **Every day** (runs all week): 61 deals
 
 ### Deals by category
 
-- **Food deals**: 206
-- **Entertainment, live music and gigs**: 89
-- **Happy hours**: 79
-- **General discounts**: 32
-- **Drink deals**: 30
+- **Food deals**: 244
+- **Entertainment, live music and gigs**: 94
+- **Happy hours**: 89
+- **General discounts**: 34
+- **Drink deals**: 31
 - **Quiz nights and activities**: 2
 
 ### Deals by suburb
 
-- **Christchurch CBD**: 101 deals
-- **Riccarton**: 67 deals
+- **Christchurch CBD**: 134 deals
+- **Riccarton**: 80 deals
 - **Kaiapoi**: 42 deals
-- **Cashmere / Barrington**: 30 deals
+- **Cashmere / Barrington**: 35 deals
 - **Merivale**: 26 deals
 - **Rolleston**: 24 deals
+- **Sydenham**: 22 deals
 - **Hornby**: 21 deals
 - **St Albans**: 20 deals
-- **Sydenham**: 19 deals
 - **New Brighton**: 17 deals
 - **Papanui**: 16 deals
 - **Rangiora**: 14 deals
 - **Parklands**: 12 deals
 - **Ferrymead / Redcliffs**: 10 deals
 - **Addington**: 9 deals
+- **Lyttelton**: 6 deals
 - **Halswell**: 4 deals
-- **Lyttelton**: 4 deals
 - **Sumner**: 2 deals
 
 ## Key pages
@@ -64,15 +64,15 @@ As at 2026-12-10:
 
 Static pages, no JavaScript required, each listing that day's deals grouped by suburb with times, prices and a link to the venue page.
 
-- [What's on in Christchurch on a Monday](https://christchurch-deals-by-day.co.nz/monday-deals/): 98 deals.
-- [What's on in Christchurch on a Tuesday](https://christchurch-deals-by-day.co.nz/tuesday-deals/): 134 deals.
-- [What's on in Christchurch on a Wednesday](https://christchurch-deals-by-day.co.nz/wednesday-deals/): 123 deals.
-- [What's on in Christchurch on a Thursday](https://christchurch-deals-by-day.co.nz/thursday-deals/): 118 deals.
-- [What's on in Christchurch on a Friday](https://christchurch-deals-by-day.co.nz/friday-deals/): 110 deals.
-- [What's on in Christchurch on a Saturday](https://christchurch-deals-by-day.co.nz/saturday-deals/): 92 deals.
-- [What's on in Christchurch on a Sunday](https://christchurch-deals-by-day.co.nz/sunday-deals/): 111 deals.
-- [Happy hours in Christchurch](https://christchurch-deals-by-day.co.nz/happy-hours/): 79 deals.
-- [Quiz nights in Christchurch](https://christchurch-deals-by-day.co.nz/quiz-nights/): 25 deals.
+- [What's on in Christchurch on a Monday](https://christchurch-deals-by-day.co.nz/monday-deals/): 108 deals.
+- [What's on in Christchurch on a Tuesday](https://christchurch-deals-by-day.co.nz/tuesday-deals/): 145 deals.
+- [What's on in Christchurch on a Wednesday](https://christchurch-deals-by-day.co.nz/wednesday-deals/): 136 deals.
+- [What's on in Christchurch on a Thursday](https://christchurch-deals-by-day.co.nz/thursday-deals/): 128 deals.
+- [What's on in Christchurch on a Friday](https://christchurch-deals-by-day.co.nz/friday-deals/): 121 deals.
+- [What's on in Christchurch on a Saturday](https://christchurch-deals-by-day.co.nz/saturday-deals/): 101 deals.
+- [What's on in Christchurch on a Sunday](https://christchurch-deals-by-day.co.nz/sunday-deals/): 121 deals.
+- [Happy hours in Christchurch](https://christchurch-deals-by-day.co.nz/happy-hours/): 89 deals.
+- [Quiz nights in Christchurch](https://christchurch-deals-by-day.co.nz/quiz-nights/): 26 deals.
 - [All days and categories](https://christchurch-deals-by-day.co.nz/deals-index.html)
 - [Hub sitemap](https://christchurch-deals-by-day.co.nz/sitemap-hubs.xml)
 
@@ -80,10 +80,12 @@ Static pages, no JavaScript required, each listing that day's deals grouped by s
 
 Each venue with deals has its own static HTML page listing that venue's deals with days, times, prices and the source they were verified from, plus its address, phone, Google rating and links. These pages are plain server-rendered HTML and carry schema.org structured data, so they are readable without JavaScript.
 
+- [Spagalimis Pizzeria Restaurant and Bar, Christchurch CBD - 19 deals](https://christchurch-deals-by-day.co.nz/venue/spagalimis-pizzeria-restaurant-and-bar.html)
 - [Mayor Of Ale, Riccarton - 14 deals](https://christchurch-deals-by-day.co.nz/venue/mayor-of-ale.html)
 - [Protocol Restaurant, Bar, Function Room, Cashmere / Barrington - 14 deals](https://christchurch-deals-by-day.co.nz/venue/protocol-restaurant-bar-function-room.html)
 - [Queenspark Tavern, Parklands - 11 deals](https://christchurch-deals-by-day.co.nz/venue/queenspark-tavern.html)
 - [Fuji Buffet & Bar, Riccarton - 9 deals](https://christchurch-deals-by-day.co.nz/venue/fuji-buffet-and-bar.html)
+- [Burger Station, Riccarton - 8 deals](https://christchurch-deals-by-day.co.nz/venue/burger-station.html)
 - [Cranford Ale House, St Albans - 8 deals](https://christchurch-deals-by-day.co.nz/venue/cranford-ale-house.html)
 - [Rambler, Christchurch CBD - 8 deals](https://christchurch-deals-by-day.co.nz/venue/rambler.html)
 - [The Platform Brew Bar, Kaiapoi - 8 deals](https://christchurch-deals-by-day.co.nz/venue/the-platform-brew-bar.html)
@@ -97,6 +99,7 @@ Each venue with deals has its own static HTML page listing that venue's deals wi
 - [Tutto Bene, Merivale - 7 deals](https://christchurch-deals-by-day.co.nz/venue/tutto-bene.html)
 - [Bailies Bar and Restaurant, St Albans - 6 deals](https://christchurch-deals-by-day.co.nz/venue/bailies-bar-and-restaurant.html)
 - [Bombay Butler Sydenham, Sydenham - 6 deals](https://christchurch-deals-by-day.co.nz/venue/bombay-butler-sydenham.html)
+- [Kong, Christchurch CBD - 6 deals](https://christchurch-deals-by-day.co.nz/venue/kong.html)
 - [Maree Thai Restaurant, Kaiapoi - 6 deals](https://christchurch-deals-by-day.co.nz/venue/maree-thai-restaurant.html)
 - [Mr. Brightside Rooftop Bar, Christchurch CBD - 6 deals](https://christchurch-deals-by-day.co.nz/venue/mr-brightside-rooftop-bar.html)
 - [New Brighton Club, New Brighton - 6 deals](https://christchurch-deals-by-day.co.nz/venue/new-brighton-club.html)
@@ -105,15 +108,18 @@ Each venue with deals has its own static HTML page listing that venue's deals wi
 - [The Loft Bar, Christchurch CBD - 6 deals](https://christchurch-deals-by-day.co.nz/venue/the-loft-bar.html)
 - [Winnie Bagoes City, Christchurch CBD - 6 deals](https://christchurch-deals-by-day.co.nz/venue/winnie-bagoes-city.html)
 - [Aikmans Merivale, Merivale - 5 deals](https://christchurch-deals-by-day.co.nz/venue/aikmans-merivale.html)
+- [Arlo, Cashmere / Barrington - 5 deals](https://christchurch-deals-by-day.co.nz/venue/arlo.html)
 - [Bar Franco, Christchurch CBD - 5 deals](https://christchurch-deals-by-day.co.nz/venue/bar-franco.html)
 - [Casa Publica, Christchurch CBD - 5 deals](https://christchurch-deals-by-day.co.nz/venue/casa-publica.html)
 - [Chillingworth Road, Papanui - 5 deals](https://christchurch-deals-by-day.co.nz/venue/chillingworth-road.html)
 - [GOGI Korean BBQ & Karaoke, Christchurch CBD - 5 deals](https://christchurch-deals-by-day.co.nz/venue/gogi-korean-bbq-and-karaoke.html)
 - [Joyful Restaurant, Riccarton - 5 deals](https://christchurch-deals-by-day.co.nz/venue/joyful-restaurant.html)
 - [JuMak, Riccarton - 5 deals](https://christchurch-deals-by-day.co.nz/venue/jumak.html)
+- [Kum Pun Thai Restaurant, Christchurch CBD - 5 deals](https://christchurch-deals-by-day.co.nz/venue/kum-pun-thai-restaurant.html)
 - [Muy Muy, Christchurch CBD - 5 deals](https://christchurch-deals-by-day.co.nz/venue/muy-muy.html)
 - [Siri Thai Restaurant, Rangiora - 5 deals](https://christchurch-deals-by-day.co.nz/venue/siri-thai-restaurant.html)
 - [Temp's Bar, Hornby - 5 deals](https://christchurch-deals-by-day.co.nz/venue/temp-s-bar.html)
+- [Thai Chef's Restaurant Christchurch, Riccarton - 5 deals](https://christchurch-deals-by-day.co.nz/venue/thai-chef-s-restaurant-christchurch.html)
 - [The Brewers Christchurch Bar Pub & Restaurant, Merivale - 5 deals](https://christchurch-deals-by-day.co.nz/venue/the-brewers-christchurch-bar-pub-and-restaurant.html)
 - [The Goldfinch, Christchurch CBD - 5 deals](https://christchurch-deals-by-day.co.nz/venue/the-goldfinch.html)
 - [The Hoi Polloi Bar and Bistro, St Albans - 5 deals](https://christchurch-deals-by-day.co.nz/venue/the-hoi-polloi-bar-and-bistro.html)
@@ -131,6 +137,7 @@ Each venue with deals has its own static HTML page listing that venue's deals wi
 - [The Rock Rolleston & Quartz Restaurant, Rolleston - 4 deals](https://christchurch-deals-by-day.co.nz/venue/the-rock-rolleston-and-quartz-restaurant.html)
 - [The Rolly Inn, Rolleston - 4 deals](https://christchurch-deals-by-day.co.nz/venue/the-rolly-inn.html)
 - [291 Bar and Restaurant, Addington - 3 deals](https://christchurch-deals-by-day.co.nz/venue/291-bar-and-restaurant.html)
+- [A Rolling Stone, Sydenham - 3 deals](https://christchurch-deals-by-day.co.nz/venue/a-rolling-stone.html)
 - [Aifa's Kitchen, New Brighton - 3 deals](https://christchurch-deals-by-day.co.nz/venue/aifa-s-kitchen.html)
 - [Buzz Pizzeria Kaiapoi, Kaiapoi - 3 deals](https://christchurch-deals-by-day.co.nz/venue/buzz-pizzeria-kaiapoi.html)
 - [Dux Central, Christchurch CBD - 3 deals](https://christchurch-deals-by-day.co.nz/venue/dux-central.html)
@@ -142,6 +149,7 @@ Each venue with deals has its own static HTML page listing that venue's deals wi
 - [Pineacres Restaurant & Bar, Kaiapoi - 3 deals](https://christchurch-deals-by-day.co.nz/venue/pineacres-restaurant-and-bar.html)
 - [Pink Lady Rooftop, Christchurch CBD - 3 deals](https://christchurch-deals-by-day.co.nz/venue/pink-lady-rooftop.html)
 - [At Tonys Japanese Restaurant, Riccarton - 2 deals](https://christchurch-deals-by-day.co.nz/venue/at-tonys-japanese-restaurant.html)
+- [Botanic, Christchurch CBD - 2 deals](https://christchurch-deals-by-day.co.nz/venue/botanic.html)
 - [Burgers & Beers Inc. Colombo, Sydenham - 2 deals](https://christchurch-deals-by-day.co.nz/venue/burgers-and-beers-inc-colombo.html)
 - [Evil Genius, Ferrymead / Redcliffs - 2 deals](https://christchurch-deals-by-day.co.nz/venue/evil-genius.html)
 - [Full Monty's Rolleston, Rolleston - 2 deals](https://christchurch-deals-by-day.co.nz/venue/full-monty-s-rolleston.html)
@@ -158,6 +166,7 @@ Each venue with deals has its own static HTML page listing that venue's deals wi
 - [ten27, Ferrymead / Redcliffs - 2 deals](https://christchurch-deals-by-day.co.nz/venue/ten27.html)
 - [Thai Orchid Restaurant, Riccarton - 2 deals](https://christchurch-deals-by-day.co.nz/venue/thai-orchid-restaurant.html)
 - [Thai Rendezvous on Barrington, Cashmere / Barrington - 2 deals](https://christchurch-deals-by-day.co.nz/venue/thai-rendezvous-on-barrington.html)
+- [The Commoners Bar and Restaurant, Lyttelton - 2 deals](https://christchurch-deals-by-day.co.nz/venue/the-commoners-bar-and-restaurant.html)
 - [Two Thumb Brewing - Rolleston, Rolleston - 2 deals](https://christchurch-deals-by-day.co.nz/venue/two-thumb-brewing-rolleston.html)
 - [Vesuvio Jazz & Tapas Bar, Merivale - 2 deals](https://christchurch-deals-by-day.co.nz/venue/vesuvio-jazz-and-tapas-bar.html)
 - [Aroma Delight Indian Takeaway's Hornby, Hornby - 1 deal](https://christchurch-deals-by-day.co.nz/venue/aroma-delight-indian-takeaway-s-hornby.html)
@@ -220,6 +229,7 @@ Each venue with deals has its own static HTML page listing that venue's deals wi
 - [Two Thumb Brewing Co. on Manchester, Christchurch CBD - 1 deal](https://christchurch-deals-by-day.co.nz/venue/two-thumb-brewing-co-on-manchester.html)
 - [Two Thumb Brewing on Colombo, Sydenham - 1 deal](https://christchurch-deals-by-day.co.nz/venue/two-thumb-brewing-on-colombo.html)
 - [W5 Fish & Chips, Papanui - 1 deal](https://christchurch-deals-by-day.co.nz/venue/w5-fish-and-chips.html)
+- [Waffle Haus New Regent St, Christchurch CBD - 1 deal](https://christchurch-deals-by-day.co.nz/venue/waffle-haus-new-regent-st.html)
 - [Waffle Haus The Colombo, Sydenham - 1 deal](https://christchurch-deals-by-day.co.nz/venue/waffle-haus-the-colombo.html)
 - [Winnie Bagoes Ferrymead, Ferrymead / Redcliffs - 1 deal](https://christchurch-deals-by-day.co.nz/venue/winnie-bagoes-ferrymead.html)
 
