@@ -3274,5 +3274,37 @@
     "source_quote": "Hatarei / Sat 20th Mixed Doubles ft. Hotel Emily & Lovers Anonymous",
     "verified_date": "2026-12-11",
     "confidence": "high"
+  },
+  {
+    "venue": "Rangiora Race Course",
+    "suburb": "Rangiora",
+    "address": "312 Lehmans Road, Rangiora 7400",
+    "date": "2027-01-01",
+    "title": "Rangiora Harness Racing Club race meeting",
+    "desc": "Harness race meeting at Rangiora Racecourse on Friday 1 January 2027. Start time not yet published.",
+    "start": null,
+    "end": null,
+    "category": "entertainment",
+    "annual": false,
+    "source_url": "https://www.rangioraharness.com/race-meetings",
+    "source_quote": "Friday 1 January 2027",
+    "verified_date": "2026-12-15",
+    "confidence": "high"
+  },
+  {
+    "venue": "Rangiora Race Course",
+    "suburb": "Rangiora",
+    "address": "312 Lehmans Road, Rangiora 7400",
+    "date": "2027-02-28",
+    "title": "Rangiora Harness Racing Club race meeting (grass track)",
+    "desc": "Harness race meeting on the grass track at Rangiora Racecourse on Sunday 28 February 2027. Start time not yet published.",
+    "start": null,
+    "end": null,
+    "category": "entertainment",
+    "annual": false,
+    "source_url": "https://www.rangioraharness.com/race-meetings",
+    "source_quote": "Sunday 28 February 2027 Grass Track",
+    "verified_date": "2026-12-15",
+    "confidence": "high"
   }
 ]

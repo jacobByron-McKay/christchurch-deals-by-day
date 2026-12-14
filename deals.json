@@ -9068,5 +9068,41 @@
     "source_quote": "Save some plastic and bring in your own containers to receive $15 curries. Just make sure to call ahead!",
     "verified_date": "2026-12-11",
     "confidence": "medium"
+  },
+  {
+    "venue": "Good Times Comedy Club",
+    "suburb": "Christchurch CBD",
+    "address": "224 St Asaph Street, Christchurch Central City",
+    "day": "Wednesday",
+    "date": null,
+    "month_day": null,
+    "type": "weekly",
+    "title": "Fresh Comedy Open Mic",
+    "desc": "Weekly open mic comedy night with a big line up of comedians, $5 entry, from 7pm.",
+    "start": "19:00",
+    "end": null,
+    "category": "entertainment",
+    "source_url": "https://goodtimescomedyclub.co.nz/",
+    "source_quote": "FRESH COMEDY WEEKLY OPEN MIC WITH A HUGE LINE UP OF COMEDIANS $5 ENTRY EVERY WEDNESDAY @ 7PM",
+    "verified_date": "2026-12-15",
+    "confidence": "high"
+  },
+  {
+    "venue": "Good Times Comedy Club",
+    "suburb": "Christchurch CBD",
+    "address": "224 St Asaph Street, Christchurch Central City",
+    "day": "Saturday",
+    "date": null,
+    "month_day": null,
+    "type": "weekly",
+    "title": "Big Laughs Premium Comedy Night",
+    "desc": "Weekly Saturday night stand up showcase of top touring and local comedians, from 8pm.",
+    "start": "20:00",
+    "end": null,
+    "category": "entertainment",
+    "source_url": "https://goodtimescomedyclub.co.nz/",
+    "source_quote": "BIG LAUGHS PREMIUM COMEDY NIGHT EVERY SATURDAY NIGHT THE BEST TOURING AND LOCAL STANDUP COMEDY 8PM St Asaph St",
+    "verified_date": "2026-12-15",
+    "confidence": "high"
   }
 ]
