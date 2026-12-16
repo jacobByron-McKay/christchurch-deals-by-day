@@ -3530,5 +3530,37 @@
     "source_quote": "Wednesday, 30 December 2026 7:30 PM",
     "verified_date": "2026-12-17",
     "confidence": "high"
+  },
+  {
+    "venue": "Garden Restaurant Buffet",
+    "suburb": "Shirley",
+    "address": "Garden Hotel & Restaurant, 110 Marshland Road, Shirley, Christchurch 8061",
+    "date": "2026-12-25",
+    "title": "Christmas Day Buffet Lunch",
+    "desc": "Christmas Day buffet lunch with 80+ dishes, 11am to 3pm (last booking 1:30pm). $199 adults, $89 kids 5 to 12, $39 kids 1 to 4. Booking essential.",
+    "start": "11:00",
+    "end": "15:00",
+    "category": "entertainment",
+    "annual": false,
+    "source_url": "https://www.facebook.com/GardenRestaurantBuffet/",
+    "source_quote": "Christmas Day Buffet Lunch is back for Friday 25 December",
+    "verified_date": "2026-12-17",
+    "confidence": "high"
+  },
+  {
+    "venue": "Deluxe Cinemas at The Tannery",
+    "suburb": "Woolston",
+    "address": "Shop 24, The Tannery, 3 Garlands Road, Woolston, Christchurch 8023",
+    "date": "2027-01-17",
+    "title": "Cinema Club preview: A Talent for Murder",
+    "desc": "Exclusive Cinema Club preview screening with complimentary bubbles or juice on arrival and a book giveaway. Ticket price not shown.",
+    "start": "16:50",
+    "end": null,
+    "category": "entertainment",
+    "annual": false,
+    "source_url": "https://www.facebook.com/deluxecinemas",
+    "source_quote": "Sunday 17 January 4:50 pm",
+    "verified_date": "2026-12-17",
+    "confidence": "high"
   }
 ]

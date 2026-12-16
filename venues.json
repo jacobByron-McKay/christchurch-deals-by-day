@@ -12917,7 +12917,7 @@
     "address": "695 Gloucester Street, Linwood, Christchurch 8062",
     "category_hint": "restaurant",
     "website": "https://longtailthai.localforyoucarts.com",
-    "facebook": null,
+    "facebook": "https://www.facebook.com/longtailthai",
     "instagram": null,
     "is_chain": false,
     "google_rating": 4.5,
@@ -13219,7 +13219,7 @@
     "address": "Unit 1/378A Ferry Road, Woolston, Christchurch 8023",
     "category_hint": "restaurant",
     "website": "https://adipoliaffairs.com",
-    "facebook": null,
+    "facebook": "https://www.facebook.com/profile.php?id=100075965148869",
     "instagram": null,
     "is_chain": false,
     "google_rating": 4.5,
@@ -13287,12 +13287,12 @@
     "address": "619a Ferry Road, Woolston, Christchurch 8023",
     "category_hint": "restaurant",
     "website": "https://roadhouseonline.co.nz",
-    "facebook": null,
+    "facebook": "https://www.facebook.com/roadhousefoodco",
     "instagram": null,
     "is_chain": false,
     "google_rating": 4.6,
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=RoadHouse+Food+Co.+619a+Ferry+Road%2C+Woolston%2C+Christchurch+8023+Christchurch",
-    "notes": "Scanned 2026-12-17: Website roadhouseonline.co.nz returned 'Access denied' to the browser; not read. Facebook/Instagram not opened today (social_pending). Added 2026-12-17 in the east Christchurch scan (website pass; Facebook/Instagram pass pending)."
+    "notes": "Scanned 2026-12-17: Website roadhouseonline.co.nz returned 'Access denied' to the browser; not read. Facebook/Instagram not opened today (social_pending). Added 2026-12-17 in the east Christchurch scan (website pass; Facebook/Instagram pass pending). Facebook (~10 Dec 2026): temporary hours, open Fri to Mon, closed Tue and Wed. Mentions a bottomless pizza buffet but no day or price, so not listed."
   },
   {
     "venue": "Mr. Frank The Coffee Cart",
@@ -13595,12 +13595,15 @@
     "address": "Shop 24, The Tannery, 3 Garlands Road, Woolston, Christchurch 8023",
     "category_hint": "cinema",
     "website": "https://deluxecinemas.co.nz",
-    "facebook": null,
+    "facebook": "https://www.facebook.com/deluxecinemas",
     "instagram": null,
     "is_chain": false,
     "google_rating": 4.7,
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Deluxe+Cinemas+at+The+Tannery+Shop+24%2C+The+Tannery%2C+3+Garlands+Road%2C+Woolston%2C+Christchurch+8023+Christchurch",
-    "notes": "Scanned 2026-12-17: Website read: session times site; /events page is image-only so nothing readable. Cinema ticket deals (if any) not verified. Facebook/Instagram not opened today (social_pending). Added 2026-12-17 in the east Christchurch scan (website pass; Facebook/Instagram pass pending)."
+    "notes": "Scanned 2026-12-17: Website read: session times site; /events page is image-only so nothing readable. Cinema ticket deals (if any) not verified. Facebook/Instagram not opened today (social_pending). Added 2026-12-17 in the east Christchurch scan (website pass; Facebook/Instagram pass pending).",
+    "lat": -43.5575961,
+    "lng": 172.6802782,
+    "geocode_source": "Copied from Cassels, same building (The Tannery, 3 Garlands Road), 2026-12-17"
   },
   {
     "venue": "Garlands Road Food",
@@ -14022,7 +14025,10 @@
     "is_chain": false,
     "google_rating": 4.3,
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Garden+Restaurant+Buffet+Garden+Hotel+%26+Restaurant%2C+110+Marshland+Road%2C+Shirley%2C+Christchurch+8061",
-    "notes": "Scanned 2026-12-17: Website read: buffet lunch Wed-Sun 11:30-2:00 and dinner Tue-Sun 5:30-9:00, no prices or specials published. No deals recorded. Handles pass: URL copied from a Google results page (name and area match), not opened. Added 2026-12-17 in the east Christchurch scan (website pass; Facebook/Instagram pass pending)."
+    "notes": "Scanned 2026-12-17: Website read: buffet lunch Wed-Sun 11:30-2:00 and dinner Tue-Sun 5:30-9:00, no prices or specials published. No deals recorded. Handles pass: URL copied from a Google results page (name and area match), not opened. Added 2026-12-17 in the east Christchurch scan (website pass; Facebook/Instagram pass pending).",
+    "lat": -43.4995812,
+    "lng": 172.663345,
+    "geocode_source": "Photon, Garden Restaurant at 110 Marshland Road matched, 2026-12-17"
   },
   {
     "venue": "Sakana",
