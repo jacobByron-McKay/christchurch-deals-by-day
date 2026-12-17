@@ -9968,5 +9968,41 @@
     "source_quote": "JOKER POKER DRAW 6.00 PM - 8.00 PM Every Saturday",
     "verified_date": "2026-12-17",
     "confidence": "medium"
+  },
+  {
+    "venue": "Souvlaki Factory",
+    "suburb": "Prestons",
+    "address": "49 Raranga Street, Prestons, Christchurch 8083",
+    "day": "Saturday",
+    "date": null,
+    "month_day": null,
+    "type": "weekly",
+    "title": "$10 Wrap Weekend Special",
+    "desc": "Weekend special: a wrap for $10. The flyer gives no hours, so check when you order.",
+    "start": null,
+    "end": null,
+    "category": "food",
+    "source_url": "https://www.facebook.com/p/Souvlaki-Factory-61577292856473/",
+    "source_quote": "WEEKEND SPECIAL $10 WRAP",
+    "verified_date": "2026-12-17",
+    "confidence": "medium"
+  },
+  {
+    "venue": "Souvlaki Factory",
+    "suburb": "Prestons",
+    "address": "49 Raranga Street, Prestons, Christchurch 8083",
+    "day": "Sunday",
+    "date": null,
+    "month_day": null,
+    "type": "weekly",
+    "title": "$10 Wrap Weekend Special",
+    "desc": "Weekend special: a wrap for $10. The flyer gives no hours, so check when you order.",
+    "start": null,
+    "end": null,
+    "category": "food",
+    "source_url": "https://www.facebook.com/p/Souvlaki-Factory-61577292856473/",
+    "source_quote": "WEEKEND SPECIAL $10 WRAP",
+    "verified_date": "2026-12-17",
+    "confidence": "medium"
   }
 ]

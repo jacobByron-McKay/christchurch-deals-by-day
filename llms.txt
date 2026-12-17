@@ -10,7 +10,7 @@ The site deliberately lists small independent local businesses. Deals from very 
 
 As at 2026-12-17:
 
-- **551 deals** across **164 venues**
+- **553 deals** across **165 venues**
 - **972 venues** tracked in total
 - **203 dated events** in the community calendar
 
@@ -21,13 +21,13 @@ As at 2026-12-17:
 - **Wednesday**: 86 deals
 - **Thursday**: 77 deals
 - **Friday**: 71 deals
-- **Saturday**: 48 deals
-- **Sunday**: 66 deals
+- **Saturday**: 49 deals
+- **Sunday**: 67 deals
 - **Every day** (runs all week): 62 deals
 
 ### Deals by category
 
-- **Food deals**: 270
+- **Food deals**: 272
 - **Entertainment, live music and gigs**: 107
 - **Happy hours**: 102
 - **General discounts**: 35
@@ -51,9 +51,9 @@ As at 2026-12-17:
 - **Rangiora**: 14 deals
 - **Parklands**: 12 deals
 - **Woolston**: 12 deals
+- **Prestons**: 11 deals
 - **Ferrymead / Redcliffs**: 10 deals
 - **Addington**: 9 deals
-- **Prestons**: 9 deals
 - **Lyttelton**: 6 deals
 - **Halswell**: 4 deals
 - **Richmond**: 4 deals
@@ -75,8 +75,8 @@ Static pages, no JavaScript required, each listing that day's deals grouped by s
 - [What's on in Christchurch on a Wednesday](https://christchurch-deals-by-day.co.nz/wednesday-deals/): 148 deals.
 - [What's on in Christchurch on a Thursday](https://christchurch-deals-by-day.co.nz/thursday-deals/): 139 deals.
 - [What's on in Christchurch on a Friday](https://christchurch-deals-by-day.co.nz/friday-deals/): 133 deals.
-- [What's on in Christchurch on a Saturday](https://christchurch-deals-by-day.co.nz/saturday-deals/): 110 deals.
-- [What's on in Christchurch on a Sunday](https://christchurch-deals-by-day.co.nz/sunday-deals/): 128 deals.
+- [What's on in Christchurch on a Saturday](https://christchurch-deals-by-day.co.nz/saturday-deals/): 111 deals.
+- [What's on in Christchurch on a Sunday](https://christchurch-deals-by-day.co.nz/sunday-deals/): 129 deals.
 - [Happy hours in Christchurch](https://christchurch-deals-by-day.co.nz/happy-hours/): 102 deals.
 - [Quiz nights in Christchurch](https://christchurch-deals-by-day.co.nz/quiz-nights/): 27 deals.
 - [All days and categories](https://christchurch-deals-by-day.co.nz/deals-index.html)
@@ -177,6 +177,7 @@ Each venue with deals has its own static HTML page listing that venue's deals wi
 - [RE Burger Barrington, Cashmere / Barrington - 2 deals](https://christchurch-deals-by-day.co.nz/venue/re-burger-barrington.html)
 - [Robbies Sports Bar - Lichfield Courtyard, Christchurch CBD - 2 deals](https://christchurch-deals-by-day.co.nz/venue/robbies-sports-bar-lichfield-courtyard.html)
 - [Savoire Cafe & Wine Bar, Merivale - 2 deals](https://christchurch-deals-by-day.co.nz/venue/savoire-cafe-and-wine-bar.html)
+- [Souvlaki Factory, Prestons - 2 deals](https://christchurch-deals-by-day.co.nz/venue/souvlaki-factory.html)
 - [Tanoshi Christchurch, Christchurch CBD - 2 deals](https://christchurch-deals-by-day.co.nz/venue/tanoshi-christchurch.html)
 - [ten27, Ferrymead / Redcliffs - 2 deals](https://christchurch-deals-by-day.co.nz/venue/ten27.html)
 - [Thai Orchid Restaurant, Riccarton - 2 deals](https://christchurch-deals-by-day.co.nz/venue/thai-orchid-restaurant.html)

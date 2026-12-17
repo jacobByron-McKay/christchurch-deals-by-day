@@ -2204,7 +2204,7 @@
     "is_chain": false,
     "google_rating": 4.5,
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Cashel%20Street%20Takeaways%20341%20Cashel%20St%20Christchurch",
-    "notes": "Discovered via Maps sweep 2026-07-25. Fish and chips, not individually deep-scanned for deals in this pass due to scope - recommend follow-up. Checked 2026-12-11: no own website, Facebook or Instagram still to be read. Fish and chip shop with no own website. Facebook page to read for any weekday special. Found ChCh files 341 Cashel St under Linwood, east of the central city.",
+    "notes": "Discovered via Maps sweep 2026-07-25. Fish and chips, not individually deep-scanned for deals in this pass due to scope - recommend follow-up. Checked 2026-12-11: no own website, Facebook or Instagram still to be read. Fish and chip shop with no own website. Facebook page to read for any weekday special. Found ChCh files 341 Cashel St under Linwood, east of the central city. Social pass 2026-12-17: last Facebook post Dec 2025 and the listing shows 'Closing Soon' (not treated as closed).",
     "lat": -43.5328705,
     "lng": 172.6386898,
     "phone": "03 261 9333"
@@ -12776,7 +12776,7 @@
     "is_chain": false,
     "google_rating": 3.7,
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Shamiana+Indian+Eastgate+Mall%2C+20+Buckleys+Road%2C+Linwood%2C+Christchurch+8062+Christchurch",
-    "notes": "Scanned 2026-12-17: No website on Google Maps; Facebook page URL taken from a Google results page only. No deals found from Maps listing. Facebook/Instagram not opened today (social_pending). Added 2026-12-17 in the east Christchurch scan (website pass; Facebook/Instagram pass pending)."
+    "notes": "Scanned 2026-12-17: No website on Google Maps; Facebook page URL taken from a Google results page only. No deals found from Maps listing. Facebook/Instagram not opened today (social_pending). Added 2026-12-17 in the east Christchurch scan (website pass; Facebook/Instagram pass pending). Social pass 2026-12-17: Facebook inactive since July 2022."
   },
   {
     "venue": "Wingster",
@@ -12789,7 +12789,7 @@
     "is_chain": false,
     "google_rating": 4.5,
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Wingster+20+Buckleys+Road%2C+Linwood%2C+Christchurch+8062+Christchurch",
-    "notes": "Scanned 2026-12-17: No website on Google Maps; Facebook page URL taken from a Google results page only. No deals found from Maps listing. Facebook/Instagram not opened today (social_pending). Added 2026-12-17 in the east Christchurch scan (website pass; Facebook/Instagram pass pending)."
+    "notes": "Scanned 2026-12-17: No website on Google Maps; Facebook page URL taken from a Google results page only. No deals found from Maps listing. Facebook/Instagram not opened today (social_pending). Added 2026-12-17 in the east Christchurch scan (website pass; Facebook/Instagram pass pending). Social pass 2026-12-17: Facebook dormant since April 2024."
   },
   {
     "venue": "Hillyers Cafe",
@@ -12828,7 +12828,7 @@
     "is_chain": false,
     "google_rating": 4.0,
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Kebab+Land+Linwood+225+Linwood+Avenue%2C+Linwood%2C+Christchurch+8011+Christchurch",
-    "notes": "Scanned 2026-12-17: Website (Kebab & Pizza Land) read, menu only, no specials. Facebook page URL taken from a Google results page only. Facebook/Instagram not opened today (social_pending). Added 2026-12-17 in the east Christchurch scan (website pass; Facebook/Instagram pass pending)."
+    "notes": "Scanned 2026-12-17: Website (Kebab & Pizza Land) read, menu only, no specials. Facebook page URL taken from a Google results page only. Facebook/Instagram not opened today (social_pending). Added 2026-12-17 in the east Christchurch scan (website pass; Facebook/Instagram pass pending). Social pass 2026-12-17: its Facebook page is now named Big Fat Souvlaki at the same address (2/225 Linwood Ave), so this and the Big Fat Souvlaki listing look like one business."
   },
   {
     "venue": "Big Fat Souvlaki",
@@ -12836,12 +12836,12 @@
     "address": "Shop 2/225 Linwood Avenue, Linwood, Christchurch 8011",
     "category_hint": "takeaway",
     "website": null,
-    "facebook": null,
+    "facebook": "https://www.facebook.com/kebablandlinwood",
     "instagram": null,
     "is_chain": false,
     "google_rating": null,
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Big+Fat+Souvlaki+Shop+2%2F225+Linwood+Avenue%2C+Linwood%2C+Christchurch+8011+Christchurch",
-    "notes": "Scanned 2026-12-17: No website listed on Google Maps; no deals or events found from Maps listing. Facebook/Instagram not opened today (social_pending). Added 2026-12-17 in the east Christchurch scan (website pass; Facebook/Instagram pass pending)."
+    "notes": "Scanned 2026-12-17: No website listed on Google Maps; no deals or events found from Maps listing. Facebook/Instagram not opened today (social_pending). Added 2026-12-17 in the east Christchurch scan (website pass; Facebook/Instagram pass pending). Social pass 2026-12-17: same Facebook page and address as Kebab Land Linwood (renamed); latest post 25 Dec 2025."
   },
   {
     "venue": "Nuggets Bar",
@@ -12862,7 +12862,7 @@
     "address": "29 Tancred Street, Linwood, Christchurch 8011",
     "category_hint": "cafe",
     "website": "https://utrv.co.nz",
-    "facebook": null,
+    "facebook": "https://www.facebook.com/profile.php?id=100028021225701",
     "instagram": null,
     "is_chain": false,
     "google_rating": 4.6,
@@ -12930,7 +12930,7 @@
     "address": "705 Gloucester Street, Linwood, Christchurch 8062",
     "category_hint": "cafe",
     "website": null,
-    "facebook": null,
+    "facebook": "https://www.facebook.com/tbakery.chc",
     "instagram": null,
     "is_chain": false,
     "google_rating": 4.6,
@@ -13021,7 +13021,7 @@
     "address": "Behind main building in carpark, 97 Stanmore Road, Linwood, Christchurch 8011",
     "category_hint": "takeaway",
     "website": "https://banginpizza.co.nz",
-    "facebook": null,
+    "facebook": "https://www.facebook.com/profile.php?id=61563852382992",
     "instagram": null,
     "is_chain": false,
     "google_rating": 5.0,
@@ -13047,7 +13047,7 @@
     "address": "97 Stanmore Road, Christchurch",
     "category_hint": "cafe",
     "website": null,
-    "facebook": null,
+    "facebook": "https://www.facebook.com/profile.php?id=61563009034333",
     "instagram": null,
     "is_chain": false,
     "google_rating": null,
@@ -13076,7 +13076,7 @@
     "address": "339 Cashel Street, Linwood, Christchurch 8011",
     "category_hint": "takeaway",
     "website": "https://kebabandgrillcorner.co.nz",
-    "facebook": null,
+    "facebook": "https://www.facebook.com/KebabGrillCorner",
     "instagram": null,
     "is_chain": false,
     "google_rating": 4.7,
@@ -13102,12 +13102,12 @@
     "address": "227 Dyers Road, Bromley, Christchurch 8062",
     "category_hint": "cafe",
     "website": "https://breaknbite.co.nz",
-    "facebook": null,
+    "facebook": "https://www.facebook.com/profile.php?id=61552410833414",
     "instagram": null,
     "is_chain": false,
     "google_rating": 4.7,
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Break+n+Bite+227+Dyers+Road%2C+Bromley%2C+Christchurch+8062+Christchurch",
-    "notes": "Scanned 2026-12-17: Website read, menu with prices only ($8.99 to $12.50 items), no days or specials. Facebook/Instagram not opened today (social_pending). Added 2026-12-17 in the east Christchurch scan (website pass; Facebook/Instagram pass pending)."
+    "notes": "Scanned 2026-12-17: Website read, menu with prices only ($8.99 to $12.50 items), no days or specials. Facebook/Instagram not opened today (social_pending). Added 2026-12-17 in the east Christchurch scan (website pass; Facebook/Instagram pass pending). Social pass 2026-12-17: Facebook says new owners, renamed from Dyers Road Food Bar. Spend-$20 free drink and fries was a limited opening offer (Sep 2026), not listed."
   },
   {
     "venue": "Hel's Food Bar",
@@ -13141,7 +13141,7 @@
     "address": "Unit 10/18 Taurus Place, Bromley, Christchurch 8062",
     "category_hint": "cafe",
     "website": "https://cafefixbromley.co.nz",
-    "facebook": null,
+    "facebook": "https://www.facebook.com/profile.php?id=61564011706249",
     "instagram": null,
     "is_chain": false,
     "google_rating": 4.4,
@@ -13245,7 +13245,7 @@
     "address": "61 Hopkins Street, Woolston, Christchurch 8023",
     "category_hint": "takeaway",
     "website": null,
-    "facebook": null,
+    "facebook": "https://www.facebook.com/profile.php?id=61591482791823",
     "instagram": null,
     "is_chain": false,
     "google_rating": 4.7,
@@ -13357,7 +13357,7 @@
     "is_chain": false,
     "google_rating": 4.4,
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Woolston+Bakery+622+Ferry+Road%2C+Woolston%2C+Christchurch+8023+Christchurch",
-    "notes": "Scanned 2026-12-17: No website on Google Maps; Facebook URL from Google results only. Facebook/Instagram not opened today (social_pending). Added 2026-12-17 in the east Christchurch scan (website pass; Facebook/Instagram pass pending)."
+    "notes": "Scanned 2026-12-17: No website on Google Maps; Facebook URL from Google results only. Facebook/Instagram not opened today (social_pending). Added 2026-12-17 in the east Christchurch scan (website pass; Facebook/Instagram pass pending). Social pass 2026-12-17: Facebook dormant since about 2020."
   },
   {
     "venue": "Sushi Kim",
@@ -13365,12 +13365,12 @@
     "address": "614 Ferry Road, Woolston, Christchurch 8023",
     "category_hint": "takeaway",
     "website": "https://sushikim.net",
-    "facebook": "https://www.facebook.com/p/Sushi-Kim-100094675757332",
+    "facebook": null,
     "instagram": null,
     "is_chain": false,
     "google_rating": 4.8,
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Sushi+Kim+614+Ferry+Road%2C+Woolston%2C+Christchurch+8023+Christchurch",
-    "notes": "Scanned 2026-12-17: Website sushikim.net would not load in the browser (navigation failed); not read. Facebook URL from Google results only. Facebook/Instagram not opened today (social_pending). Added 2026-12-17 in the east Christchurch scan (website pass; Facebook/Instagram pass pending)."
+    "notes": "Scanned 2026-12-17: Website sushikim.net would not load in the browser (navigation failed); not read. Facebook URL from Google results only. Facebook/Instagram not opened today (social_pending). Added 2026-12-17 in the east Christchurch scan (website pass; Facebook/Instagram pass pending). Social pass 2026-12-17: the Facebook page on file was a different Sushi Kim in Lure, France, so it was removed; no Christchurch page found."
   },
   {
     "venue": "Smoke 'n' Barrel",
@@ -13433,7 +13433,7 @@
     "address": "612 Ferry Road, Woolston, Christchurch 8023",
     "category_hint": "takeaway",
     "website": "https://kebabonferry.co.nz",
-    "facebook": null,
+    "facebook": "https://www.facebook.com/profile.php?id=100092507958962",
     "instagram": null,
     "is_chain": false,
     "google_rating": 4.2,
@@ -13624,7 +13624,7 @@
     "address": "Unit 9/14 Broad Street, Woolston, Christchurch",
     "category_hint": "cafe",
     "website": null,
-    "facebook": null,
+    "facebook": "https://www.facebook.com/profile.php?id=61583516842204",
     "instagram": null,
     "is_chain": false,
     "google_rating": 5.0,
@@ -13650,7 +13650,7 @@
     "address": "2/317 Pages Road, Wainoni, Christchurch 8061",
     "category_hint": "cafe",
     "website": null,
-    "facebook": null,
+    "facebook": "https://www.facebook.com/profile.php?id=61579053824085",
     "instagram": null,
     "is_chain": false,
     "google_rating": 4.7,
@@ -13676,12 +13676,12 @@
     "address": "Shop 1 317/319 Pages Road, Wainoni, Christchurch 8061",
     "category_hint": "takeaway",
     "website": "https://kebabgrillcenter.co.nz",
-    "facebook": null,
+    "facebook": "https://www.facebook.com/profile.php?id=61564423923608",
     "instagram": null,
     "is_chain": false,
     "google_rating": 4.9,
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Wainoni+Kebab+%26+Grill+Center+Shop+1+317%2F319+Pages+Road%2C+Wainoni%2C+Christchurch+8061+Christchurch",
-    "notes": "Scanned 2026-12-17: Website read, menu only (Facebook link on the site is a page slug not captured), no specials. Seed venue from earlier scan. Facebook/Instagram not opened today (social_pending). Added 2026-12-17 in the east Christchurch scan (website pass; Facebook/Instagram pass pending)."
+    "notes": "Scanned 2026-12-17: Website read, menu only (Facebook link on the site is a page slug not captured), no specials. Seed venue from earlier scan. Facebook/Instagram not opened today (social_pending). Added 2026-12-17 in the east Christchurch scan (website pass; Facebook/Instagram pass pending). Social pass 2026-12-17: Facebook flyer (5 Nov) offers free regular cheesy chips with gravy on food orders of $55 or more; no day stated, not listed."
   },
   {
     "venue": "Big Gary's Chinese Takeaways",
@@ -13702,12 +13702,12 @@
     "address": "82 Wainoni Road, Wainoni, Christchurch 8061",
     "category_hint": "takeaway",
     "website": "https://moayummy.com",
-    "facebook": null,
+    "facebook": "https://www.facebook.com/moayummy",
     "instagram": null,
     "is_chain": false,
     "google_rating": 4.8,
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Moa+Yummy+82+Wainoni+Road%2C+Wainoni%2C+Christchurch+8061+Christchurch",
-    "notes": "Scanned 2026-12-17: Website moayummy.com would not load in the browser (navigation failed); not read. Samoan/Pacific food takeaway. Facebook/Instagram not opened today (social_pending). Added 2026-12-17 in the east Christchurch scan (website pass; Facebook/Instagram pass pending)."
+    "notes": "Scanned 2026-12-17: Website moayummy.com would not load in the browser (navigation failed); not read. Samoan/Pacific food takeaway. Facebook/Instagram not opened today (social_pending). Added 2026-12-17 in the east Christchurch scan (website pass; Facebook/Instagram pass pending). Social pass 2026-12-17: posts fresh panipopo (Samoan buns) batches; no priced day deal seen."
   },
   {
     "venue": "El Adobo takeaways",
@@ -13720,7 +13720,7 @@
     "is_chain": false,
     "google_rating": 4.8,
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=El+Adobo+takeaways+82+Wainoni+Road%2C+Wainoni%2C+Christchurch+8061+Christchurch",
-    "notes": "Scanned 2026-12-17: Google Maps lists only a Facebook page, no website. No deals found from Maps listing. Facebook/Instagram not opened today (social_pending). Added 2026-12-17 in the east Christchurch scan (website pass; Facebook/Instagram pass pending)."
+    "notes": "Scanned 2026-12-17: Google Maps lists only a Facebook page, no website. No deals found from Maps listing. Facebook/Instagram not opened today (social_pending). Added 2026-12-17 in the east Christchurch scan (website pass; Facebook/Instagram pass pending). Social pass 2026-12-17: the Facebook link on file now shows 'Pacific Food Takeaways' at the same 82 Wainoni Rd address; possible rename, not renamed here."
   },
   {
     "venue": "Curry Deluxe Indian Takeaway",
@@ -13767,7 +13767,7 @@
     "address": "81 Bickerton Street, Wainoni, Christchurch 8061",
     "category_hint": "cafe",
     "website": null,
-    "facebook": null,
+    "facebook": "https://www.facebook.com/cafejirehchch",
     "instagram": null,
     "is_chain": false,
     "google_rating": 4.5,
@@ -13793,7 +13793,7 @@
     "address": "161 Pages Road, Wainoni, Christchurch 8061",
     "category_hint": "cafe",
     "website": null,
-    "facebook": null,
+    "facebook": "https://www.facebook.com/profile.php?id=61566436810874",
     "instagram": null,
     "is_chain": false,
     "google_rating": 4.5,
@@ -13806,12 +13806,12 @@
     "address": "37 Shortland Street, Wainoni, Christchurch 8061",
     "category_hint": "takeaway",
     "website": null,
-    "facebook": null,
+    "facebook": "https://www.facebook.com/profile.php?id=61564017014370",
     "instagram": null,
     "is_chain": false,
     "google_rating": 4.6,
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Meliame%27s+Takeaway+%26+Catering+37+Shortland+Street%2C+Wainoni%2C+Christchurch+8061+Christchurch",
-    "notes": "Scanned 2026-12-17: No website listed on Google Maps; no deals or events found from Maps listing. Facebook/Instagram not opened today (social_pending). Added 2026-12-17 in the east Christchurch scan (website pass; Facebook/Instagram pass pending)."
+    "notes": "Scanned 2026-12-17: No website listed on Google Maps; no deals or events found from Maps listing. Facebook/Instagram not opened today (social_pending). Added 2026-12-17 in the east Christchurch scan (website pass; Facebook/Instagram pass pending). Social pass 2026-12-17: trades one day a week (Thursdays) per Facebook; on Christmas break."
   },
   {
     "venue": "Peter's Fish & Chips",
@@ -13944,7 +13944,7 @@
     "is_chain": false,
     "google_rating": 3.4,
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Adana+Grill+Palms+Marshland+Road%2C+Marshland%2C+Christchurch+8061+%28The+Palms%29",
-    "notes": "Scanned 2026-12-17: No website on Maps listing; nothing to scan on the web. Handles pass: URL copied from a Google results page (name and area match), not opened. Added 2026-12-17 in the east Christchurch scan (website pass; Facebook/Instagram pass pending)."
+    "notes": "Scanned 2026-12-17: No website on Maps listing; nothing to scan on the web. Handles pass: URL copied from a Google results page (name and area match), not opened. Added 2026-12-17 in the east Christchurch scan (website pass; Facebook/Instagram pass pending). Social pass 2026-12-17: the Facebook page on file shows the Northland Mall branch and last posted Sep 2022."
   },
   {
     "venue": "Mi Amor Mexican Cantina",
@@ -13983,7 +13983,7 @@
     "is_chain": false,
     "google_rating": 4.4,
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Big+Bang+Chicken+and+Sushi+6%2F114+Marshland+Road%2C+Shirley+Central+Shopping+Centre%2C+Christchurch+8061",
-    "notes": "Scanned 2026-12-17: Ordering site (mobi2go) opened and its menu read: standard prices; it has a **WEEKLY SPECIALS** category containing only a Rice Ball item with no day, price or time shown, so not recorded. No deals recorded. Handles pass: URL copied from a Google results page (name and area match), not opened. Added 2026-12-17 in the east Christchurch scan (website pass; Facebook/Instagram pass pending)."
+    "notes": "Scanned 2026-12-17: Ordering site (mobi2go) opened and its menu read: standard prices; it has a **WEEKLY SPECIALS** category containing only a Rice Ball item with no day, price or time shown, so not recorded. No deals recorded. Handles pass: URL copied from a Google results page (name and area match), not opened. Added 2026-12-17 in the east Christchurch scan (website pass; Facebook/Instagram pass pending). Social pass 2026-12-17: $13 karaage chicken and chips was a one-weekend special (12 Dec post), not listed."
   },
   {
     "venue": "Garam Masala",
@@ -14122,7 +14122,7 @@
     "is_chain": false,
     "google_rating": 4.5,
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Coffee+Hub+1+New+Brighton+Road%2C+Shirley%2C+Christchurch+8061",
-    "notes": "Scanned 2026-12-17: Website read: menu and ordering only, no specials. Instagram handle on site: @coffeehubpalms. Handles pass: URL copied from a Google results page (name and area match), not opened. Added 2026-12-17 in the east Christchurch scan (website pass; Facebook/Instagram pass pending)."
+    "notes": "Scanned 2026-12-17: Website read: menu and ordering only, no specials. Instagram handle on site: @coffeehubpalms. Handles pass: URL copied from a Google results page (name and area match), not opened. Added 2026-12-17 in the east Christchurch scan (website pass; Facebook/Instagram pass pending). Social pass 2026-12-17: the Facebook page on file lists a Burnside address, so it may be a different Coffee Hub; Instagram coffeehubpalms is unavailable."
   },
   {
     "venue": "Briggston Fish Supply",
@@ -14265,7 +14265,7 @@
     "is_chain": false,
     "google_rating": 4.5,
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=On+A+Roll+Bakery+269+Stanmore+Road%2C+Richmond%2C+Christchurch+8013",
-    "notes": "Scanned 2026-12-17: No website on Maps listing; nothing to scan on the web. Handles pass: URL copied from a Google results page (name and area match), not opened. Added 2026-12-17 in the east Christchurch scan (website pass; Facebook/Instagram pass pending)."
+    "notes": "Scanned 2026-12-17: No website on Maps listing; nothing to scan on the web. Handles pass: URL copied from a Google results page (name and area match), not opened. Added 2026-12-17 in the east Christchurch scan (website pass; Facebook/Instagram pass pending). Social pass 2026-12-17: Facebook dormant since Dec 2022."
   },
   {
     "venue": "Mexigrill",
@@ -14315,12 +14315,12 @@
     "address": "2/325 Stanmore Road, Richmond, Christchurch 8013",
     "category_hint": "takeaway",
     "website": "https://biryanijunction.ordermeal.nz/",
-    "facebook": null,
+    "facebook": "https://www.facebook.com/profile.php?id=61596218323805",
     "instagram": null,
     "is_chain": false,
     "google_rating": 4.8,
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Biryani+Junction+2%2F325+Stanmore+Road%2C+Richmond%2C+Christchurch+8013",
-    "notes": "Scanned 2026-12-17: Ordering website landing page read (Authentic Mandi banner and View Menu button only); no specials or deals text shown. No deals recorded. Added 2026-12-17 in the east Christchurch scan (website pass; Facebook/Instagram pass pending)."
+    "notes": "Scanned 2026-12-17: Ordering website landing page read (Authentic Mandi banner and View Menu button only); no specials or deals text shown. No deals recorded. Added 2026-12-17 in the east Christchurch scan (website pass; Facebook/Instagram pass pending). Social pass 2026-12-17: new page; grand opening offer $10 regular chicken biryani, 1 to 22 Dec 2026 only (not listed, ends before it would matter)."
   },
   {
     "venue": "Samurai Sushi",
@@ -14333,7 +14333,7 @@
     "is_chain": false,
     "google_rating": 4.9,
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Samurai+Sushi+Suite+1%2F325+Stanmore+Road%2C+Richmond%2C+Christchurch+8013",
-    "notes": "Scanned 2026-12-17: Ordering site (tuckerfox) read: top sellers and opening hours (closed Sunday) only; no specials or deals on the landing page. Handles pass: URL copied from a Google results page (name and area match), not opened. Added 2026-12-17 in the east Christchurch scan (website pass; Facebook/Instagram pass pending)."
+    "notes": "Scanned 2026-12-17: Ordering site (tuckerfox) read: top sellers and opening hours (closed Sunday) only; no specials or deals on the landing page. Handles pass: URL copied from a Google results page (name and area match), not opened. Added 2026-12-17 in the east Christchurch scan (website pass; Facebook/Instagram pass pending). Social pass 2026-12-17: Facebook dormant since about 2022."
   },
   {
     "venue": "ICEBURGG BURGER",
@@ -14346,7 +14346,7 @@
     "is_chain": false,
     "google_rating": 4.7,
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=ICEBURGG+BURGER+325+Stanmore+Road%2C+Richmond%2C+Christchurch+8013",
-    "notes": "Scanned 2026-12-17: Website read: single-page burger showcase (Double Cheese Burger description); no specials, prices or deals text found. Handles pass: URL copied from a Google results page (name and area match), not opened. Added 2026-12-17 in the east Christchurch scan (website pass; Facebook/Instagram pass pending)."
+    "notes": "Scanned 2026-12-17: Website read: single-page burger showcase (Double Cheese Burger description); no specials, prices or deals text found. Handles pass: URL copied from a Google results page (name and area match), not opened. Added 2026-12-17 in the east Christchurch scan (website pass; Facebook/Instagram pass pending). Social pass 2026-12-17: footpath sign shows $10 crispy chicken or cheese burger (30 Nov post), no day or end date, not listed."
   },
   {
     "venue": "Red Orchid Thai Takeaway",
@@ -14359,7 +14359,7 @@
     "is_chain": false,
     "google_rating": 4.5,
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Red+Orchid+Thai+Takeaway+240+Stanmore+Road%2C+Richmond%2C+Christchurch+8013",
-    "notes": "Scanned 2026-12-17: No website on Maps listing; nothing to scan on the web. Handles pass: URL copied from a Google results page (name and area match), not opened. Added 2026-12-17 in the east Christchurch scan (website pass; Facebook/Instagram pass pending)."
+    "notes": "Scanned 2026-12-17: No website on Maps listing; nothing to scan on the web. Handles pass: URL copied from a Google results page (name and area match), not opened. Added 2026-12-17 in the east Christchurch scan (website pass; Facebook/Instagram pass pending). Social pass 2026-12-17: Facebook dormant since 2016."
   },
   {
     "venue": "Sun Ning Takeaways",
@@ -14393,7 +14393,7 @@
     "address": "270 Stanmore Road, Richmond, Christchurch 8013",
     "category_hint": "takeaway",
     "website": "http://www.indianparadise.co.nz/",
-    "facebook": null,
+    "facebook": "https://www.facebook.com/birayaniheaven",
     "instagram": null,
     "is_chain": false,
     "google_rating": 3.9,
@@ -14419,7 +14419,7 @@
     "address": "257 Burwood Road, Burwood, Christchurch 8083",
     "category_hint": "takeaway",
     "website": "https://rotimahalonline.co.nz/",
-    "facebook": null,
+    "facebook": "https://www.facebook.com/www.rotimahal.co.nz",
     "instagram": null,
     "is_chain": false,
     "google_rating": 4.9,
@@ -14539,12 +14539,12 @@
     "address": "83 Effingham Street, North New Brighton, Christchurch 8083",
     "category_hint": "takeaway",
     "website": null,
-    "facebook": "https://www.facebook.com/grans.place/",
+    "facebook": null,
     "instagram": null,
     "is_chain": false,
     "google_rating": 4.1,
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Grans+Place+83+Effingham+Street%2C+North+New+Brighton%2C+Christchurch+8083",
-    "notes": "Scanned 2026-12-17: No website on Maps listing; nothing to scan on the web. Handles pass: URL copied from a Google results page (name and area match), not opened. Added 2026-12-17 in the east Christchurch scan (website pass; Facebook/Instagram pass pending)."
+    "notes": "Scanned 2026-12-17: No website on Maps listing; nothing to scan on the web. Handles pass: URL copied from a Google results page (name and area match), not opened. Added 2026-12-17 in the east Christchurch scan (website pass; Facebook/Instagram pass pending). Social pass 2026-12-17: the Facebook page on file was a family day care in Cairns, Queensland, so it was removed."
   },
   {
     "venue": "North Beach Coffee Shed",
@@ -14557,7 +14557,7 @@
     "is_chain": false,
     "google_rating": 4.8,
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=North+Beach+Coffee+Shed+76b+Marine+Parade%2C+North+New+Brighton%2C+Christchurch+8083",
-    "notes": "Scanned 2026-12-17: Maps lists only a Facebook page as its website. Handles pass: URL copied from a Google results page (name and area match), not opened. Added 2026-12-17 in the east Christchurch scan (website pass; Facebook/Instagram pass pending)."
+    "notes": "Scanned 2026-12-17: Maps lists only a Facebook page as its website. Handles pass: URL copied from a Google results page (name and area match), not opened. Added 2026-12-17 in the east Christchurch scan (website pass; Facebook/Instagram pass pending). Social pass 2026-12-17: Facebook page on file shows 'This content isn't available' (dead or hidden page; Instagram still on file)."
   },
   {
     "venue": "The Naked Baker",
@@ -14748,7 +14748,10 @@
     "is_chain": false,
     "google_rating": 4.3,
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Souvlaki+Factory+49+Raranga+Street%2C+Prestons%2C+Christchurch+8083",
-    "notes": "Scanned 2026-12-17: Website read: order online page, no specials. Handles pass: URL copied from a Google results page (name and area match), not opened. Added 2026-12-17 in the east Christchurch scan (website pass; Facebook/Instagram pass pending)."
+    "notes": "Scanned 2026-12-17: Website read: order online page, no specials. Handles pass: URL copied from a Google results page (name and area match), not opened. Added 2026-12-17 in the east Christchurch scan (website pass; Facebook/Instagram pass pending). Social pass 2026-12-17: Facebook gives 41 Raranga Street and the flyer 41B Raranga Street (address on file says 49); not changed.",
+    "lat": -43.467394,
+    "lng": 172.6660449,
+    "geocode_source": "Nominatim structured search, 41 Raranga Street (address on the venue Facebook page and flyer), 2026-12-17"
   },
   {
     "venue": "The Dough",
@@ -14756,12 +14759,12 @@
     "address": "436 Prestons Road, Prestons, Christchurch 8083",
     "category_hint": "cafe",
     "website": null,
-    "facebook": null,
+    "facebook": "https://www.facebook.com/zobyandthedough",
     "instagram": null,
     "is_chain": false,
     "google_rating": 4.9,
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=The+Dough+436+Prestons+Road%2C+Prestons%2C+Christchurch+8083",
-    "notes": "Scanned 2026-12-17: Google found no own site for this Marshland bakery; doughbakery.co.nz is an unrelated Upper Hutt/Wellington bakery and was not used. An Instagram account named thedoughprestonspark appeared in results but could not be tied clearly to this venue, so handles left null. Needs social pass. Added 2026-12-17 in the east Christchurch scan (website pass; Facebook/Instagram pass pending)."
+    "notes": "Scanned 2026-12-17: Google found no own site for this Marshland bakery; doughbakery.co.nz is an unrelated Upper Hutt/Wellington bakery and was not used. An Instagram account named thedoughprestonspark appeared in results but could not be tied clearly to this venue, so handles left null. Needs social pass. Added 2026-12-17 in the east Christchurch scan (website pass; Facebook/Instagram pass pending). Social pass 2026-12-17: half-price baked goods for school kids 3 to 4pm is pinned on Facebook with no visible date, so not listed (school term only)."
   },
   {
     "venue": "Cocoa Black Marshland",
