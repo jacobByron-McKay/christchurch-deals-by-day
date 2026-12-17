@@ -689,6 +689,8 @@
           <button class="filter-chip        px-3 py-1 rounded-full text-sm border" data-chain="standalone" style="border-color:var(--border);">Standalone</button>
           <button class="filter-chip        px-3 py-1 rounded-full text-sm border" data-chain="chain"      style="border-color:var(--border);">Chain</button>
           <span class="text-xs select-none" style="color:var(--border);">|</span>
+          <button class="filter-chip        px-3 py-1 rounded-full text-sm border" id="takeawayToggle"     style="border-color:var(--border);">Takeaways</button>
+          <span class="text-xs select-none" style="color:var(--border);">|</span>
           <button class="filter-chip active px-3 py-1 rounded-full text-sm border" id="dailyToggle"        style="border-color:var(--border);">Every Day</button>
           <span class="text-xs select-none" style="color:var(--border);">|</span>
           <button class="filter-chip        px-3 py-1 rounded-full text-sm border" id="kidsToggle"         style="border-color:var(--border);">Kids Deals</button>
@@ -950,7 +952,7 @@ let viewMode          = "all";   // "all" | "food" | "drinks" | "events" — the
 let selectedDay       = "all";   // "all" or a DAYS string
 let chainFilter       = "all";   // "all" | "standalone" | "chain"
 let confidenceFilter  = "all";   // "all" | "high"
-let showTakeaways     = false;   // (no takeaway venues in Wellington data — kept for filter-logic safety)
+let showTakeaways     = false;   // takeaway venues hidden by default, the Takeaways chip shows them
 let showDailyDeals    = true;    // deals that run every day of the week
 let showSports        = true;    // (no sport events in Wellington data yet — kept for filter-logic safety)
 let showWorldCup      = true;    // (no World Cup events in Wellington data yet — kept for filter-logic safety)
@@ -2134,6 +2136,13 @@ document.querySelectorAll("[data-chain]").forEach(btn => {
 document.getElementById("dailyToggle").addEventListener("click", function() {
   showDailyDeals = !showDailyDeals;
   this.classList.toggle("active", showDailyDeals);
+  render();
+});
+
+// Takeaway toggle (takeaway venues are hidden by default, same as Auckland)
+document.getElementById("takeawayToggle").addEventListener("click", function() {
+  showTakeaways = !showTakeaways;
+  this.classList.toggle("active", showTakeaways);
   render();
 });
 
