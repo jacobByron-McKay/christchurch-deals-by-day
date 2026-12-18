@@ -8,11 +8,11 @@ The site deliberately lists small independent local businesses. Deals from very 
 
 ## What is on the site right now
 
-As at 2026-12-17:
+As at 2026-12-19:
 
 - **553 deals** across **165 venues**
-- **972 venues** tracked in total
-- **203 dated events** in the community calendar
+- **973 venues** tracked in total
+- **204 dated events** in the community calendar
 
 ### Deals by day of the week
 

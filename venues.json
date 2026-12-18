@@ -14778,5 +14778,18 @@
     "google_rating": 4.5,
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Cocoa+Black+Marshland+4%2F420+Marshland+Road%2C+Marshland%2C+Christchurch+8083",
     "notes": "Scanned 2026-12-17: Website read: 7-store Canterbury cafe group, Marshland store 4/420 Marshland Rd open daily 7am-4pm; locations and hours only, no specials or events. Facebook URL (group page) copied from the website footer, not opened. Added 2026-12-17 in the east Christchurch scan (website pass; Facebook/Instagram pass pending)."
+  },
+  {
+    "venue": "Enjoy Your Life Coaching and Healing",
+    "suburb": "Avondale",
+    "address": "Avondale, Christchurch",
+    "category_hint": "activity",
+    "website": "https://enjoyyourlife.today/",
+    "facebook": "https://www.facebook.com/events/s/releasing/1693860822364542/",
+    "instagram": null,
+    "is_chain": false,
+    "google_rating": null,
+    "google_maps_url": null,
+    "notes": "Added 19 Dec 2026 from the organiser's own submit-a-deal form (18 Dec, Enjoy Your Life Ltd), event checked on its public Facebook event page. Street address not given; no map pin."
   }
 ]
