@@ -8,9 +8,9 @@ The site deliberately lists small independent local businesses. Deals from very 
 
 ## What is on the site right now
 
-As at 2026-12-19:
+As at 2026-12-28:
 
-- **553 deals** across **165 venues**
+- **554 deals** across **165 venues**
 - **973 venues** tracked in total
 - **204 dated events** in the community calendar
 
@@ -22,12 +22,12 @@ As at 2026-12-19:
 - **Thursday**: 77 deals
 - **Friday**: 71 deals
 - **Saturday**: 49 deals
-- **Sunday**: 67 deals
+- **Sunday**: 68 deals
 - **Every day** (runs all week): 62 deals
 
 ### Deals by category
 
-- **Food deals**: 272
+- **Food deals**: 273
 - **Entertainment, live music and gigs**: 107
 - **Happy hours**: 102
 - **General discounts**: 35
@@ -38,7 +38,7 @@ As at 2026-12-19:
 
 - **Christchurch CBD**: 136 deals
 - **Riccarton**: 80 deals
-- **Kaiapoi**: 42 deals
+- **Kaiapoi**: 43 deals
 - **Cashmere / Barrington**: 36 deals
 - **Sydenham**: 28 deals
 - **Merivale**: 26 deals
@@ -76,7 +76,7 @@ Static pages, no JavaScript required, each listing that day's deals grouped by s
 - [What's on in Christchurch on a Thursday](https://christchurch-deals-by-day.co.nz/thursday-deals/): 139 deals.
 - [What's on in Christchurch on a Friday](https://christchurch-deals-by-day.co.nz/friday-deals/): 133 deals.
 - [What's on in Christchurch on a Saturday](https://christchurch-deals-by-day.co.nz/saturday-deals/): 111 deals.
-- [What's on in Christchurch on a Sunday](https://christchurch-deals-by-day.co.nz/sunday-deals/): 129 deals.
+- [What's on in Christchurch on a Sunday](https://christchurch-deals-by-day.co.nz/sunday-deals/): 130 deals.
 - [Happy hours in Christchurch](https://christchurch-deals-by-day.co.nz/happy-hours/): 102 deals.
 - [Quiz nights in Christchurch](https://christchurch-deals-by-day.co.nz/quiz-nights/): 27 deals.
 - [All days and categories](https://christchurch-deals-by-day.co.nz/deals-index.html)
@@ -172,6 +172,7 @@ Each venue with deals has its own static HTML page listing that venue's deals wi
 - [Hillary House Restaurant, Papanui - 2 deals](https://christchurch-deals-by-day.co.nz/venue/hillary-house-restaurant.html)
 - [Indian Food Court, Kaiapoi - 2 deals](https://christchurch-deals-by-day.co.nz/venue/indian-food-court.html)
 - [Indian House, Sydenham - 2 deals](https://christchurch-deals-by-day.co.nz/venue/indian-house.html)
+- [Kaiapoi Club, Kaiapoi - 2 deals](https://christchurch-deals-by-day.co.nz/venue/kaiapoi-club.html)
 - [Little High Eatery, Christchurch CBD - 2 deals](https://christchurch-deals-by-day.co.nz/venue/little-high-eatery.html)
 - [Ratanà Italian Restaurant & Pizzeria, Rolleston - 2 deals](https://christchurch-deals-by-day.co.nz/venue/ratan-italian-restaurant-and-pizzeria.html)
 - [RE Burger Barrington, Cashmere / Barrington - 2 deals](https://christchurch-deals-by-day.co.nz/venue/re-burger-barrington.html)
@@ -203,7 +204,6 @@ Each venue with deals has its own static HTML page listing that venue's deals wi
 - [Hachi Hachi, Rolleston - 1 deal](https://christchurch-deals-by-day.co.nz/venue/hachi-hachi.html)
 - [Hope River Pies, Lyttelton - 1 deal](https://christchurch-deals-by-day.co.nz/venue/hope-river-pies.html)
 - [Indian Dreams Rolleston, Rolleston - 1 deal](https://christchurch-deals-by-day.co.nz/venue/indian-dreams-rolleston.html)
-- [Kaiapoi Club, Kaiapoi - 1 deal](https://christchurch-deals-by-day.co.nz/venue/kaiapoi-club.html)
 - [Kanha Kitchen, Sydenham - 1 deal](https://christchurch-deals-by-day.co.nz/venue/kanha-kitchen.html)
 - [Korea House, Riccarton - 1 deal](https://christchurch-deals-by-day.co.nz/venue/korea-house.html)
 - [La Tandoor, Rangiora - 1 deal](https://christchurch-deals-by-day.co.nz/venue/la-tandoor.html)

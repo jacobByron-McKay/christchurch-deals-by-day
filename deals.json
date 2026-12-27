@@ -3461,6 +3461,24 @@
     "confidence": "high"
   },
   {
+    "venue": "Kaiapoi Club",
+    "suburb": "Kaiapoi",
+    "address": "113 Raven Quay, Kaiapoi 7630",
+    "day": "Sunday",
+    "date": null,
+    "month_day": null,
+    "type": "weekly",
+    "title": "Kids Eat Free Sunday",
+    "desc": "Kids eat free on Sundays from 5pm to 8pm at the club bistro. Terms and conditions apply, so check with the club. The club says its doors are open to all.",
+    "start": "17:00",
+    "end": "20:00",
+    "category": "food",
+    "source_url": "https://www.kaiapoiclub.co.nz/",
+    "source_quote": "SUNDAY KIDS EAT FREE 5-8PM (homepage banner, Terms & Conditions Apply)",
+    "verified_date": "2026-12-28",
+    "confidence": "high"
+  },
+  {
     "venue": "Eruption Brewing",
     "suburb": "Lyttelton",
     "address": "26 London Street, Lyttelton, Christchurch 8082",
