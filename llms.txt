@@ -8,11 +8,47 @@ The site deliberately lists small independent local businesses. Deals from very 
 
 ## What is on the site right now
 
-As at 2026-12-28:
+As at 2026-12-29:
 
 - **554 deals** across **165 venues**
-- **973 venues** tracked in total
-- **204 dated events** in the community calendar
+- **978 venues** tracked in total
+- **223 dated events** in the community calendar
+
+### New Year's Eve 2026 and New Year's Day 2027
+
+Full list with times, prices, venues and sources: [New Year's Eve 2026](https://christchurch-deals-by-day.co.nz/new-years-eve/). Static page, no JavaScript needed.
+
+- **New Year's Eve Day Party**, Evil Genius, Ferrymead / Redcliffs (Thu 31 Dec from 12:00; free)
+- **Civil & Naval NYE**, Civil and Naval Bar & Eatery, Lyttelton (Thu 31 Dec from 13:00)
+- **New Year Beats at Renegade**, Renegade Brewing Co, Sydenham (Thu 31 Dec from 14:00; free entry)
+- **New Year's Eve pre drinks at The Bealey**, The Bealey, Christchurch CBD (Thu 31 Dec from 15:00)
+- **NYE26 Kids Countdown**, Hagley Park North, Christchurch CBD (Thu 31 Dec from 16:00; free)
+- **New Year's Eve at Woolston Club**, Woolston Club Inc, Woolston (Thu 31 Dec from 16:00)
+- **Rewind the Clock: New Year's Eve**, Carlton Bar & Steakhouse, Merivale (Thu 31 Dec from 16:00; $90 dinner)
+- **Divine New Year's Eve Celebration**, Sri Sri Radha Krishna Temple, Wainoni (Thu 31 Dec from 18:00)
+- **Smash Palace NYE 2026/27**, Smash Palace, Christchurch CBD (Thu 31 Dec from 18:00; free entry)
+- **Bollywood New Year's Eve Party with DJ Vick**, Sugarhorse Bar & Eatery, Addington (Thu 31 Dec from 19:00; $20)
+- **New Year's Eve 90s Rave**, Evil Genius, Ferrymead / Redcliffs (Thu 31 Dec from 19:00; $35 to $50)
+- **New Year's Eve at Casa Publica**, Casa Publica, Christchurch CBD (Thu 31 Dec from 19:00; $85)
+- **New Year's Eve at Chic with Clubkingz**, Chic Restaurant & Shisha Bar, Christchurch CBD (Thu 31 Dec from 19:00)
+- **New Years Round Up: A Comedy Show**, Good Times Comedy Club, Christchurch CBD (Thu 31 Dec from 19:00)
+- **New Year's Eve Bash at the Cashmere Club**, The Cashmere Club Inc, Cashmere / Barrington (Thu 31 Dec from 19:30)
+- **NYE26**, Hagley Park North, Christchurch CBD (Thu 31 Dec from 20:00; free)
+- **New Year's Eve Party**, Rangiora RSA Club and Spitfire Restaurant, Rangiora (Thu 31 Dec from 20:00)
+- **New Year's Eve with DnD Showband**, Hornby Club, Hornby (Thu 31 Dec from 20:00)
+- **New Year's Eve with Mule**, Richmond Club, The Borough, Richmond (Thu 31 Dec from 20:00)
+- **Taking Back Saturday Emo Pop-Punk NYE Special**, A Rolling Stone, Sydenham (Thu 31 Dec from 20:00; $29.58 plus booking fee)
+- **Latin Experience NYE: Countdown to 2027**, Muy Muy, Christchurch CBD (Thu 31 Dec from 21:00; from $22.20)
+- **New Year's Eve at the Wunderbar**, Wunderbar, Lyttelton (Thu 31 Dec from 21:00; $25)
+- **Kalyani Rave: South Indian New Year Party**, Retropolitan, Christchurch CBD (Thu 31 Dec from 22:00)
+- **New Year's Eve Glam party**, Kong, Christchurch CBD (Thu 31 Dec from 22:00)
+- **New Year's Eve at Sin After Dark**, Sin After Dark, Christchurch CBD (Thu 31 Dec from 22:30; $25 queue skip)
+- **Fats New Year**, Fat Eddie's, Christchurch CBD (Thu 31 Dec; $25 queue skip)
+- **New Year's Eve at The Bog**, The Bog Irish Bar, Christchurch CBD (Thu 31 Dec)
+- **New Year's Eve at The Halswell**, The Halswell, Halswell (Thu 31 Dec)
+- **New Year's Eve dinner at O.G.B**, O.G.B Bar & Restaurant, Christchurch CBD (Thu 31 Dec; $45 to $139)
+- **New Year's Day at The Bog**, The Bog Irish Bar, Christchurch CBD (Fri 1 Jan from 12:00)
+- **Rangiora Harness Racing Club race meeting**, Rangiora Race Course, Rangiora (Fri 1 Jan from 12:00)
 
 ### Deals by day of the week
 
