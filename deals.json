@@ -14,7 +14,7 @@
     "category": "entertainment",
     "source_url": "https://www.themillerbar.co.nz/",
     "source_quote": "Quiz Night (Tuesdays at 7pm)",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -32,7 +32,7 @@
     "category": "entertainment",
     "source_url": "https://www.themillerbar.co.nz/",
     "source_quote": "Karaoke (Wednesday at 7.30pm and Sunday at 6pm)",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -50,7 +50,7 @@
     "category": "entertainment",
     "source_url": "https://www.themillerbar.co.nz/",
     "source_quote": "Karaoke (Wednesday at 7.30pm and Sunday at 6pm)",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -68,7 +68,7 @@
     "category": "entertainment",
     "source_url": "https://www.themillerbar.co.nz/",
     "source_quote": "live music (Friday and Saturday nights from 9.30pm. We have 16 bands that play on rotation.",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -86,7 +86,7 @@
     "category": "entertainment",
     "source_url": "https://www.themillerbar.co.nz/",
     "source_quote": "live music (Friday and Saturday nights from 9.30pm. We have 16 bands that play on rotation.",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -264,10 +264,11 @@
     "start": "11:00",
     "end": null,
     "category": "food",
-    "source_url": "https://www.protocolbar.co.nz/whats-on/",
+    "source_url": "https://www.protocolbar.co.nz/",
     "source_quote": "TUESDAY – 2 for 1 Pizzas From 11am",
-    "verified_date": "2026-12-08",
-    "confidence": "high"
+    "verified_date": "2026-12-29",
+    "confidence": "high",
+    "active_from": "2027-01-05"
   },
   {
     "venue": "Protocol Restaurant, Bar, Function Room",
@@ -282,10 +283,11 @@
     "start": "17:00",
     "end": null,
     "category": "food",
-    "source_url": "https://www.protocolbar.co.nz/whats-on/",
+    "source_url": "https://www.protocolbar.co.nz/",
     "source_quote": "THURSDAY – 20% off Mains (including shared mains)* From 5pm",
-    "verified_date": "2026-12-08",
-    "confidence": "high"
+    "verified_date": "2026-12-29",
+    "confidence": "high",
+    "active_from": "2027-01-05"
   },
   {
     "venue": "Protocol Restaurant, Bar, Function Room",
@@ -302,8 +304,9 @@
     "category": "happyhour",
     "source_url": "https://www.protocolbar.co.nz/",
     "source_quote": "VIP Night THURSDAYS FROM 5PM Happy hour pricing for loyalty members and complimentary nibbles.",
-    "verified_date": "2026-12-08",
-    "confidence": "high"
+    "verified_date": "2026-12-29",
+    "confidence": "high",
+    "active_from": "2027-01-05"
   },
   {
     "venue": "Protocol Restaurant, Bar, Function Room",
@@ -318,10 +321,11 @@
     "start": "17:00",
     "end": "18:00",
     "category": "food",
-    "source_url": "https://www.protocolbar.co.nz/whats-on/",
+    "source_url": "https://www.protocolbar.co.nz/",
     "source_quote": "FRIDAY – Complimentary BBQ From 5pm until 6pm",
-    "verified_date": "2026-12-08",
-    "confidence": "high"
+    "verified_date": "2026-12-29",
+    "confidence": "high",
+    "active_from": "2027-01-05"
   },
   {
     "venue": "Protocol Restaurant, Bar, Function Room",
@@ -336,10 +340,11 @@
     "start": "11:00",
     "end": "17:00",
     "category": "food",
-    "source_url": "https://www.protocolbar.co.nz/whats-on/",
+    "source_url": "https://www.protocolbar.co.nz/",
     "source_quote": "SATURDAY & SUNDAY – 4x Small Plates + 2x House Beverages for $65* From 11am until 5pm",
-    "verified_date": "2026-12-08",
-    "confidence": "high"
+    "verified_date": "2026-12-29",
+    "confidence": "high",
+    "active_from": "2027-01-05"
   },
   {
     "venue": "Protocol Restaurant, Bar, Function Room",
@@ -354,10 +359,11 @@
     "start": "11:00",
     "end": "17:00",
     "category": "food",
-    "source_url": "https://www.protocolbar.co.nz/whats-on/",
+    "source_url": "https://www.protocolbar.co.nz/",
     "source_quote": "SATURDAY & SUNDAY – 4x Small Plates + 2x House Beverages for $65* From 11am until 5pm",
-    "verified_date": "2026-12-08",
-    "confidence": "high"
+    "verified_date": "2026-12-29",
+    "confidence": "high",
+    "active_from": "2027-01-05"
   },
   {
     "venue": "Protocol Restaurant, Bar, Function Room",
@@ -372,10 +378,11 @@
     "start": "15:00",
     "end": "18:00",
     "category": "entertainment",
-    "source_url": "https://www.protocolbar.co.nz/whats-on/",
+    "source_url": "https://www.protocolbar.co.nz/",
     "source_quote": "SUNDAY – Live Music From 3pm until 6pm",
-    "verified_date": "2026-12-08",
-    "confidence": "high"
+    "verified_date": "2026-12-29",
+    "confidence": "high",
+    "active_from": "2027-01-05"
   },
   {
     "venue": "The Cashmere Club Inc",
@@ -392,7 +399,7 @@
     "category": "activity",
     "source_url": "https://www.cashmereclub.org.nz/activities",
     "source_quote": "Social Pool - Mondays, $5, pairs",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -410,7 +417,7 @@
     "category": "entertainment",
     "source_url": "https://www.cashmereclub.org.nz/event-list",
     "source_quote": "Quiz Night - Gather your team, bring your thinking cap and put your knowledge to the test, every Wednesday at 7pm hosted by Qwizard.",
-    "verified_date": "2026-12-08",
+    "verified_date": "2026-12-29",
     "confidence": "high",
     "active_from": "2027-02-01"
   },
@@ -447,7 +454,7 @@
     "category": "food",
     "source_url": "https://www.cashmereclub.org.nz/riverview-restaurant",
     "source_quote": "Weekly Club Member highlights include 2-for-1 Pizza Fridays - two delicious house-made pizzas for just $22!",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -465,7 +472,7 @@
     "category": "food",
     "source_url": "https://www.cashmereclub.org.nz/riverview-restaurant",
     "source_quote": "Every Sunday, kids dine for half price with every full-priced adult meal.",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -481,9 +488,9 @@
     "start": "11:00",
     "end": null,
     "category": "food",
-    "source_url": "https://thebrickworks.co.nz/whats-on/",
+    "source_url": "https://www.thebrickworks.co.nz/",
     "source_quote": "Monday $28 Schnitzel Deal - Crumbed Chicken Schnitzel served with salad and fries. Complimentary house beverage included.",
-    "verified_date": "2026-12-08",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -499,9 +506,9 @@
     "start": "11:00",
     "end": null,
     "category": "discount",
-    "source_url": "https://thebrickworks.co.nz/whats-on/",
+    "source_url": "https://www.thebrickworks.co.nz/",
     "source_quote": "Tuesday 20% Off - Receive 20% off the total bill with the purchase of a main meal.",
-    "verified_date": "2026-12-08",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -517,9 +524,9 @@
     "start": "11:00",
     "end": null,
     "category": "food",
-    "source_url": "https://thebrickworks.co.nz/whats-on/",
+    "source_url": "https://www.thebrickworks.co.nz/",
     "source_quote": "Wednesday $28 Steak Deal - Sirloin Steak served with salad and fries. Complimentary house beverage included.",
-    "verified_date": "2026-12-08",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -535,9 +542,9 @@
     "start": "11:00",
     "end": null,
     "category": "food",
-    "source_url": "https://thebrickworks.co.nz/whats-on/",
+    "source_url": "https://www.thebrickworks.co.nz/",
     "source_quote": "Thursday $28 Burger Deal - Choose a burger meal from our burger menu, served with fries. Complimentary house beverage included.",
-    "verified_date": "2026-12-08",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -553,9 +560,9 @@
     "start": "11:00",
     "end": null,
     "category": "food",
-    "source_url": "https://thebrickworks.co.nz/whats-on/",
+    "source_url": "https://www.thebrickworks.co.nz/",
     "source_quote": "Friday $28 Fish & Chip Deal - Battered fish served with slaw and fries. Complimentary house beverage included.",
-    "verified_date": "2026-12-08",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -573,7 +580,7 @@
     "category": "food",
     "source_url": "https://www.thebrickworks.co.nz/",
     "source_quote": "Saturday $28 Nachos Beef cheek nachos, Corn chips, salsa cruda, pickled jalapeños, cheese sauce, sour cream, guacamole & a house beverage of your choice* From 11am - Conditions apply*",
-    "verified_date": "2026-12-08",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -589,9 +596,9 @@
     "start": "11:00",
     "end": null,
     "category": "food",
-    "source_url": "https://thebrickworks.co.nz/whats-on/",
+    "source_url": "https://www.thebrickworks.co.nz/",
     "source_quote": "Sunday $28 Roast - Roast pork served with seasonal vegetables, roast potatoes, gravy and apple sauce. Complimentary house beverage included.",
-    "verified_date": "2026-12-08",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -609,7 +616,7 @@
     "category": "happyhour",
     "source_url": "https://www.littlehigh.co.nz/",
     "source_quote": "Happy Hour 4-6pm daily, 20% off selected beverages",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -627,7 +634,7 @@
     "category": "entertainment",
     "source_url": "https://www.churchpub.co.nz/quiz-night",
     "source_quote": "QUIZ NIGHT AT THE CHURCH. Every Monday, 7pm.",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -645,7 +652,7 @@
     "category": "food",
     "source_url": "https://www.churchpub.co.nz/",
     "source_quote": "Our $16 lunch menu just got even better - now featuring snack-sized woodfired pizzas! Available Monday to Friday from 11am-3pm.",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -663,7 +670,7 @@
     "category": "food",
     "source_url": "https://www.churchpub.co.nz/",
     "source_quote": "Our $16 lunch menu just got even better - now featuring snack-sized woodfired pizzas! Available Monday to Friday from 11am-3pm.",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -681,7 +688,7 @@
     "category": "food",
     "source_url": "https://www.churchpub.co.nz/",
     "source_quote": "Our $16 lunch menu just got even better - now featuring snack-sized woodfired pizzas! Available Monday to Friday from 11am-3pm.",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -699,7 +706,7 @@
     "category": "food",
     "source_url": "https://www.churchpub.co.nz/",
     "source_quote": "Our $16 lunch menu just got even better - now featuring snack-sized woodfired pizzas! Available Monday to Friday from 11am-3pm.",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -717,7 +724,7 @@
     "category": "food",
     "source_url": "https://www.churchpub.co.nz/",
     "source_quote": "Our $16 lunch menu just got even better - now featuring snack-sized woodfired pizzas! Available Monday to Friday from 11am-3pm.",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -735,7 +742,7 @@
     "category": "drinks",
     "source_url": "https://www.churchpub.co.nz/",
     "source_quote": "Enjoy an Emerson's Tasting Tray for $30. Available all day Sunday - Thursday, and until 4pm on Friday & Saturday.",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -825,7 +832,7 @@
     "category": "food",
     "source_url": "https://www.theloftbar.nz/lunch-club",
     "source_quote": "The Loft Lunch Club $69pp ... all for $69 per person at The Loft Bar, Saturdays & Sundays from 12pm.",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -843,7 +850,7 @@
     "category": "food",
     "source_url": "https://www.theloftbar.nz/lunch-club",
     "source_quote": "The Loft Lunch Club $69pp ... all for $69 per person at The Loft Bar, Saturdays & Sundays from 12pm.",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -861,7 +868,7 @@
     "category": "entertainment",
     "source_url": "https://www.paddymcnaughtons.co.nz/",
     "source_quote": "TUE | TRADITIONAL IRISH SESSION FROM 7PM",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -879,7 +886,7 @@
     "category": "entertainment",
     "source_url": "https://www.paddymcnaughtons.co.nz/",
     "source_quote": "WED | QUIZ NIGHT FROM 6.30PM",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -897,7 +904,7 @@
     "category": "entertainment",
     "source_url": "https://www.paddymcnaughtons.co.nz/",
     "source_quote": "THU | BBQ. CHASE THE ACE. LIVE MUSIC FROM 9PM",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -915,7 +922,7 @@
     "category": "entertainment",
     "source_url": "https://www.paddymcnaughtons.co.nz/",
     "source_quote": "FRI | LIVE MUSIC FROM 9PM",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -933,7 +940,7 @@
     "category": "entertainment",
     "source_url": "https://www.paddymcnaughtons.co.nz/",
     "source_quote": "SAT | LIVE MUSIC FROM 9PM",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -951,7 +958,7 @@
     "category": "drinks",
     "source_url": "https://www.paddymcnaughtons.co.nz/",
     "source_quote": "SUN | SPORT SUNDAYS - SPORT ALL DAY. $12 GUINNESS ALL DAY.",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -1077,7 +1084,7 @@
     "category": "happyhour",
     "source_url": "https://mrbrightside.co.nz/whats-on/",
     "source_quote": "Golden Hour Special 3-6pm (daily). $16 Daiquiri. $99 Bottle of Veuve Clicquot Yellow Label Brut. $4 Oysters (min. 3).",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -1095,7 +1102,7 @@
     "category": "drinks",
     "source_url": "https://mrbrightside.co.nz/whats-on/",
     "source_quote": "Mid Week Margs. Every Wednesday. $16.50 Margaritas from 6pm until late.",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -1113,7 +1120,7 @@
     "category": "entertainment",
     "source_url": "https://mrbrightside.co.nz/whats-on/",
     "source_quote": "Thursday Night Live. Thursday nights just got a whole lot louder. $12 Pints. $40 Super Jugs. $60 Tiger Towers. LIVE MUSIC.",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -1131,7 +1138,7 @@
     "category": "food",
     "source_url": "https://mrbrightside.co.nz/whats-on/",
     "source_quote": "Cocktail Lunch On The Brightside. Friday's, Saturday's & Sundays. 12:00pm - 2:00pm. ... ($89pp)",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -1149,7 +1156,7 @@
     "category": "food",
     "source_url": "https://mrbrightside.co.nz/whats-on/",
     "source_quote": "Cocktail Lunch On The Brightside. Friday's, Saturday's & Sundays. 12:00pm - 2:00pm. ... ($89pp)",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -1167,7 +1174,7 @@
     "category": "food",
     "source_url": "https://mrbrightside.co.nz/whats-on/",
     "source_quote": "Cocktail Lunch On The Brightside. Friday's, Saturday's & Sundays. 12:00pm - 2:00pm. ... ($89pp)",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -1257,7 +1264,7 @@
     "category": "happyhour",
     "source_url": "https://www.duxcentral.co.nz/menu",
     "source_quote": "Happy Hour 4pm-6pm 7 days a week includes $5 fries on Friday excludes events & public holidays",
-    "verified_date": "2026-12-08",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -1275,7 +1282,7 @@
     "category": "food",
     "source_url": "https://www.therambler.co.nz/whats-on",
     "source_quote": "2 4 1 MONDAYS. Buy any drink and get two for one share plates, every Monday.",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -1293,7 +1300,7 @@
     "category": "entertainment",
     "source_url": "https://www.therambler.co.nz/whats-on",
     "source_quote": "TRIVIA TUESDAYS. Every Tuesday. 6:30pm - 8:30pm.",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -1311,7 +1318,7 @@
     "category": "happyhour",
     "source_url": "https://www.therambler.co.nz/whats-on",
     "source_quote": "THE BEST HAPPY HOUR IN CHRISTCHURCH. Our new Happy Hour menu has dropped with fresh bites, cocktails, beers, wines and more pouring daily from 4pm - 6pm.",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -1329,7 +1336,7 @@
     "category": "food",
     "source_url": "https://www.therambler.co.nz/whats-on",
     "source_quote": "LET'S MEZZ! $24 gets you in. Weekdays, 12pm to 4pm.",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -1347,7 +1354,7 @@
     "category": "food",
     "source_url": "https://www.therambler.co.nz/whats-on",
     "source_quote": "LET'S MEZZ! $24 gets you in. Weekdays, 12pm to 4pm.",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -1365,7 +1372,7 @@
     "category": "food",
     "source_url": "https://www.therambler.co.nz/whats-on",
     "source_quote": "LET'S MEZZ! $24 gets you in. Weekdays, 12pm to 4pm.",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -1383,7 +1390,7 @@
     "category": "food",
     "source_url": "https://www.therambler.co.nz/whats-on",
     "source_quote": "LET'S MEZZ! $24 gets you in. Weekdays, 12pm to 4pm.",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -1401,7 +1408,7 @@
     "category": "food",
     "source_url": "https://www.therambler.co.nz/whats-on",
     "source_quote": "LET'S MEZZ! $24 gets you in. Weekdays, 12pm to 4pm.",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -1437,7 +1444,7 @@
     "category": "entertainment",
     "source_url": "https://yourlocalsportsbar.co.nz/upcoming/quiz-night/",
     "source_quote": "Quiz starts at 7pm every Wednesday. Registrations from 6:30pm.",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -1455,7 +1462,7 @@
     "category": "happyhour",
     "source_url": "https://casapublica.co.nz/events/afternoon-delight",
     "source_quote": "Join us every Friday from 4 PM - 6 PM for Afternoon Delight. Enjoy $16 selected cocktails, including margaritas, Aperol spritz, and mojitos.",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -1473,7 +1480,7 @@
     "category": "food",
     "source_url": "https://casapublica.co.nz/events/weekend-lunch-brazilian/",
     "source_quote": "WEEKEND LUNCH, THE BRAZILIAN WAY Every Saturday & Sunday ... Enjoy a hearty Feijoada for $36 paired with a refreshing Caipirinha for $16, available every Saturday and Sunday from 12pm to 4pm.",
-    "verified_date": "2026-12-08",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -1491,7 +1498,7 @@
     "category": "food",
     "source_url": "https://casapublica.co.nz/events/weekend-lunch-brazilian/",
     "source_quote": "WEEKEND LUNCH, THE BRAZILIAN WAY Every Saturday & Sunday ... Enjoy a hearty Feijoada for $36 paired with a refreshing Caipirinha for $16, available every Saturday and Sunday from 12pm to 4pm.",
-    "verified_date": "2026-12-08",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -1547,7 +1554,7 @@
     "category": "happyhour",
     "source_url": "https://www.twothumb.com/manchester",
     "source_quote": "Happy Hour 4 - 6 PM Wednesday & Thursday.",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -1565,7 +1572,7 @@
     "category": "food",
     "source_url": "https://whiskeyfiddle.co.nz/whats-on/",
     "source_quote": "THE BUSINESS LUNCH. AVAILABLE DAILY 12-3PM. ... indulge in an exceptional meal for just $25",
-    "verified_date": "2026-12-08",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -1673,7 +1680,7 @@
     "category": "entertainment",
     "source_url": "https://whiskeyfiddle.co.nz/whats-on/",
     "source_quote": "WEEKEND NIGHTS SHINE. EVERY WEEKEND FROM 9PM. ... Your go-to destination Fridays and Saturdays after 9pm!",
-    "verified_date": "2026-12-08",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -1691,7 +1698,7 @@
     "category": "entertainment",
     "source_url": "https://whiskeyfiddle.co.nz/whats-on/",
     "source_quote": "WEEKEND NIGHTS SHINE. EVERY WEEKEND FROM 9PM. ... Your go-to destination Fridays and Saturdays after 9pm!",
-    "verified_date": "2026-12-08",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -1763,7 +1770,7 @@
     "category": "food",
     "source_url": "https://www.winniebagoes.co.nz/whats-on-city",
     "source_quote": "LONG LUNCH. Every Thursday, Friday, and Saturday, 12pm or 2pm at Winnies City. ... just $69 per person",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -1781,7 +1788,7 @@
     "category": "food",
     "source_url": "https://www.winniebagoes.co.nz/whats-on-city",
     "source_quote": "LONG LUNCH. Every Thursday, Friday, and Saturday, 12pm or 2pm at Winnies City. ... just $69 per person",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -1799,7 +1806,7 @@
     "category": "food",
     "source_url": "https://www.winniebagoes.co.nz/whats-on-city",
     "source_quote": "LONG LUNCH. Every Thursday, Friday, and Saturday, 12pm or 2pm at Winnies City. ... just $69 per person",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -1817,7 +1824,7 @@
     "category": "food",
     "source_url": "https://www.winniebagoes.co.nz/whats-on-city",
     "source_quote": "$16 EXPRESS LUNCH. Thursdays, and Fridays 12pm to 3pm at Winnie Bagoes City.",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -1835,7 +1842,7 @@
     "category": "food",
     "source_url": "https://www.winniebagoes.co.nz/whats-on-city",
     "source_quote": "$16 EXPRESS LUNCH. Thursdays, and Fridays 12pm to 3pm at Winnie Bagoes City.",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -1853,7 +1860,7 @@
     "category": "food",
     "source_url": "https://www.winniebagoes.co.nz/whats-on-city",
     "source_quote": "Kids get a free kids combo every Wednesday One child eats free per dining adult ($30 minimum spend) Just spend $30 per dining adult and they'll get a free kids combo meal",
-    "verified_date": "2026-12-08",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -1997,7 +2004,7 @@
     "category": "happyhour",
     "source_url": "https://www.muymuy.co.nz/",
     "source_quote": "Happy Hour 4-6pm Sun-Thurs Craft Beers & Best Margarita",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -2033,7 +2040,7 @@
     "category": "happyhour",
     "source_url": "https://www.muymuy.co.nz/",
     "source_quote": "Happy Hour 4-6pm Sun-Thurs Craft Beers & Best Margarita",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -2087,7 +2094,7 @@
     "category": "entertainment",
     "source_url": "https://gogi.co.nz/",
     "source_quote": "Early Bird Special Half Price for Karaoke Sun - Thu : 5pm~7pm 50% off ROOM CHARGE A. S room (up to 8ppl) $39 / h $19.50 / h B. M room (up to 10ppl) $49 / h $24.50 / h C. L room (up to 20ppl) $59 / h $29.50 / h Minimum order $10 per person will be applied at all times.",
-    "verified_date": "2026-12-08",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -2123,7 +2130,7 @@
     "category": "happyhour",
     "source_url": "https://www.midnightshanghai.co.nz/",
     "source_quote": "HAPPY HOUR. 3PM - 5PM EVERYDAY. 20% OFF TAP BEERS, SELECTED WINES, COCKTAIL OF THE DAY.",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -2208,13 +2215,13 @@
     "month_day": null,
     "type": "weekly",
     "title": "Fiddlesticks Long Lunch",
-    "desc": "3-course share meal with 5 premium cocktails, $80pp (or $40pp food only), 10:30am to 1:30pm.",
+    "desc": "3-course share meal with 5 premium cocktails, $80pp (or $40pp food only), 10:30am to 1pm.",
     "start": "10:30",
-    "end": "13:30",
+    "end": "13:00",
     "category": "food",
-    "source_url": "https://fiddlesticksbar.co.nz/whats-on/",
-    "source_quote": "Available every Saturday or private groups on request! $80pp Fiddlesticks Long Lunch, including 5 premium cocktails $40pp Food Only Long Lunch",
-    "verified_date": "2026-12-08",
+    "source_url": "https://fiddlesticksbar.co.nz/menus/fiddlesticks-long-lunch/",
+    "source_quote": "Available on Saturdays from 10:30am - 1pm. $80pp for a sharing lunch matched with 5 cocktails",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -2304,7 +2311,7 @@
     "category": "entertainment",
     "source_url": "https://www.evilgenius.co.nz/whats-on",
     "source_quote": "Open Mic Nights - Join us every other Thursday from 6:30pm-9:30pm for Open Mic Night in The Lair.",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -2394,7 +2401,7 @@
     "category": "food",
     "source_url": "https://thehalswell.co.nz/events/sunday-roast/",
     "source_quote": "Enjoy a hearty Sunday Roast at The Halswell from 12pm for just $30.",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -2412,7 +2419,7 @@
     "category": "entertainment",
     "source_url": "https://thehalswell.co.nz/events/quiz-night/",
     "source_quote": "Join us for Quiz Night every Tuesday from 7pm and put your knowledge to the test!",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -2430,7 +2437,7 @@
     "category": "entertainment",
     "source_url": "https://thehalswell.co.nz/events/pubble/",
     "source_quote": "Join us the first Thursday of every month – puzzles start at 7pm. It's free to play with epic prizes to be won",
-    "verified_date": "2026-12-10",
+    "verified_date": "2026-12-29",
     "confidence": "high",
     "active_from": "2027-02-04"
   },
@@ -2629,7 +2636,7 @@
     "category": "food",
     "source_url": "https://valentines.co.nz/pages/hornby",
     "source_quote": "Lunch Buffet 12PM - 2.30PM ... MONDAY - FRIDAY Adults $36.00 Gold Card (65+) $31.00 Children 9-12 yrs $26.00 Children 5-8 yrs $21.00 Children 1-4 yrs $14.00 Infants Free",
-    "verified_date": "2026-12-08",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -2647,7 +2654,7 @@
     "category": "food",
     "source_url": "https://valentines.co.nz/pages/hornby",
     "source_quote": "Lunch Buffet 12PM - 2.30PM ... MONDAY - FRIDAY Adults $36.00 Gold Card (65+) $31.00 Children 9-12 yrs $26.00 Children 5-8 yrs $21.00 Children 1-4 yrs $14.00 Infants Free",
-    "verified_date": "2026-12-08",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -2665,7 +2672,7 @@
     "category": "food",
     "source_url": "https://valentines.co.nz/pages/hornby",
     "source_quote": "Lunch Buffet 12PM - 2.30PM ... MONDAY - FRIDAY Adults $36.00 Gold Card (65+) $31.00 Children 9-12 yrs $26.00 Children 5-8 yrs $21.00 Children 1-4 yrs $14.00 Infants Free",
-    "verified_date": "2026-12-08",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -2683,7 +2690,7 @@
     "category": "food",
     "source_url": "https://valentines.co.nz/pages/hornby",
     "source_quote": "Lunch Buffet 12PM - 2.30PM ... MONDAY - FRIDAY Adults $36.00 Gold Card (65+) $31.00 Children 9-12 yrs $26.00 Children 5-8 yrs $21.00 Children 1-4 yrs $14.00 Infants Free",
-    "verified_date": "2026-12-08",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -2701,7 +2708,7 @@
     "category": "food",
     "source_url": "https://valentines.co.nz/pages/hornby",
     "source_quote": "Lunch Buffet 12PM - 2.30PM ... MONDAY - FRIDAY Adults $36.00 Gold Card (65+) $31.00 Children 9-12 yrs $26.00 Children 5-8 yrs $21.00 Children 1-4 yrs $14.00 Infants Free",
-    "verified_date": "2026-12-08",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -2719,7 +2726,7 @@
     "category": "food",
     "source_url": "https://valentines.co.nz/pages/hornby",
     "source_quote": "Lunch Buffet 12PM - 2.30PM ... SATURDAY - SUNDAY Adults $44.00 Gold Card (65+) $41.00 Children 9-12 yrs $28.00 Children 5-8 yrs $23.00 Children 1-4 yrs $17.00 Infants Free",
-    "verified_date": "2026-12-08",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -2737,7 +2744,7 @@
     "category": "food",
     "source_url": "https://valentines.co.nz/pages/hornby",
     "source_quote": "Lunch Buffet 12PM - 2.30PM ... SATURDAY - SUNDAY Adults $44.00 Gold Card (65+) $41.00 Children 9-12 yrs $28.00 Children 5-8 yrs $23.00 Children 1-4 yrs $17.00 Infants Free",
-    "verified_date": "2026-12-08",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -2755,7 +2762,7 @@
     "category": "food",
     "source_url": "https://valentines.co.nz/pages/hornby",
     "source_quote": "Dinner Buffet 5:30PM TILL LATE ... MONDAY - FRIDAY Adults $56.00 Gold Card (65+) $51.00 ... Children 1-4 yrs $20.00 ... SATURDAY - SUNDAY Adults $58.00 Gold Card (65+) $55.00 Children 9-12 yrs $33.00",
-    "verified_date": "2026-12-08",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -2917,7 +2924,7 @@
     "category": "food",
     "source_url": "https://kaiapoi.cbk.nz",
     "source_quote": "Sun $25 Roast / Sunday Roast Dinner Perfect for a Family Dinner",
-    "verified_date": "2026-12-08",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -2935,7 +2942,7 @@
     "category": "happyhour",
     "source_url": "https://kaiapoi.cbk.nz/",
     "source_quote": "[CRAFTY KICK BACKS poster] \"CBK CRAFT BAR & KITCHEN Every Day ... BLACKBOARD LUNCH SPECIALS ... HAPPY HOUR 4-6PM HOUSE COCKTAIL FROM $12 TAP BEER FROM $8 HOUSE WINE FROM $8\"",
-    "verified_date": "2026-12-08",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -3007,7 +3014,7 @@
     "category": "discount",
     "source_url": "https://www.mareethairestaurant.co.nz/promotions",
     "source_quote": "Celebrate your birthday with Maree Thai Restaurant and enjoy a FREE complimentary 1 main meal, when you dine with a group of four or more.",
-    "verified_date": "2026-12-08",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -3187,7 +3194,7 @@
     "category": "discount",
     "source_url": "https://www.kaiapoiriverqueen.co.nz",
     "source_quote": "Lunch Cruise: $70 for adults, $65 for seniors (midweek only: Tuesday, Wednesday, Thursday)",
-    "verified_date": "2026-12-08",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -3205,7 +3212,7 @@
     "category": "discount",
     "source_url": "https://www.kaiapoiriverqueen.co.nz",
     "source_quote": "Lunch Cruise: $70 for adults, $65 for seniors (midweek only: Tuesday, Wednesday, Thursday)",
-    "verified_date": "2026-12-08",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -3223,7 +3230,7 @@
     "category": "discount",
     "source_url": "https://www.kaiapoiriverqueen.co.nz",
     "source_quote": "Lunch Cruise: $70 for adults, $65 for seniors (midweek only: Tuesday, Wednesday, Thursday)",
-    "verified_date": "2026-12-08",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -3446,24 +3453,6 @@
     "venue": "Kaiapoi Club",
     "suburb": "Kaiapoi",
     "address": "113 Raven Quay, Kaiapoi 7630",
-    "day": "Thursday",
-    "date": null,
-    "month_day": null,
-    "type": "weekly",
-    "title": "Quiz Night",
-    "desc": "Free-entry quiz night from 7pm, book a table for the whole family.",
-    "start": "19:00",
-    "end": null,
-    "category": "entertainment",
-    "source_url": "https://www.facebook.com/KaiapoiClub",
-    "source_quote": "QUIZ NIGHT AT KAIAPOI CLUB: Book your free table for Thursday at 7PM! ... No membership needed, just come along",
-    "verified_date": "2026-07-25",
-    "confidence": "high"
-  },
-  {
-    "venue": "Kaiapoi Club",
-    "suburb": "Kaiapoi",
-    "address": "113 Raven Quay, Kaiapoi 7630",
     "day": "Sunday",
     "date": null,
     "month_day": null,
@@ -3475,7 +3464,7 @@
     "category": "food",
     "source_url": "https://www.kaiapoiclub.co.nz/",
     "source_quote": "SUNDAY KIDS EAT FREE 5-8PM (homepage banner, Terms & Conditions Apply)",
-    "verified_date": "2026-12-28",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -3547,7 +3536,7 @@
     "category": "activity",
     "source_url": "https://www.lytteltoninfocentre.nz/lyttelton-farmers-market",
     "source_quote": "Open every Saturday morning from 10.00am to 1.00pm on London Street - Lyttelton's Main Shopping Street",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -3673,7 +3662,7 @@
     "category": "food",
     "source_url": "https://www.tableofmunchies.co.nz/hightea",
     "source_quote": "High Tea $60/person. Served 2-5pm, Friday to Sunday. 48 hours notice needed.",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -3691,7 +3680,7 @@
     "category": "food",
     "source_url": "https://www.tableofmunchies.co.nz/hightea",
     "source_quote": "High Tea $60/person. Served 2-5pm, Friday to Sunday. 48 hours notice needed.",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -3709,7 +3698,7 @@
     "category": "food",
     "source_url": "https://www.tableofmunchies.co.nz/hightea",
     "source_quote": "High Tea $60/person. Served 2-5pm, Friday to Sunday. 48 hours notice needed.",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -3889,7 +3878,7 @@
     "category": "food",
     "source_url": "https://www.tuttobene.co.nz",
     "source_quote": "Tutto Bene Specials. Every Monday & Tuesday... Monday & Tuesday Combo ($50): Choose your own pizza and pasta combination for $50, available for both dine-in or takeaway.",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -3907,7 +3896,7 @@
     "category": "food",
     "source_url": "https://www.tuttobene.co.nz",
     "source_quote": "Tutto Bene Specials. Every Monday & Tuesday... Monday & Tuesday Combo ($50): Choose your own pizza and pasta combination for $50, available for both dine-in or takeaway.",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -3925,7 +3914,7 @@
     "category": "food",
     "source_url": "https://www.tuttobene.co.nz",
     "source_quote": "Sunday-Thursday Takeaway Deal: Buy any 2 Grande takeaway pizzas and get free fries (excludes Seafood Spaghetti Veloute).",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -3943,7 +3932,7 @@
     "category": "food",
     "source_url": "https://www.tuttobene.co.nz",
     "source_quote": "Sunday-Thursday Takeaway Deal: Buy any 2 Grande takeaway pizzas and get free fries (excludes Seafood Spaghetti Veloute).",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -3961,7 +3950,7 @@
     "category": "food",
     "source_url": "https://www.tuttobene.co.nz",
     "source_quote": "Sunday-Thursday Takeaway Deal: Buy any 2 Grande takeaway pizzas and get free fries (excludes Seafood Spaghetti Veloute).",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -3979,7 +3968,7 @@
     "category": "food",
     "source_url": "https://www.tuttobene.co.nz",
     "source_quote": "Sunday-Thursday Takeaway Deal: Buy any 2 Grande takeaway pizzas and get free fries (excludes Seafood Spaghetti Veloute).",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -3997,7 +3986,7 @@
     "category": "food",
     "source_url": "https://www.tuttobene.co.nz",
     "source_quote": "Sunday-Thursday Takeaway Deal: Buy any 2 Grande takeaway pizzas and get free fries (excludes Seafood Spaghetti Veloute).",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -4088,7 +4077,7 @@
     "category": "entertainment",
     "source_url": "https://newbrightonclub.co.nz",
     "source_quote": "Come on down to the Club on Tuesday nights when we have a lucky card draw between 6pm and 7pm. Your membership number could win you a prize, but you have to be at the Club to win.",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -4106,7 +4095,7 @@
     "category": "entertainment",
     "source_url": "https://newbrightonclub.co.nz",
     "source_quote": "Raffles are held at the club on Tuesday, Thursday, Friday and Saturday nights from 5.00pm. Come down and grab a ticket in a meat or money raffle.",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -4124,7 +4113,7 @@
     "category": "entertainment",
     "source_url": "https://newbrightonclub.co.nz",
     "source_quote": "Raffles are held at the club on Tuesday, Thursday, Friday and Saturday nights from 5.00pm. Come down and grab a ticket in a meat or money raffle.",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -4142,7 +4131,7 @@
     "category": "entertainment",
     "source_url": "https://newbrightonclub.co.nz",
     "source_quote": "Raffles are held at the club on Tuesday, Thursday, Friday and Saturday nights from 5.00pm. Come down and grab a ticket in a meat or money raffle.",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -4160,7 +4149,7 @@
     "category": "entertainment",
     "source_url": "https://newbrightonclub.co.nz",
     "source_quote": "Raffles are held at the club on Tuesday, Thursday, Friday and Saturday nights from 5.00pm. Come down and grab a ticket in a meat or money raffle.",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -4178,7 +4167,7 @@
     "category": "entertainment",
     "source_url": "https://newbrightonclub.co.nz",
     "source_quote": "Miss Scarlett is run every Friday night. You can buy tickets at $2.00 each... Tickets are on sale from 4.00pm until 6.30pm. Drawn at 6.45pm. You must be here to enter each time.",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -4286,7 +4275,7 @@
     "category": "food",
     "source_url": "https://thevibepapanui.com/",
     "source_quote": "Kids Eat Free on Sundays - Bring the little ones and enjoy a relaxed family meal on us!",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -4304,7 +4293,7 @@
     "category": "drinks",
     "source_url": "https://thevibepapanui.com/",
     "source_quote": "$14 Cocktails on Weekends - Sip your favourite cocktails at a great price every Friday and Saturday",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -4322,7 +4311,7 @@
     "category": "drinks",
     "source_url": "https://thevibepapanui.com/",
     "source_quote": "$14 Cocktails on Weekends - Sip your favourite cocktails at a great price every Friday and Saturday",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -4340,7 +4329,7 @@
     "category": "happyhour",
     "source_url": "https://thevibepapanui.com/",
     "source_quote": "Daily Happy Hour - Unwind any day of the week with specially priced drinks from 4 PM to 6PM",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -4358,7 +4347,7 @@
     "category": "discount",
     "source_url": "https://thevibepapanui.com/",
     "source_quote": "Free Garlic Bread with Takeaway Orders Over $25 - Enjoy a tasty treat at home with your takeaway meal.",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -4790,7 +4779,7 @@
     "category": "happyhour",
     "source_url": "https://www.monteithsrangiora.com/weekly-deals-events",
     "source_quote": "Friday Happy Hour from 4:00 PM to 6:00 PM for great deals on your favourite drinks. Plus, stick around for our classic Meat Raffles! Tickets are just $2 each, and the raffle is drawn sharp at 6:30 PM.",
-    "verified_date": "2026-12-08",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -4802,13 +4791,13 @@
     "month_day": null,
     "type": "weekly",
     "title": "Bag the Stag Friday Happy Hour & Meat Raffles",
-    "desc": "Discounted drinks all round with happy hour from 4-7pm, plus 20x meat raffles worth around $1200 total.",
+    "desc": "Happy hour drinks from 4-7pm, meat raffles from 4pm drawn at 7:15pm, and free Bag the Stag tickets with purchases for a chance to win up to $2000 at 7pm.",
     "start": "16:00",
     "end": "19:00",
     "category": "happyhour",
-    "source_url": "https://fivestagsrangiora.co.nz/",
-    "source_quote": "Fridays: Bag the Stag is around $1200 - Happy Hour & 20x Meat Raffles / Discounted Drinks all round with HAPPY HOUR from 4pm - 7pm MEAT RAFFLES",
-    "verified_date": "2026-12-07",
+    "source_url": "https://fivestagsrangiora.co.nz/friday-nights-at-five-stags/",
+    "source_quote": "HAPPY HOUR from 4pm - 7pm MEAT RAFFLES from 4pm - drawn at 7:15pm ... BAG THE STAG ... FOR A CHANCE TO WIN up to $2000 at 7pm",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -4826,7 +4815,7 @@
     "category": "discount",
     "source_url": "https://sirithairangiora.localforyoucarts.com/",
     "source_quote": "Special Free Spring Rolls when order $90 or more! On any order $90+ For Monday - Thursday and Sunday, Takeaway only.",
-    "verified_date": "2026-12-08",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -4844,7 +4833,7 @@
     "category": "discount",
     "source_url": "https://sirithairangiora.localforyoucarts.com/",
     "source_quote": "Special Free Spring Rolls when order $90 or more! On any order $90+ For Monday - Thursday and Sunday, Takeaway only.",
-    "verified_date": "2026-12-08",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -4862,7 +4851,7 @@
     "category": "discount",
     "source_url": "https://sirithairangiora.localforyoucarts.com/",
     "source_quote": "Special Free Spring Rolls when order $90 or more! On any order $90+ For Monday - Thursday and Sunday, Takeaway only.",
-    "verified_date": "2026-12-08",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -4880,7 +4869,7 @@
     "category": "discount",
     "source_url": "https://sirithairangiora.localforyoucarts.com/",
     "source_quote": "Special Free Spring Rolls when order $90 or more! On any order $90+ For Monday - Thursday and Sunday, Takeaway only.",
-    "verified_date": "2026-12-08",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -4898,7 +4887,7 @@
     "category": "discount",
     "source_url": "https://sirithairangiora.localforyoucarts.com/",
     "source_quote": "Special Free Spring Rolls when order $90 or more! On any order $90+ For Monday - Thursday and Sunday, Takeaway only.",
-    "verified_date": "2026-12-08",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -4988,7 +4977,7 @@
     "category": "entertainment",
     "source_url": "https://mayorofale.co.nz/home/",
     "source_quote": "What's On This Week: Quiz Night - Wednesday - 7pm",
-    "verified_date": "2026-12-08",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -5060,7 +5049,7 @@
     "category": "entertainment",
     "source_url": "https://mayorofale.co.nz/home/",
     "source_quote": "What's On This Week: Chase the Ace - Friday - 4pm-7:30pm",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -5096,7 +5085,7 @@
     "category": "discount",
     "source_url": "https://mayorofale.co.nz/home/",
     "source_quote": "What's On This Week: Gold Card Holders - Mon-Wed - 11am-3pm",
-    "verified_date": "2026-12-08",
+    "verified_date": "2026-12-29",
     "confidence": "high",
     "seniors": true
   },
@@ -5115,7 +5104,7 @@
     "category": "discount",
     "source_url": "https://mayorofale.co.nz/home/",
     "source_quote": "What's On This Week: Gold Card Holders - Mon-Wed - 11am-3pm",
-    "verified_date": "2026-12-08",
+    "verified_date": "2026-12-29",
     "confidence": "high",
     "seniors": true
   },
@@ -5134,7 +5123,7 @@
     "category": "discount",
     "source_url": "https://mayorofale.co.nz/home/",
     "source_quote": "What's On This Week: Gold Card Holders - Mon-Wed - 11am-3pm",
-    "verified_date": "2026-12-08",
+    "verified_date": "2026-12-29",
     "confidence": "high",
     "seniors": true
   },
@@ -5153,8 +5142,9 @@
     "category": "entertainment",
     "source_url": "https://www.thecraicirishbar.co.nz",
     "source_quote": "Quiz Night - A fun and competitive night with prizes up for grabs for the top spots",
-    "verified_date": "2026-12-07",
-    "confidence": "high"
+    "verified_date": "2026-12-29",
+    "confidence": "high",
+    "active_from": "2027-01-12"
   },
   {
     "venue": "The Craic Irish Bar",
@@ -5171,7 +5161,7 @@
     "category": "entertainment",
     "source_url": "https://www.thecraicirishbar.co.nz/event-details-registration/karaoke-night-2026-12-09-23-00",
     "source_quote": "Karaoke Night Wed, 09 Dec ... Time & Location 09 Dec 2026, 11:00 pm - 10 Dec 2026, 3:00 am ... Other dates Wed, 16 Dec, 11:00 pm Wed, 23 Dec, 11:00 pm Wed, 30 Dec, 11:00 pm View all 175 dates",
-    "verified_date": "2026-12-08",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -5189,7 +5179,7 @@
     "category": "entertainment",
     "source_url": "https://www.thecraicirishbar.co.nz/event-details-registration/live-music-2026-12-11-23-00",
     "source_quote": "Live Music Fri, 11 Dec ... Time & Location 11 Dec 2026, 11:00 pm - 12 Dec 2026, 3:00 am ... Other dates Fri, 18 Dec, 11:00 pm Fri, 25 Dec, 11:00 pm Fri, 01 Jan, 11:00 pm View all 117 dates",
-    "verified_date": "2026-12-08",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -5207,7 +5197,7 @@
     "category": "entertainment",
     "source_url": "https://www.thecraicirishbar.co.nz",
     "source_quote": "Saturday night Karaoke - Have a favorite song? Want some awesome drink specials? The Craic has you sorted.",
-    "verified_date": "2026-12-08",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -5225,7 +5215,7 @@
     "category": "entertainment",
     "source_url": "https://yourlocalsportsbar.co.nz/upcoming/",
     "source_quote": "Quiz Night - Test yourself - 7pm every Wednesday",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -5243,7 +5233,7 @@
     "category": "drinks",
     "source_url": "https://yourlocalsportsbar.co.nz/happy-hour",
     "source_quote": "$7.00 pints for standard tap beer and ciders $11.00 pints for Heineken, Tiger and Tuatara. Friday 3-6pm.",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -5261,7 +5251,7 @@
     "category": "drinks",
     "source_url": "https://yourlocalsportsbar.co.nz/upcoming/",
     "source_quote": "$12 Jugs - Export 33, Export Gold and Export Ultra - Thursday 4-7pm/Saturday 12-4pm",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -5279,7 +5269,7 @@
     "category": "drinks",
     "source_url": "https://yourlocalsportsbar.co.nz/upcoming/",
     "source_quote": "$12 Jugs - Export 33, Export Gold and Export Ultra - Thursday 4-7pm/Saturday 12-4pm",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -6197,7 +6187,7 @@
     "category": "entertainment",
     "source_url": "https://www.therockrolleston.co.nz/whats-on",
     "source_quote": "THE ROCK WEDNESDAYS... THE BEST QUIZ NIGHT IN TOWN! Hosted By Middi on Wednesday nights weekly from 7.30pm",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -6215,7 +6205,7 @@
     "category": "entertainment",
     "source_url": "https://www.therockrolleston.co.nz/whats-on",
     "source_quote": "THE ROCK THURSDAYS! Ticket sales from 6pm Draw from 7pm At least 100 Meat packs each week",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -6233,7 +6223,7 @@
     "category": "entertainment",
     "source_url": "https://www.therockrolleston.co.nz/whats-on",
     "source_quote": "THE ROCK SATURDAYS! LIVE SPORT on all the BIG SCREEN TVs LIVE BAND / DJ from 9pm",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -6251,7 +6241,7 @@
     "category": "food",
     "source_url": "https://www.therockrolleston.co.nz/new-page-1-1",
     "source_quote": "EARLYBIRD KID'S SPECIAL - $7 KID'S MEALS BETWEEN 5-6PM DAILY",
-    "verified_date": "2026-12-08",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -6359,7 +6349,7 @@
     "category": "food",
     "source_url": "https://www.indiandreams.co.nz/whats-on/lunch-special-combo",
     "source_quote": "Your Favourite Lunch Trio, Served Daily... chicken or lamb curries for $18.90, or choose from our vegetarian curries for $17.90. Available from 11:30am to 2pm",
-    "verified_date": "2026-12-08",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -6467,7 +6457,7 @@
     "category": "drinks",
     "source_url": "https://therollyinn.co.nz/whats-on",
     "source_quote": "happy hours: $12 jugs wed, thur, fri: 6-8pm sun: 3-5pm",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -6485,7 +6475,7 @@
     "category": "drinks",
     "source_url": "https://therollyinn.co.nz/whats-on",
     "source_quote": "happy hours: $12 jugs wed, thur, fri: 6-8pm sun: 3-5pm",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -6503,7 +6493,7 @@
     "category": "drinks",
     "source_url": "https://therollyinn.co.nz/whats-on",
     "source_quote": "happy hours: $12 jugs wed, thur, fri: 6-8pm sun: 3-5pm",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -6521,7 +6511,7 @@
     "category": "drinks",
     "source_url": "https://therollyinn.co.nz/whats-on",
     "source_quote": "happy hours: $12 jugs wed, thur, fri: 6-8pm sun: 3-5pm",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -6557,7 +6547,7 @@
     "category": "food",
     "source_url": "https://bailiesbar.co.nz",
     "source_quote": "MONDAY 2 FOR ONE Classic Meals",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -6575,7 +6565,7 @@
     "category": "entertainment",
     "source_url": "https://bailiesbar.co.nz",
     "source_quote": "TUESDAY Quiz Night with $20 Quiz Special",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -6593,7 +6583,7 @@
     "category": "food",
     "source_url": "https://bailiesbar.co.nz",
     "source_quote": "WEDNESDAY $20 Rump $26 Ribeye",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -6611,7 +6601,7 @@
     "category": "food",
     "source_url": "https://bailiesbar.co.nz",
     "source_quote": "THURSDAY $18 Burger Day",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -6629,7 +6619,7 @@
     "category": "food",
     "source_url": "https://bailiesbar.co.nz",
     "source_quote": "FRIDAY Fish'n'Chip $28 with a Pint",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -6647,7 +6637,7 @@
     "category": "food",
     "source_url": "https://bailiesbar.co.nz",
     "source_quote": "SUNDAY Sunday Roast $25",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -6683,7 +6673,7 @@
     "category": "food",
     "source_url": "https://www.cranfordalehouse.co.nz",
     "source_quote": "TUESDAY 2 Rump Steak for $30",
-    "verified_date": "2026-12-08",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -6701,7 +6691,7 @@
     "category": "food",
     "source_url": "https://www.cranfordalehouse.co.nz",
     "source_quote": "WEDNESDAY 2 Beef Schnitzel for $25",
-    "verified_date": "2026-12-08",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -6719,7 +6709,7 @@
     "category": "food",
     "source_url": "https://www.cranfordalehouse.co.nz",
     "source_quote": "THURSDAY 'Shout your mate' and free BBQ",
-    "verified_date": "2026-12-08",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -6737,7 +6727,7 @@
     "category": "entertainment",
     "source_url": "https://www.cranfordalehouse.co.nz",
     "source_quote": "FRIDAY Chase the Ace Meat Raffle",
-    "verified_date": "2026-12-08",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -6755,7 +6745,7 @@
     "category": "food",
     "source_url": "https://www.cranfordalehouse.co.nz",
     "source_quote": "SATURDAY Kids Dine Free",
-    "verified_date": "2026-12-08",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -6773,7 +6763,7 @@
     "category": "food",
     "source_url": "https://www.cranfordalehouse.co.nz",
     "source_quote": "SUNDAY Hot Roast & a Pint for $25",
-    "verified_date": "2026-12-08",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -6791,7 +6781,7 @@
     "category": "entertainment",
     "source_url": "https://www.cranfordalehouse.co.nz",
     "source_quote": "Live Music every Sunday, from 1pm",
-    "verified_date": "2026-12-08",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -6809,8 +6799,8 @@
     "category": "happyhour",
     "source_url": "https://thehoipolloi.co.nz/daily-specials/",
     "source_quote": "discounts on a range of beers, wines and cocktails! Join us daily from 4-6pm and don't miss our extended hours on Friday until 7pm!",
-    "verified_date": "2026-12-08",
-    "confidence": "medium"
+    "verified_date": "2026-12-29",
+    "confidence": "high"
   },
   {
     "venue": "Beach Bar",
@@ -6845,7 +6835,7 @@
     "category": "happyhour",
     "source_url": "https://www.sumnerpostoffice.com/",
     "source_quote": "Happy Hour ─ 4-5pm Every Day",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -6917,7 +6907,7 @@
     "category": "entertainment",
     "source_url": "https://www.twothumb.com/colombo",
     "source_quote": "Quiz night every Tuesday night - 7PM. Book your team now.",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -7079,7 +7069,7 @@
     "category": "food",
     "source_url": "https://www.indianpearlrestaurant.co.nz/menu",
     "source_quote": "Lunch Time Special Available ... Butter Chicken $16.00 ... 11:30 AM - 01:30 PM",
-    "verified_date": "2026-12-08",
+    "verified_date": "2026-12-29",
     "confidence": "high",
     "active_from": "2026-12-15"
   },
@@ -7098,7 +7088,7 @@
     "category": "food",
     "source_url": "https://www.indianpearlrestaurant.co.nz/menu",
     "source_quote": "Lunch Time Special Available ... Butter Chicken $16.00 ... 11:30 AM - 01:30 PM",
-    "verified_date": "2026-12-08",
+    "verified_date": "2026-12-29",
     "confidence": "high",
     "active_from": "2026-12-15"
   },
@@ -7117,7 +7107,7 @@
     "category": "food",
     "source_url": "https://www.indianpearlrestaurant.co.nz/menu",
     "source_quote": "Lunch Time Special Available ... Butter Chicken $16.00 ... 11:30 AM - 01:30 PM",
-    "verified_date": "2026-12-08",
+    "verified_date": "2026-12-29",
     "confidence": "high",
     "active_from": "2026-12-15"
   },
@@ -7136,7 +7126,7 @@
     "category": "food",
     "source_url": "https://www.indianpearlrestaurant.co.nz/menu",
     "source_quote": "Lunch Time Special Available ... Butter Chicken $16.00 ... 11:30 AM - 01:30 PM",
-    "verified_date": "2026-12-08",
+    "verified_date": "2026-12-29",
     "confidence": "high",
     "active_from": "2026-12-15"
   },
@@ -7155,7 +7145,7 @@
     "category": "food",
     "source_url": "https://www.indianpearlrestaurant.co.nz/menu",
     "source_quote": "Lunch Time Special Available ... Butter Chicken $16.00 ... 11:30 AM - 01:30 PM",
-    "verified_date": "2026-12-08",
+    "verified_date": "2026-12-29",
     "confidence": "high",
     "active_from": "2026-12-15"
   },
@@ -7174,7 +7164,7 @@
     "category": "food",
     "source_url": "https://www.indianpearlrestaurant.co.nz/menu",
     "source_quote": "SAT 12:PM-2:PM ... Lunch Time Special Available",
-    "verified_date": "2026-12-08",
+    "verified_date": "2026-12-29",
     "confidence": "high",
     "active_from": "2026-12-15"
   },
@@ -7193,7 +7183,7 @@
     "category": "discount",
     "source_url": "https://www.wafflehaus.co.nz",
     "source_quote": "NEW!! SuperGold card holders save 20% at Waffle Haus! Just present your card to the crew!",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high",
     "seniors": true
   },
@@ -7248,7 +7238,7 @@
     "category": "food",
     "source_url": "https://www.burgersandbeersinc.co.nz/menu",
     "source_quote": "[menu image wp-content/uploads/2025/04/menu-2025-1.jpg on the live menu page] \"2 Burgers for 30 Bucks! every Monday & Tuesday. Available only with additional purchase* Terms and conditions apply. Offers valid Monday (all day) and Tuesdays (from 11:00am - 3:00pm) when 2 standard burgers are ordered and you download & use our App.\" Page text: \"Terms and Conditions apply to the Monday and Tuesday deals. See instore for details.\"",
-    "verified_date": "2026-12-08",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -7266,7 +7256,7 @@
     "category": "food",
     "source_url": "https://www.burgersandbeersinc.co.nz/menu",
     "source_quote": "[menu image wp-content/uploads/2025/04/menu-2025-1.jpg on the live menu page] \"2 Burgers for 30 Bucks! every Monday & Tuesday. Available only with additional purchase* Terms and conditions apply. Offers valid Monday (all day) and Tuesdays (from 11:00am - 3:00pm) when 2 standard burgers are ordered and you download & use our App.\" Page text: \"Terms and Conditions apply to the Monday and Tuesday deals. See instore for details.\"",
-    "verified_date": "2026-12-08",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -7320,8 +7310,9 @@
     "category": "entertainment",
     "source_url": "https://www.protocolbar.co.nz/",
     "source_quote": "Meat Raffles THURSDAYS FROM 5PM $3 Per Ticket - 2x meat packs to be won per sheet each week! Meat packs supplied by Butterfly & Scotch.",
-    "verified_date": "2026-12-08",
-    "confidence": "high"
+    "verified_date": "2026-12-29",
+    "confidence": "high",
+    "active_from": "2027-01-05"
   },
   {
     "venue": "Protocol Restaurant, Bar, Function Room",
@@ -7338,8 +7329,9 @@
     "category": "drinks",
     "source_url": "https://www.protocolbar.co.nz/",
     "source_quote": "$9.50 Speight's & Summit Ultra Pints $9.50 pints of Speight's Gold Medal and Summit Ultra, available every day. Great beer, great value, any day of the week!",
-    "verified_date": "2026-12-08",
-    "confidence": "high"
+    "verified_date": "2026-12-29",
+    "confidence": "high",
+    "active_from": "2027-01-05"
   },
   {
     "venue": "Protocol Restaurant, Bar, Function Room",
@@ -7356,8 +7348,9 @@
     "category": "drinks",
     "source_url": "https://www.protocolbar.co.nz/",
     "source_quote": "$9.50 Speight's & Summit Ultra Pints $9.50 pints of Speight's Gold Medal and Summit Ultra, available every day. Great beer, great value, any day of the week!",
-    "verified_date": "2026-12-08",
-    "confidence": "high"
+    "verified_date": "2026-12-29",
+    "confidence": "high",
+    "active_from": "2027-01-05"
   },
   {
     "venue": "Protocol Restaurant, Bar, Function Room",
@@ -7374,8 +7367,9 @@
     "category": "drinks",
     "source_url": "https://www.protocolbar.co.nz/",
     "source_quote": "$9.50 Speight's & Summit Ultra Pints $9.50 pints of Speight's Gold Medal and Summit Ultra, available every day. Great beer, great value, any day of the week!",
-    "verified_date": "2026-12-08",
-    "confidence": "high"
+    "verified_date": "2026-12-29",
+    "confidence": "high",
+    "active_from": "2027-01-05"
   },
   {
     "venue": "Protocol Restaurant, Bar, Function Room",
@@ -7392,8 +7386,9 @@
     "category": "drinks",
     "source_url": "https://www.protocolbar.co.nz/",
     "source_quote": "$9.50 Speight's & Summit Ultra Pints $9.50 pints of Speight's Gold Medal and Summit Ultra, available every day. Great beer, great value, any day of the week!",
-    "verified_date": "2026-12-08",
-    "confidence": "high"
+    "verified_date": "2026-12-29",
+    "confidence": "high",
+    "active_from": "2027-01-05"
   },
   {
     "venue": "Protocol Restaurant, Bar, Function Room",
@@ -7410,8 +7405,9 @@
     "category": "drinks",
     "source_url": "https://www.protocolbar.co.nz/",
     "source_quote": "$9.50 Speight's & Summit Ultra Pints $9.50 pints of Speight's Gold Medal and Summit Ultra, available every day. Great beer, great value, any day of the week!",
-    "verified_date": "2026-12-08",
-    "confidence": "high"
+    "verified_date": "2026-12-29",
+    "confidence": "high",
+    "active_from": "2027-01-05"
   },
   {
     "venue": "Protocol Restaurant, Bar, Function Room",
@@ -7428,8 +7424,9 @@
     "category": "drinks",
     "source_url": "https://www.protocolbar.co.nz/",
     "source_quote": "$9.50 Speight's & Summit Ultra Pints $9.50 pints of Speight's Gold Medal and Summit Ultra, available every day. Great beer, great value, any day of the week!",
-    "verified_date": "2026-12-08",
-    "confidence": "high"
+    "verified_date": "2026-12-29",
+    "confidence": "high",
+    "active_from": "2027-01-05"
   },
   {
     "venue": "Mayor Of Ale",
@@ -7446,7 +7443,7 @@
     "category": "food",
     "source_url": "https://mayorofale.co.nz/menu/",
     "source_quote": "WEEKEND SPECIAL Mayor's Long Lunch ... $70 PER PERSON With Alcohol Includes flowing Prosecco + beer selection $50 PER PERSON Non-Alcoholic ... AVAILABLE Saturday & Sunday Bookings 11am - 1pm Last booking at 1pm Minimum 4 guests ... 2-hour time limit per booking",
-    "verified_date": "2026-12-08",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -7464,7 +7461,7 @@
     "category": "food",
     "source_url": "https://mayorofale.co.nz/menu/",
     "source_quote": "WEEKEND SPECIAL Mayor's Long Lunch ... $70 PER PERSON With Alcohol Includes flowing Prosecco + beer selection $50 PER PERSON Non-Alcoholic ... AVAILABLE Saturday & Sunday Bookings 11am - 1pm Last booking at 1pm Minimum 4 guests ... 2-hour time limit per booking",
-    "verified_date": "2026-12-08",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -7482,7 +7479,7 @@
     "category": "entertainment",
     "source_url": "https://gogi.co.nz/",
     "source_quote": "Early Bird Special Half Price for Karaoke Sun - Thu : 5pm~7pm 50% off ROOM CHARGE A. S room (up to 8ppl) $39 / h $19.50 / h B. M room (up to 10ppl) $49 / h $24.50 / h C. L room (up to 20ppl) $59 / h $29.50 / h Minimum order $10 per person will be applied at all times.",
-    "verified_date": "2026-12-08",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -7500,7 +7497,7 @@
     "category": "entertainment",
     "source_url": "https://gogi.co.nz/",
     "source_quote": "Early Bird Special Half Price for Karaoke Sun - Thu : 5pm~7pm 50% off ROOM CHARGE A. S room (up to 8ppl) $39 / h $19.50 / h B. M room (up to 10ppl) $49 / h $24.50 / h C. L room (up to 20ppl) $59 / h $29.50 / h Minimum order $10 per person will be applied at all times.",
-    "verified_date": "2026-12-08",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -7518,7 +7515,7 @@
     "category": "entertainment",
     "source_url": "https://gogi.co.nz/",
     "source_quote": "Early Bird Special Half Price for Karaoke Sun - Thu : 5pm~7pm 50% off ROOM CHARGE A. S room (up to 8ppl) $39 / h $19.50 / h B. M room (up to 10ppl) $49 / h $24.50 / h C. L room (up to 20ppl) $59 / h $29.50 / h Minimum order $10 per person will be applied at all times.",
-    "verified_date": "2026-12-08",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -7536,7 +7533,7 @@
     "category": "entertainment",
     "source_url": "https://gogi.co.nz/",
     "source_quote": "Early Bird Special Half Price for Karaoke Sun - Thu : 5pm~7pm 50% off ROOM CHARGE A. S room (up to 8ppl) $39 / h $19.50 / h B. M room (up to 10ppl) $49 / h $24.50 / h C. L room (up to 20ppl) $59 / h $29.50 / h Minimum order $10 per person will be applied at all times.",
-    "verified_date": "2026-12-08",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -7561,24 +7558,6 @@
     "venue": "Casa Publica",
     "suburb": "Christchurch CBD",
     "address": "180 Armagh Street, Christchurch Central City",
-    "day": "Tuesday",
-    "date": null,
-    "month_day": null,
-    "type": "weekly",
-    "title": "Taco Tuesday",
-    "desc": "$10 tacos and $10 Coronas every Tuesday from 12pm; Micheladas made with any beer for $2 extra.",
-    "start": "12:00",
-    "end": null,
-    "category": "food",
-    "source_url": "https://casapublica.co.nz/events/taco-tuesday/",
-    "source_quote": "TACO TUESDAY Every Tuesday from 12pm ... Taco Tuesday is back. Enjoy $10 tacos, $10 Coronas and Micheladas made with any beer for just $2 extra.",
-    "verified_date": "2026-12-08",
-    "confidence": "high"
-  },
-  {
-    "venue": "Casa Publica",
-    "suburb": "Christchurch CBD",
-    "address": "180 Armagh Street, Christchurch Central City",
     "day": "Friday",
     "date": null,
     "month_day": null,
@@ -7590,7 +7569,7 @@
     "category": "entertainment",
     "source_url": "https://casapublica.co.nz/events/live-music/",
     "source_quote": "LIVE MUSIC Every Friday night ... Every Friday, enjoy the soulful melodies of our Latin Guitarist starting at 5:30pm. Please be aware that this offer is unavailable on public holidays.",
-    "verified_date": "2026-12-08",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -7608,7 +7587,7 @@
     "category": "food",
     "source_url": "https://www.evilgenius.co.nz/evil-genius-sip-social",
     "source_quote": "Evil Genius Sip Social Every Saturday! ... Sip on prosecco, mimosas, or non-alcoholic beverages as you settle in for a long lunch. ... $69 per person (Drinks Included) 2-hour table reservations Sittings Between: 12:00 PM to 3:00 PM",
-    "verified_date": "2026-12-08",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -7626,7 +7605,7 @@
     "category": "food",
     "source_url": "https://www.ogb.co.nz/",
     "source_quote": "APERITIVO AT OGB A little Italian indulgence, right here at OGB. Think charcuterie, warm citrus olives, house-made focaccia and a spritz of your choice. Every day, til 5pm. All for $38pp (min 2 people) Available now until the end of summer.",
-    "verified_date": "2026-12-08",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -7644,7 +7623,7 @@
     "category": "food",
     "source_url": "https://www.pineacresrestaurant.co.nz/",
     "source_quote": "Super Tuesday All meals are $21.50 (Dine in Only) Available all day from 11:30am",
-    "verified_date": "2026-12-08",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -7662,7 +7641,7 @@
     "category": "drinks",
     "source_url": "https://fiddlesticksbar.co.nz/whats-on/",
     "source_quote": "Locals SHOUT $11 SELECTED TAP BEER & WINE WED & THU 4PM-7PM",
-    "verified_date": "2026-12-08",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -7680,26 +7659,8 @@
     "category": "drinks",
     "source_url": "https://fiddlesticksbar.co.nz/whats-on/",
     "source_quote": "Locals SHOUT $11 SELECTED TAP BEER & WINE WED & THU 4PM-7PM",
-    "verified_date": "2026-12-08",
+    "verified_date": "2026-12-29",
     "confidence": "high"
-  },
-  {
-    "venue": "Fiddlesticks Restaurant and Bar",
-    "suburb": "Christchurch CBD",
-    "address": "Corner of Worcester Boulevard & Montreal Street, Christchurch Central City",
-    "day": "Sunday",
-    "date": null,
-    "month_day": null,
-    "type": "weekly",
-    "title": "Sunday $10 Mimosas",
-    "desc": "$10 mimosas and $12 mulled wine all day Sunday.",
-    "start": null,
-    "end": null,
-    "category": "drinks",
-    "source_url": "https://fiddlesticksbar.co.nz/whats-on/",
-    "source_quote": "SUNDAY $10 MIMOSA $12 MULLED WINE ALL DAY",
-    "verified_date": "2026-12-08",
-    "confidence": "medium"
   },
   {
     "venue": "Maree Thai Restaurant",
@@ -7716,7 +7677,7 @@
     "category": "happyhour",
     "source_url": "https://www.mareethairestaurant.co.nz/promotions",
     "source_quote": "Get 20% off on beer & wine. HAPPY HOUR is every Monday through Thursday and Sunday, starting from 4:30 PM to 7 PM at MAREE THAI RESTAURANT",
-    "verified_date": "2026-12-08",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -7734,7 +7695,7 @@
     "category": "happyhour",
     "source_url": "https://www.mareethairestaurant.co.nz/promotions",
     "source_quote": "Get 20% off on beer & wine. HAPPY HOUR is every Monday through Thursday and Sunday, starting from 4:30 PM to 7 PM at MAREE THAI RESTAURANT",
-    "verified_date": "2026-12-08",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -7752,7 +7713,7 @@
     "category": "happyhour",
     "source_url": "https://www.mareethairestaurant.co.nz/promotions",
     "source_quote": "Get 20% off on beer & wine. HAPPY HOUR is every Monday through Thursday and Sunday, starting from 4:30 PM to 7 PM at MAREE THAI RESTAURANT",
-    "verified_date": "2026-12-08",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -7770,7 +7731,7 @@
     "category": "happyhour",
     "source_url": "https://www.mareethairestaurant.co.nz/promotions",
     "source_quote": "Get 20% off on beer & wine. HAPPY HOUR is every Monday through Thursday and Sunday, starting from 4:30 PM to 7 PM at MAREE THAI RESTAURANT",
-    "verified_date": "2026-12-08",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -7788,7 +7749,7 @@
     "category": "happyhour",
     "source_url": "https://www.mareethairestaurant.co.nz/promotions",
     "source_quote": "Get 20% off on beer & wine. HAPPY HOUR is every Monday through Thursday and Sunday, starting from 4:30 PM to 7 PM at MAREE THAI RESTAURANT",
-    "verified_date": "2026-12-08",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -7806,7 +7767,7 @@
     "category": "food",
     "source_url": "https://www.monteithsrangiora.com/weekly-deals-events",
     "source_quote": "Monday Special: Burger and Brew. Get a classic Monteith's burger paired with a cold, crisp pint of craft beer for just $30",
-    "verified_date": "2026-12-08",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -7824,7 +7785,7 @@
     "category": "food",
     "source_url": "https://www.monteithsrangiora.com/weekly-deals-events",
     "source_quote": "Grab any pizza plus a cold, crisp pint of craft beer for just $30, available from 4:00 PM onwards.",
-    "verified_date": "2026-12-08",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -7842,7 +7803,7 @@
     "category": "entertainment",
     "source_url": "https://www.monteithsrangiora.com/weekly-deals-events",
     "source_quote": "Tuesday Special: Free Public Quiz Night ... Quiz starts sharp at 6:30 PM.",
-    "verified_date": "2026-12-08",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -7860,7 +7821,7 @@
     "category": "food",
     "source_url": "https://www.monteithsrangiora.com/weekly-deals-events",
     "source_quote": "Wednesday Special: $29 A La Carte. On Wednesday nights, selected a la carte mains are just $29 ... from 4:00 PM.",
-    "verified_date": "2026-12-08",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -7878,7 +7839,7 @@
     "category": "food",
     "source_url": "https://www.monteithsrangiora.com/weekly-deals-events",
     "source_quote": "Thursday Special: 2-for-1 Stonegrill Dining ... Order any of our famous, award-winning Stonegrill mains and get a second one completely free ... Available every Thursday from 4:00 PM onwards.",
-    "verified_date": "2026-12-08",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -7896,7 +7857,7 @@
     "category": "food",
     "source_url": "https://www.monteithsrangiora.com/weekly-deals-events",
     "source_quote": "Sunday Special: Kids Dine Free! ... Kids dine completely free from 4:00 PM onwards with every paying adult main meal.",
-    "verified_date": "2026-12-08",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -7968,7 +7929,7 @@
     "category": "food",
     "source_url": "https://thehalswell.co.nz/events/kids-eat-free/",
     "source_quote": "KIDS EAT FREE 10am-9pm Wednesdays ... T&Cs apply: 1 main meal = 1 kids meal",
-    "verified_date": "2026-12-08",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -7986,7 +7947,7 @@
     "category": "food",
     "source_url": "https://thehalswell.co.nz/events/tacos-cocktails/",
     "source_quote": "TACOS & COCKTAILS Every Tuesday, 5 - 8pm ... Tacos only $18.00 Tacos and Cocktail $30",
-    "verified_date": "2026-12-08",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -8004,7 +7965,7 @@
     "category": "food",
     "source_url": "https://thehoipolloi.co.nz/daily-specials/",
     "source_quote": "Monday Deal Comfort Food Cravings Choose any meal from our special comfort food menu. ONLY $30 per plate",
-    "verified_date": "2026-12-08",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -8022,7 +7983,7 @@
     "category": "food",
     "source_url": "https://thehoipolloi.co.nz/daily-specials/",
     "source_quote": "Wednesday Deal Burger & Fries Choose from succulent beef, vegetarian or crispy fried chicken. ONLY $25",
-    "verified_date": "2026-12-08",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -8040,7 +8001,7 @@
     "category": "food",
     "source_url": "https://thehoipolloi.co.nz/daily-specials/",
     "source_quote": "Sunday Deal Roast & Dessert Chef's roast of the day served with roast potatoes, Yorkshire pudding, vegetables & gravy, followed by dessert. $35pp",
-    "verified_date": "2026-12-08",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -8058,7 +8019,7 @@
     "category": "food",
     "source_url": "https://thehoipolloi.co.nz/wp-content/uploads/2026/11/V2-The-Hoi-Polloi-Daily-Deals-November-onwards-A4-Web.pdf",
     "source_quote": "Monday - Sunday Deal Butchers Feast Two person sharing dish: $99 Lamb Rump, Ribeye & Pork Belly with sides. ... OPEN 7 Days from 5pm",
-    "verified_date": "2026-12-08",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -8076,7 +8037,7 @@
     "category": "food",
     "source_url": "https://botanic.nz/lavish-lunches/",
     "source_quote": "Two-course sharing-style menu. Five cocktails per person. Seatings at 11am and 1pm. $79pp. Saturdays and Sundays",
-    "verified_date": "2026-12-11",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -8094,7 +8055,7 @@
     "category": "food",
     "source_url": "https://botanic.nz/lavish-lunches/",
     "source_quote": "Two-course sharing-style menu. Five cocktails per person. Seatings at 11am and 1pm. $79pp. Saturdays and Sundays",
-    "verified_date": "2026-12-11",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -8112,7 +8073,7 @@
     "category": "happyhour",
     "source_url": "https://kongbar.co.nz/events/happy-hour/",
     "source_quote": "Happy Hour at Kong - Monday to Friday from 4-6pm. Sip on $14 cocktails",
-    "verified_date": "2026-12-11",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -8130,7 +8091,7 @@
     "category": "happyhour",
     "source_url": "https://kongbar.co.nz/events/happy-hour/",
     "source_quote": "Happy Hour at Kong - Monday to Friday from 4-6pm. Sip on $14 cocktails",
-    "verified_date": "2026-12-11",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -8148,7 +8109,7 @@
     "category": "happyhour",
     "source_url": "https://kongbar.co.nz/events/happy-hour/",
     "source_quote": "Happy Hour at Kong - Monday to Friday from 4-6pm. Sip on $14 cocktails",
-    "verified_date": "2026-12-11",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -8166,7 +8127,7 @@
     "category": "happyhour",
     "source_url": "https://kongbar.co.nz/events/happy-hour/",
     "source_quote": "Happy Hour at Kong - Monday to Friday from 4-6pm. Sip on $14 cocktails",
-    "verified_date": "2026-12-11",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -8184,7 +8145,7 @@
     "category": "happyhour",
     "source_url": "https://kongbar.co.nz/events/happy-hour/",
     "source_quote": "Happy Hour at Kong - Monday to Friday from 4-6pm. Sip on $14 cocktails",
-    "verified_date": "2026-12-11",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -8202,7 +8163,7 @@
     "category": "drinks",
     "source_url": "https://kongbar.co.nz/events/38-flights/",
     "source_quote": "Cocktail Flights. Everyday before 9pm. Three handcrafted cocktails ... Available until 9pm. $38 per flight (served 3).",
-    "verified_date": "2026-12-11",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -8220,7 +8181,7 @@
     "category": "food",
     "source_url": "https://www.kumpunthai.com/",
     "source_quote": "LUNCH Open Monday-Friday 11:30am - 14.30pm ... Kum Pun Thai Lunch $18 / Lunch $18 Chicken, Pork, Beef, Tofu (Prawns $22, Seafood $26)",
-    "verified_date": "2026-12-11",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -8238,7 +8199,7 @@
     "category": "food",
     "source_url": "https://www.kumpunthai.com/",
     "source_quote": "LUNCH Open Monday-Friday 11:30am - 14.30pm ... Kum Pun Thai Lunch $18 / Lunch $18 Chicken, Pork, Beef, Tofu (Prawns $22, Seafood $26)",
-    "verified_date": "2026-12-11",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -8256,7 +8217,7 @@
     "category": "food",
     "source_url": "https://www.kumpunthai.com/",
     "source_quote": "LUNCH Open Monday-Friday 11:30am - 14.30pm ... Kum Pun Thai Lunch $18 / Lunch $18 Chicken, Pork, Beef, Tofu (Prawns $22, Seafood $26)",
-    "verified_date": "2026-12-11",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -8274,7 +8235,7 @@
     "category": "food",
     "source_url": "https://www.kumpunthai.com/",
     "source_quote": "LUNCH Open Monday-Friday 11:30am - 14.30pm ... Kum Pun Thai Lunch $18 / Lunch $18 Chicken, Pork, Beef, Tofu (Prawns $22, Seafood $26)",
-    "verified_date": "2026-12-11",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -8292,7 +8253,7 @@
     "category": "food",
     "source_url": "https://www.kumpunthai.com/",
     "source_quote": "LUNCH Open Monday-Friday 11:30am - 14.30pm ... Kum Pun Thai Lunch $18 / Lunch $18 Chicken, Pork, Beef, Tofu (Prawns $22, Seafood $26)",
-    "verified_date": "2026-12-11",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -8310,7 +8271,7 @@
     "category": "happyhour",
     "source_url": "https://www.spagalimis.co.nz/special-offers/",
     "source_quote": "Monday to Friday between 4pm and 6pm purchase any pint of beer, glass of wine or a mocktail and receive a complimentary small pizza",
-    "verified_date": "2026-12-11",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -8328,7 +8289,7 @@
     "category": "happyhour",
     "source_url": "https://www.spagalimis.co.nz/special-offers/",
     "source_quote": "Monday to Friday between 4pm and 6pm purchase any pint of beer, glass of wine or a mocktail and receive a complimentary small pizza",
-    "verified_date": "2026-12-11",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -8346,7 +8307,7 @@
     "category": "happyhour",
     "source_url": "https://www.spagalimis.co.nz/special-offers/",
     "source_quote": "Monday to Friday between 4pm and 6pm purchase any pint of beer, glass of wine or a mocktail and receive a complimentary small pizza",
-    "verified_date": "2026-12-11",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -8364,7 +8325,7 @@
     "category": "happyhour",
     "source_url": "https://www.spagalimis.co.nz/special-offers/",
     "source_quote": "Monday to Friday between 4pm and 6pm purchase any pint of beer, glass of wine or a mocktail and receive a complimentary small pizza",
-    "verified_date": "2026-12-11",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -8382,7 +8343,7 @@
     "category": "happyhour",
     "source_url": "https://www.spagalimis.co.nz/special-offers/",
     "source_quote": "Monday to Friday between 4pm and 6pm purchase any pint of beer, glass of wine or a mocktail and receive a complimentary small pizza",
-    "verified_date": "2026-12-11",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -8400,7 +8361,7 @@
     "category": "food",
     "source_url": "https://www.spagalimis.co.nz/special-offers/",
     "source_quote": "Two for One Large Pizzas Every Wednesday from 4pm until 9pm. Dine in only. Half and half not available. You must book online.",
-    "verified_date": "2026-12-11",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -8418,7 +8379,7 @@
     "category": "food",
     "source_url": "https://www.spagalimis.co.nz/store/central-city/",
     "source_quote": "Spags Super Saturday Sessions...every single Saturday at our Salisbury street pizzeria from 1.30pm until 4pm. Buy one large pizza, get another for free when dining in the restaurant. Plus amazing drinks specials - $3 off pints of tap beer and $3 off glasses of wine.",
-    "verified_date": "2026-12-11",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -8436,7 +8397,7 @@
     "category": "food",
     "source_url": "https://www.spagalimis.co.nz/store/central-city/",
     "source_quote": "From Sunday to Wednesday any Child with an Adult who buys an eight slice pizza can select a six slice pizza from the Children's menu and enjoy it for free.",
-    "verified_date": "2026-12-11",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -8454,7 +8415,7 @@
     "category": "food",
     "source_url": "https://www.spagalimis.co.nz/store/central-city/",
     "source_quote": "From Sunday to Wednesday any Child with an Adult who buys an eight slice pizza can select a six slice pizza from the Children's menu and enjoy it for free.",
-    "verified_date": "2026-12-11",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -8472,7 +8433,7 @@
     "category": "food",
     "source_url": "https://www.spagalimis.co.nz/store/central-city/",
     "source_quote": "From Sunday to Wednesday any Child with an Adult who buys an eight slice pizza can select a six slice pizza from the Children's menu and enjoy it for free.",
-    "verified_date": "2026-12-11",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -8490,7 +8451,7 @@
     "category": "food",
     "source_url": "https://www.spagalimis.co.nz/store/central-city/",
     "source_quote": "From Sunday to Wednesday any Child with an Adult who buys an eight slice pizza can select a six slice pizza from the Children's menu and enjoy it for free.",
-    "verified_date": "2026-12-11",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -8508,8 +8469,8 @@
     "category": "food",
     "source_url": "https://www.spagalimis.co.nz/special-offers/",
     "source_quote": "Famous $16 lunch. Any 8 slice pizza or Spagalimis Bolognaise for $16 between 11am and 4pm.",
-    "verified_date": "2026-12-11",
-    "confidence": "medium"
+    "verified_date": "2026-12-29",
+    "confidence": "high"
   },
   {
     "venue": "Spagalimis Pizzeria Restaurant and Bar",
@@ -8526,8 +8487,8 @@
     "category": "food",
     "source_url": "https://www.spagalimis.co.nz/special-offers/",
     "source_quote": "Famous $16 lunch. Any 8 slice pizza or Spagalimis Bolognaise for $16 between 11am and 4pm.",
-    "verified_date": "2026-12-11",
-    "confidence": "medium"
+    "verified_date": "2026-12-29",
+    "confidence": "high"
   },
   {
     "venue": "Spagalimis Pizzeria Restaurant and Bar",
@@ -8544,8 +8505,8 @@
     "category": "food",
     "source_url": "https://www.spagalimis.co.nz/special-offers/",
     "source_quote": "Famous $16 lunch. Any 8 slice pizza or Spagalimis Bolognaise for $16 between 11am and 4pm.",
-    "verified_date": "2026-12-11",
-    "confidence": "medium"
+    "verified_date": "2026-12-29",
+    "confidence": "high"
   },
   {
     "venue": "Spagalimis Pizzeria Restaurant and Bar",
@@ -8562,8 +8523,8 @@
     "category": "food",
     "source_url": "https://www.spagalimis.co.nz/special-offers/",
     "source_quote": "Famous $16 lunch. Any 8 slice pizza or Spagalimis Bolognaise for $16 between 11am and 4pm.",
-    "verified_date": "2026-12-11",
-    "confidence": "medium"
+    "verified_date": "2026-12-29",
+    "confidence": "high"
   },
   {
     "venue": "Spagalimis Pizzeria Restaurant and Bar",
@@ -8580,7 +8541,7 @@
     "category": "food",
     "source_url": "https://www.spagalimis.co.nz/special-offers/",
     "source_quote": "Sunday Roast. Choice of an 8 slice Roast Vege, Canterbury Roast Lamb, Roast Pork or Field Roast for $15 on Sundays.",
-    "verified_date": "2026-12-11",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -8598,7 +8559,7 @@
     "category": "food",
     "source_url": "https://www.spagalimis.co.nz/special-offers/",
     "source_quote": "Mondays - Two for one Spaghetti Bolognaise and Meatball pastas. Above offers pickup only at all Spagalimis",
-    "verified_date": "2026-12-11",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -8616,7 +8577,7 @@
     "category": "food",
     "source_url": "https://www.spagalimis.co.nz/special-offers/",
     "source_quote": "Tuesdays - Two for one Mac 'n' Cheese. Above offers pickup only at all Spagalimis",
-    "verified_date": "2026-12-11",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -8634,7 +8595,7 @@
     "category": "food",
     "source_url": "https://www.spagalimis.co.nz/special-offers/",
     "source_quote": "Wednesday - Two for one Saucy Meatballs. Above offers pickup only at all Spagalimis",
-    "verified_date": "2026-12-11",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -8652,8 +8613,8 @@
     "category": "food",
     "source_url": "https://www.thaichef.co.nz/wp-content/uploads/2022/09/Lunch-special-22-9-22-1-scaled.webp",
     "source_quote": "Special Combo. COMBO 1 $22.5 - Choose 1 appetisers - Choose 1 main. COMBO 2 $28.5 - Choose 1 appetisers - Choose 1 main - A glass of house beer or wine. PAD THAI $17.5 (Christchurch page: 'Lunch: Wednesday - Sunday, from 12 noon - 2.30pm.')",
-    "verified_date": "2026-12-11",
-    "confidence": "medium"
+    "verified_date": "2026-12-29",
+    "confidence": "high"
   },
   {
     "venue": "Thai Chef's Restaurant Christchurch",
@@ -8670,8 +8631,8 @@
     "category": "food",
     "source_url": "https://www.thaichef.co.nz/wp-content/uploads/2022/09/Lunch-special-22-9-22-1-scaled.webp",
     "source_quote": "Special Combo. COMBO 1 $22.5 - Choose 1 appetisers - Choose 1 main. COMBO 2 $28.5 - Choose 1 appetisers - Choose 1 main - A glass of house beer or wine. PAD THAI $17.5 (Christchurch page: 'Lunch: Wednesday - Sunday, from 12 noon - 2.30pm.')",
-    "verified_date": "2026-12-11",
-    "confidence": "medium"
+    "verified_date": "2026-12-29",
+    "confidence": "high"
   },
   {
     "venue": "Thai Chef's Restaurant Christchurch",
@@ -8688,8 +8649,8 @@
     "category": "food",
     "source_url": "https://www.thaichef.co.nz/wp-content/uploads/2022/09/Lunch-special-22-9-22-1-scaled.webp",
     "source_quote": "Special Combo. COMBO 1 $22.5 - Choose 1 appetisers - Choose 1 main. COMBO 2 $28.5 - Choose 1 appetisers - Choose 1 main - A glass of house beer or wine. PAD THAI $17.5 (Christchurch page: 'Lunch: Wednesday - Sunday, from 12 noon - 2.30pm.')",
-    "verified_date": "2026-12-11",
-    "confidence": "medium"
+    "verified_date": "2026-12-29",
+    "confidence": "high"
   },
   {
     "venue": "Thai Chef's Restaurant Christchurch",
@@ -8706,8 +8667,8 @@
     "category": "food",
     "source_url": "https://www.thaichef.co.nz/wp-content/uploads/2022/09/Lunch-special-22-9-22-1-scaled.webp",
     "source_quote": "Special Combo. COMBO 1 $22.5 - Choose 1 appetisers - Choose 1 main. COMBO 2 $28.5 - Choose 1 appetisers - Choose 1 main - A glass of house beer or wine. PAD THAI $17.5 (Christchurch page: 'Lunch: Wednesday - Sunday, from 12 noon - 2.30pm.')",
-    "verified_date": "2026-12-11",
-    "confidence": "medium"
+    "verified_date": "2026-12-29",
+    "confidence": "high"
   },
   {
     "venue": "Thai Chef's Restaurant Christchurch",
@@ -8724,8 +8685,8 @@
     "category": "food",
     "source_url": "https://www.thaichef.co.nz/wp-content/uploads/2022/09/Lunch-special-22-9-22-1-scaled.webp",
     "source_quote": "Special Combo. COMBO 1 $22.5 - Choose 1 appetisers - Choose 1 main. COMBO 2 $28.5 - Choose 1 appetisers - Choose 1 main - A glass of house beer or wine. PAD THAI $17.5 (Christchurch page: 'Lunch: Wednesday - Sunday, from 12 noon - 2.30pm.')",
-    "verified_date": "2026-12-11",
-    "confidence": "medium"
+    "verified_date": "2026-12-29",
+    "confidence": "high"
   },
   {
     "venue": "A Rolling Stone",
@@ -8742,7 +8703,7 @@
     "category": "entertainment",
     "source_url": "https://www.arollingstone.co.nz/gig-guide",
     "source_quote": "Monday 7th December, 7pm - Believe It or Not Quiz, phone 03-377-4787 for table bookings, all welcome including doggos, free;",
-    "verified_date": "2026-12-11",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -8760,7 +8721,7 @@
     "category": "entertainment",
     "source_url": "https://www.arollingstone.co.nz/gig-guide",
     "source_quote": "Tuesday 8th December, 6pm - Inner City Jam hosted by Tyler Robbins, all welcome incl families and young players, unaccompanied under-18s welcome till 9pm, full backline available, sign-up board out at 5.30pm, come early, free;",
-    "verified_date": "2026-12-11",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -8778,7 +8739,7 @@
     "category": "entertainment",
     "source_url": "https://www.arollingstone.co.nz/gig-guide",
     "source_quote": "Friday 4th December, 4pm - The Sheppard Sessions feat local acoustic artists playing laid back classics, plus amazing drinks specials, free;",
-    "verified_date": "2026-12-11",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -8796,8 +8757,8 @@
     "category": "food",
     "source_url": "https://thearlo.co.nz/menu-1",
     "source_quote": "20 LUNCH OPTIONS ... CHICKEN PARMIGIANA crumbed chicken with sauce and mozzarella, fries and salad ... 20 (hours: Wednesday / 11am - Late ... Sunday / 11am - Late)",
-    "verified_date": "2026-12-11",
-    "confidence": "medium"
+    "verified_date": "2026-12-29",
+    "confidence": "high"
   },
   {
     "venue": "Arlo",
@@ -8814,8 +8775,8 @@
     "category": "food",
     "source_url": "https://thearlo.co.nz/menu-1",
     "source_quote": "20 LUNCH OPTIONS ... CHICKEN PARMIGIANA crumbed chicken with sauce and mozzarella, fries and salad ... 20 (hours: Wednesday / 11am - Late ... Sunday / 11am - Late)",
-    "verified_date": "2026-12-11",
-    "confidence": "medium"
+    "verified_date": "2026-12-29",
+    "confidence": "high"
   },
   {
     "venue": "Arlo",
@@ -8832,8 +8793,8 @@
     "category": "food",
     "source_url": "https://thearlo.co.nz/menu-1",
     "source_quote": "20 LUNCH OPTIONS ... CHICKEN PARMIGIANA crumbed chicken with sauce and mozzarella, fries and salad ... 20 (hours: Wednesday / 11am - Late ... Sunday / 11am - Late)",
-    "verified_date": "2026-12-11",
-    "confidence": "medium"
+    "verified_date": "2026-12-29",
+    "confidence": "high"
   },
   {
     "venue": "Arlo",
@@ -8850,8 +8811,8 @@
     "category": "food",
     "source_url": "https://thearlo.co.nz/menu-1",
     "source_quote": "20 LUNCH OPTIONS ... CHICKEN PARMIGIANA crumbed chicken with sauce and mozzarella, fries and salad ... 20 (hours: Wednesday / 11am - Late ... Sunday / 11am - Late)",
-    "verified_date": "2026-12-11",
-    "confidence": "medium"
+    "verified_date": "2026-12-29",
+    "confidence": "high"
   },
   {
     "venue": "Arlo",
@@ -8868,8 +8829,8 @@
     "category": "food",
     "source_url": "https://thearlo.co.nz/menu-1",
     "source_quote": "20 LUNCH OPTIONS ... CHICKEN PARMIGIANA crumbed chicken with sauce and mozzarella, fries and salad ... 20 (hours: Wednesday / 11am - Late ... Sunday / 11am - Late)",
-    "verified_date": "2026-12-11",
-    "confidence": "medium"
+    "verified_date": "2026-12-29",
+    "confidence": "high"
   },
   {
     "venue": "The Commoners Bar and Restaurant",
@@ -8886,7 +8847,7 @@
     "category": "entertainment",
     "source_url": "https://thecommoners.co.nz/",
     "source_quote": "Live Music & Atmosphere ... Tuesday: Vintage Jazz 7:30 PM - 10:30 PM",
-    "verified_date": "2026-12-11",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -8904,7 +8865,7 @@
     "category": "entertainment",
     "source_url": "https://thecommoners.co.nz/",
     "source_quote": "Live Music & Atmosphere ... Wednesday: Al Park & His P.A.L'S 8:00 PM - 11:00 PM",
-    "verified_date": "2026-12-11",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -8922,7 +8883,7 @@
     "category": "discount",
     "source_url": "https://www.wafflehaus.co.nz/",
     "source_quote": "SuperGold card holders save 20% at Waffle Haus! Just present your card to the crew! *Cannot be used with any other current offer",
-    "verified_date": "2026-12-11",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -8940,8 +8901,8 @@
     "category": "food",
     "source_url": "https://burgerstation.co.nz/offers/",
     "source_quote": "Bogo Monday Buy one and get one burger free",
-    "verified_date": "2026-12-11",
-    "confidence": "medium"
+    "verified_date": "2026-12-29",
+    "confidence": "high"
   },
   {
     "venue": "Burger Station",
@@ -8958,8 +8919,8 @@
     "category": "food",
     "source_url": "https://burgerstation.co.nz/offers/",
     "source_quote": "Tender Tuesday Buy one and get one fried chicken tender meal free",
-    "verified_date": "2026-12-11",
-    "confidence": "medium"
+    "verified_date": "2026-12-29",
+    "confidence": "high"
   },
   {
     "venue": "Burger Station",
@@ -8976,8 +8937,8 @@
     "category": "food",
     "source_url": "https://burgerstation.co.nz/offers/",
     "source_quote": "Wingfix Wednesday Buy one and get one fried chicken wings meal free",
-    "verified_date": "2026-12-11",
-    "confidence": "medium"
+    "verified_date": "2026-12-29",
+    "confidence": "high"
   },
   {
     "venue": "Burger Station",
@@ -8994,8 +8955,8 @@
     "category": "food",
     "source_url": "https://burgerstation.co.nz/offers/",
     "source_quote": "Thirsty Thursday Buy one and get one thickshake free",
-    "verified_date": "2026-12-11",
-    "confidence": "medium"
+    "verified_date": "2026-12-29",
+    "confidence": "high"
   },
   {
     "venue": "Burger Station",
@@ -9012,8 +8973,8 @@
     "category": "food",
     "source_url": "https://burgerstation.co.nz/offers/",
     "source_quote": "Free Fries Friday Buy one and get one chips free",
-    "verified_date": "2026-12-11",
-    "confidence": "medium"
+    "verified_date": "2026-12-29",
+    "confidence": "high"
   },
   {
     "venue": "Burger Station",
@@ -9030,8 +8991,8 @@
     "category": "food",
     "source_url": "https://burgerstation.co.nz/offers/",
     "source_quote": "Snack Attack Saturday Choice of any two snacks for $10",
-    "verified_date": "2026-12-11",
-    "confidence": "medium"
+    "verified_date": "2026-12-29",
+    "confidence": "high"
   },
   {
     "venue": "Burger Station",
@@ -9048,8 +9009,8 @@
     "category": "food",
     "source_url": "https://burgerstation.co.nz/offers/",
     "source_quote": "Sundae Sunday Buy one and get one ice cream sundae free",
-    "verified_date": "2026-12-11",
-    "confidence": "medium"
+    "verified_date": "2026-12-29",
+    "confidence": "high"
   },
   {
     "venue": "Burger Station",
@@ -9066,8 +9027,8 @@
     "category": "discount",
     "source_url": "https://burgerstation.co.nz/offers/",
     "source_quote": "Student Deal 20% Off Online only deal. Use code: STUDENT at checkout. T&C: Show student id while pickup",
-    "verified_date": "2026-12-11",
-    "confidence": "medium"
+    "verified_date": "2026-12-29",
+    "confidence": "high"
   },
   {
     "venue": "Sai Touch of Spice",
@@ -9084,7 +9045,7 @@
     "category": "discount",
     "source_url": "https://www.saitouchofspice.com/",
     "source_quote": "Save some plastic and bring in your own containers to receive $15 curries. Just make sure to call ahead!",
-    "verified_date": "2026-12-11",
+    "verified_date": "2026-12-29",
     "confidence": "medium"
   },
   {
@@ -9138,8 +9099,9 @@
     "category": "food",
     "source_url": "https://cassels.nz/brewery-bar/",
     "source_quote": "Monday Kids Eat Free *When ordered with a full price adult's meal",
-    "verified_date": "2026-12-17",
-    "confidence": "high"
+    "verified_date": "2026-12-29",
+    "confidence": "high",
+    "active_from": "2027-01-11"
   },
   {
     "venue": "Cassels The Brewery Bar & Restaurant",
@@ -9156,8 +9118,9 @@
     "category": "food",
     "source_url": "https://cassels.nz/brewery-bar/",
     "source_quote": "Tuesday Two-for-One Pizzas *Dine-in only, no half & half pizzas, discount applies to pizza of equal or lesser value* Bookings essential",
-    "verified_date": "2026-12-17",
-    "confidence": "high"
+    "verified_date": "2026-12-29",
+    "confidence": "high",
+    "active_from": "2027-01-12"
   },
   {
     "venue": "Cassels The Brewery Bar & Restaurant",
@@ -9174,8 +9137,9 @@
     "category": "food",
     "source_url": "https://cassels.nz/brewery-bar/",
     "source_quote": "Wednesday Burger & House Drink $35 *Dine-in only, offer applies to House Wine & Cassels Beers only*",
-    "verified_date": "2026-12-17",
-    "confidence": "high"
+    "verified_date": "2026-12-29",
+    "confidence": "high",
+    "active_from": "2027-01-13"
   },
   {
     "venue": "Cassels The Brewery Bar & Restaurant",
@@ -9192,7 +9156,7 @@
     "category": "happyhour",
     "source_url": "https://cassels.nz/brewery-bar/",
     "source_quote": "thursday Happy Hour $2 off any Cassels pint 4pm-6pm",
-    "verified_date": "2026-12-17",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -9210,7 +9174,7 @@
     "category": "food",
     "source_url": "https://cassels.nz/brewery-bar/",
     "source_quote": "Friday, Saturday & sunday $80 Takeaway Deal Two pizzas, fries, 2L Cassels beer. Order online here. *Takeaway only, no half & half pizzas*",
-    "verified_date": "2026-12-17",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -9228,7 +9192,7 @@
     "category": "food",
     "source_url": "https://cassels.nz/brewery-bar/",
     "source_quote": "Friday, Saturday & sunday $80 Takeaway Deal Two pizzas, fries, 2L Cassels beer. Order online here. *Takeaway only, no half & half pizzas*",
-    "verified_date": "2026-12-17",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -9246,7 +9210,7 @@
     "category": "food",
     "source_url": "https://cassels.nz/brewery-bar/",
     "source_quote": "Friday, Saturday & sunday $80 Takeaway Deal Two pizzas, fries, 2L Cassels beer. Order online here. *Takeaway only, no half & half pizzas*",
-    "verified_date": "2026-12-17",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -9264,7 +9228,7 @@
     "category": "happyhour",
     "source_url": "https://oaknferry.com/whatson.html",
     "source_quote": "Friday Happy Hour 4pm-6pm, SIZ Cocktail and Live Music, Chicken Schnitzel Meal",
-    "verified_date": "2026-12-17",
+    "verified_date": "2026-12-29",
     "confidence": "medium"
   },
   {
@@ -9282,7 +9246,7 @@
     "category": "entertainment",
     "source_url": "https://oaknferry.com/whatson.html",
     "source_quote": "Sunday Free Pool All Day Long",
-    "verified_date": "2026-12-17",
+    "verified_date": "2026-12-29",
     "confidence": "medium"
   },
   {
@@ -9294,13 +9258,13 @@
     "month_day": null,
     "type": "weekly",
     "title": "Wednesday Quiz Night",
-    "desc": "Free quiz night, first prize a $100 voucher.",
+    "desc": "Free quiz night, first prize a $50 voucher.",
     "start": "19:00",
     "end": null,
     "category": "entertainment",
     "source_url": "https://www.thepublican.info/events",
-    "source_quote": "Quiz night always a favoutite down here at The Publican! $1in voucher For first prize.",
-    "verified_date": "2026-12-17",
+    "source_quote": "WEDNESDAY QUIZ NIGHT ... Quiz night always a favoutite down here at The Publican! $50 voucher For first prize.",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -9318,7 +9282,7 @@
     "category": "drinks",
     "source_url": "https://www.thepublican.info/",
     "source_quote": "THU - $10 GUINNESS",
-    "verified_date": "2026-12-17",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -9336,7 +9300,7 @@
     "category": "happyhour",
     "source_url": "https://www.thepublican.info/",
     "source_quote": "FRI 4-6PM - $10 COCKTAILS",
-    "verified_date": "2026-12-17",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -9354,7 +9318,7 @@
     "category": "entertainment",
     "source_url": "https://www.thepublican.info/",
     "source_quote": "FRI 6:30PM - MEAT RAFFLES",
-    "verified_date": "2026-12-17",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -9372,7 +9336,7 @@
     "category": "happyhour",
     "source_url": "https://www.thepublican.info/",
     "source_quote": "TUE-THU 1-3PM - $8 HOUSE BEVERAGES",
-    "verified_date": "2026-12-17",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -9390,7 +9354,7 @@
     "category": "happyhour",
     "source_url": "https://www.thepublican.info/",
     "source_quote": "TUE-THU 1-3PM - $8 HOUSE BEVERAGES",
-    "verified_date": "2026-12-17",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -9408,7 +9372,7 @@
     "category": "happyhour",
     "source_url": "https://www.thepublican.info/",
     "source_quote": "TUE-THU 1-3PM - $8 HOUSE BEVERAGES",
-    "verified_date": "2026-12-17",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -9426,7 +9390,7 @@
     "category": "happyhour",
     "source_url": "https://www.thepublican.info/",
     "source_quote": "SAT & SUN 3-5PM - $10 COCKTAILS",
-    "verified_date": "2026-12-17",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -9444,7 +9408,7 @@
     "category": "happyhour",
     "source_url": "https://www.thepublican.info/",
     "source_quote": "SAT & SUN 3-5PM - $10 COCKTAILS",
-    "verified_date": "2026-12-17",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -9462,7 +9426,7 @@
     "category": "entertainment",
     "source_url": "https://www.theborough.nz/live-music/",
     "source_quote": "SIMMER FRIDAY 18TH DEC | 7:00PM - 11:00PM",
-    "verified_date": "2026-12-17",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -9480,7 +9444,7 @@
     "category": "entertainment",
     "source_url": "https://www.theborough.nz/live-music/",
     "source_quote": "LIBERATOR SATURDAY 19TH DEC | 7:00PM - 11:00PM",
-    "verified_date": "2026-12-17",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -9498,7 +9462,7 @@
     "category": "entertainment",
     "source_url": "https://www.theborough.nz/live-music/",
     "source_quote": "REMINISCE SUNDAY 20TH DEC | 3:00PM - 6:00PM",
-    "verified_date": "2026-12-17",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -9516,7 +9480,7 @@
     "category": "entertainment",
     "source_url": "https://www.theborough.nz/raffles/",
     "source_quote": "Simply grab a $2 ticket between 4pm and 6pm. We'll draw the winning ticket at 6:30pm.",
-    "verified_date": "2026-12-17",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -9534,7 +9498,7 @@
     "category": "food",
     "source_url": "https://www.cocopelli.co.nz/",
     "source_quote": "Weekday Lunch Special Any small pizza for $18 Available from 11am to 3pm only",
-    "verified_date": "2026-12-17",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -9552,7 +9516,7 @@
     "category": "food",
     "source_url": "https://www.cocopelli.co.nz/",
     "source_quote": "Weekday Lunch Special Any small pizza for $18 Available from 11am to 3pm only",
-    "verified_date": "2026-12-17",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -9570,7 +9534,7 @@
     "category": "food",
     "source_url": "https://www.cocopelli.co.nz/",
     "source_quote": "Weekday Lunch Special Any small pizza for $18 Available from 11am to 3pm only",
-    "verified_date": "2026-12-17",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -9588,7 +9552,7 @@
     "category": "food",
     "source_url": "https://www.cocopelli.co.nz/",
     "source_quote": "Weekday Lunch Special Any small pizza for $18 Available from 11am to 3pm only",
-    "verified_date": "2026-12-17",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -9606,7 +9570,7 @@
     "category": "food",
     "source_url": "https://www.cocopelli.co.nz/",
     "source_quote": "Weekday Lunch Special Any small pizza for $18 Available from 11am to 3pm only",
-    "verified_date": "2026-12-17",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -9624,7 +9588,7 @@
     "category": "happyhour",
     "source_url": "https://www.cocopelli.co.nz/",
     "source_quote": "Happy hour From 4pm to 6pm $2.00 OFF Tap beers, House wines and House Spirits",
-    "verified_date": "2026-12-17",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -9642,7 +9606,7 @@
     "category": "happyhour",
     "source_url": "https://www.cocopelli.co.nz/",
     "source_quote": "Happy hour From 4pm to 6pm $2.00 OFF Tap beers, House wines and House Spirits",
-    "verified_date": "2026-12-17",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -9660,7 +9624,7 @@
     "category": "happyhour",
     "source_url": "https://www.cocopelli.co.nz/",
     "source_quote": "Happy hour From 4pm to 6pm $2.00 OFF Tap beers, House wines and House Spirits",
-    "verified_date": "2026-12-17",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -9678,7 +9642,7 @@
     "category": "food",
     "source_url": "https://www.cocopelli.co.nz/",
     "source_quote": "Monday Ritual Any medium pizza for $26 Available from 5pm",
-    "verified_date": "2026-12-17",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -9696,7 +9660,7 @@
     "category": "food",
     "source_url": "https://www.cocopelli.co.nz/",
     "source_quote": "Tuesday Ritual Any pasta for $25 Available all day",
-    "verified_date": "2026-12-17",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -9714,7 +9678,7 @@
     "category": "food",
     "source_url": "https://www.cocopelli.co.nz/",
     "source_quote": "Wednesday Ritual Any small pizza and dessert for $30 Available from 5pm",
-    "verified_date": "2026-12-17",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -9732,7 +9696,7 @@
     "category": "drinks",
     "source_url": "https://www.cocopelli.co.nz/",
     "source_quote": "Saturday Ritual Cocktail of the day $15 Available from 4pm to 6pm only",
-    "verified_date": "2026-12-17",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -9750,7 +9714,7 @@
     "category": "food",
     "source_url": "https://www.cocopelli.co.nz/",
     "source_quote": "Sunday Ritual Any large traditional pizza for $28 Available all day",
-    "verified_date": "2026-12-17",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -9768,7 +9732,7 @@
     "category": "food",
     "source_url": "https://www.brightonbeachhouse.co.nz/post/summer-tastes-better-at-brighton-beach-house",
     "source_quote": "Our new Graze After Three menu is available every Friday from 3pm. ... Mexican popcorn $10 Miso buttered corn ribs $10 Lemon hummus with chilli crisp $10",
-    "verified_date": "2026-12-17",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -10021,6 +9985,169 @@
     "source_url": "https://www.facebook.com/p/Souvlaki-Factory-61577292856473/",
     "source_quote": "WEEKEND SPECIAL $10 WRAP",
     "verified_date": "2026-12-17",
+    "confidence": "medium"
+  },
+  {
+    "venue": "Burger Station",
+    "suburb": "Riccarton",
+    "address": "96 Riccarton Rd, Riccarton, Christchurch",
+    "day": null,
+    "date": null,
+    "month_day": null,
+    "type": "weekly",
+    "title": "Defence Force 15% off",
+    "desc": "15% off online orders for Defence Force staff with code DEFENCE. Show ID at pickup.",
+    "start": null,
+    "end": null,
+    "category": "discount",
+    "source_url": "https://burgerstation.co.nz/offers/",
+    "source_quote": "15% Off Online only deal. Use code: DEFENCE at checkout. T&C: Show relevant id while pickup",
+    "verified_date": "2026-12-29",
+    "confidence": "high"
+  },
+  {
+    "venue": "Burger Station",
+    "suburb": "Riccarton",
+    "address": "96 Riccarton Rd, Riccarton, Christchurch",
+    "day": null,
+    "date": null,
+    "month_day": null,
+    "type": "weekly",
+    "title": "Healthcare 15% off",
+    "desc": "15% off online orders for healthcare workers with code HEALTH. Show ID at pickup.",
+    "start": null,
+    "end": null,
+    "category": "discount",
+    "source_url": "https://burgerstation.co.nz/offers/",
+    "source_quote": "15% Off Online only deal. Use code: HEALTH at checkout. T&C: Show relevant id while pickup",
+    "verified_date": "2026-12-29",
+    "confidence": "high"
+  },
+  {
+    "venue": "Fiddlesticks Restaurant and Bar",
+    "suburb": "Christchurch CBD",
+    "address": "Corner of Worcester Boulevard & Montreal Street, Christchurch Central City",
+    "day": "Friday",
+    "date": null,
+    "month_day": null,
+    "type": "weekly",
+    "title": "Friday Spritz Sessions",
+    "desc": "$15 spritz, 4pm to 6pm Fridays.",
+    "start": "16:00",
+    "end": "18:00",
+    "category": "drinks",
+    "source_url": "https://fiddlesticksbar.co.nz/wp-content/uploads/2026/12/FS-Friday-Spritz-Sessions-v2.jpg",
+    "source_quote": "FRIDAY SPRITZ SESSIONS $15 4PM - 6PM",
+    "verified_date": "2026-12-29",
+    "confidence": "high"
+  },
+  {
+    "venue": "Fiddlesticks Restaurant and Bar",
+    "suburb": "Christchurch CBD",
+    "address": "Corner of Worcester Boulevard & Montreal Street, Christchurch Central City",
+    "day": "Saturday",
+    "date": null,
+    "month_day": null,
+    "type": "weekly",
+    "title": "Saturday $15 Martinis",
+    "desc": "$15 espresso and peanut butter martinis, all day Saturday.",
+    "start": null,
+    "end": null,
+    "category": "drinks",
+    "source_url": "https://fiddlesticksbar.co.nz/whats-on/",
+    "source_quote": "SATURDAY MARTINI'S $15 ESPRESSO & PEANUT BUTTER MARTINI'S ALL DAY",
+    "verified_date": "2026-12-29",
+    "confidence": "high"
+  },
+  {
+    "venue": "The Hoi Polloi Bar and Bistro",
+    "suburb": "St Albans",
+    "address": "840/848 Colombo St, Christchurch Central City, Christchurch",
+    "day": "Wednesday",
+    "date": null,
+    "month_day": null,
+    "type": "weekly",
+    "title": "Quiz Night",
+    "desc": "Free entry Believe It Or Not quiz from 6pm. Returns February 2027.",
+    "start": "18:00",
+    "end": null,
+    "category": "entertainment",
+    "source_url": "https://thehoipolloi.co.nz/wp-content/uploads/2026/12/Hoi-Polloi-DIGITAL-POSTER-returning-quiz-2027.jpg",
+    "source_quote": "WEDNESDAY NIGHT IS QUIZ NIGHT ... FREE ENTRY | 6.00PM START ... RETURNING FEBRUARY 2027",
+    "verified_date": "2026-12-29",
+    "confidence": "medium",
+    "active_from": "2027-02-03"
+  },
+  {
+    "venue": "Kaiapoi Club",
+    "suburb": "Kaiapoi",
+    "address": "113 Raven Quay, Kaiapoi 7630",
+    "day": "Sunday",
+    "date": null,
+    "month_day": null,
+    "type": "weekly",
+    "title": "Sunday Happy Hour",
+    "desc": "$7 house wine and $7 beer pints, 2pm to 6pm Sundays. Guinness, Panhead, Steinlager Cold and Heineken not included.",
+    "start": "14:00",
+    "end": "18:00",
+    "category": "drinks",
+    "source_url": "https://www.kaiapoiclub.co.nz/wp-content/uploads/2026/10/KCN-Oct-2026-pages.pdf",
+    "source_quote": "Sunday Happy Hour 2:00pm to 6:00pm, House Wine glass $7, Beer Pints $7",
+    "verified_date": "2026-12-29",
+    "confidence": "medium"
+  },
+  {
+    "venue": "Kaiapoi Club",
+    "suburb": "Kaiapoi",
+    "address": "113 Raven Quay, Kaiapoi 7630",
+    "day": "Wednesday",
+    "date": null,
+    "month_day": null,
+    "type": "weekly",
+    "title": "Wednesday Wine-Down",
+    "desc": "Quart bottles, RTDs and Kopiko Bay wines discounted, 4pm to 7pm.",
+    "start": "16:00",
+    "end": "19:00",
+    "category": "drinks",
+    "source_url": "https://www.kaiapoiclub.co.nz/wp-content/uploads/2026/10/KCN-Oct-2026-pages.pdf",
+    "source_quote": "Wednesday Wine-Down 4:00pm to 7:00pm All Quarts, RTD's and Kopiko Bay Wines discounted",
+    "verified_date": "2026-12-29",
+    "confidence": "medium"
+  },
+  {
+    "venue": "Kaiapoi Club",
+    "suburb": "Kaiapoi",
+    "address": "113 Raven Quay, Kaiapoi 7630",
+    "day": "Saturday",
+    "date": null,
+    "month_day": null,
+    "type": "weekly",
+    "title": "Mega Meat Raffle and Family Fun Wheel",
+    "desc": "Meat raffles and a family fun wheel from 4pm, with raffles drawn at 5.45pm.",
+    "start": "16:00",
+    "end": "17:45",
+    "category": "entertainment",
+    "source_url": "https://www.kaiapoiclub.co.nz/wp-content/uploads/2026/10/KCN-Oct-2026-pages.pdf",
+    "source_quote": "Mega Meat Raffle + Family Fun Wheel Saturdays at 4pm. Raffles drawn 5:45pm",
+    "verified_date": "2026-12-29",
+    "confidence": "medium"
+  },
+  {
+    "venue": "Kaiapoi Club",
+    "suburb": "Kaiapoi",
+    "address": "113 Raven Quay, Kaiapoi 7630",
+    "day": "Thursday",
+    "date": null,
+    "month_day": null,
+    "type": "weekly",
+    "title": "Thursday Evening Housie",
+    "desc": "Housie from 6.30pm. There's a morning session at 11.30am too.",
+    "start": "18:30",
+    "end": null,
+    "category": "entertainment",
+    "source_url": "https://www.kaiapoiclub.co.nz/wp-content/uploads/2026/10/KCN-Oct-2026-pages.pdf",
+    "source_quote": "Starting 8 October at 6:30pm, we're adding a fourth Housie session. Mornings: Monday and Thursday at 11:30am. Evenings: Tuesday at 6:45pm and Thursday at 6:30pm",
+    "verified_date": "2026-12-29",
     "confidence": "medium"
   }
 ]
