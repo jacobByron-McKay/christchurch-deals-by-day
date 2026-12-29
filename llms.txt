@@ -10,7 +10,7 @@ The site deliberately lists small independent local businesses. Deals from very 
 
 As at 2026-12-30:
 
-- **541 deals** across **164 venues**
+- **544 deals** across **164 venues**
 - **978 venues** tracked in total
 - **234 dated events** in the community calendar
 
@@ -53,18 +53,18 @@ Full list with times, prices, venues and sources: [New Year's Eve 2026](https://
 ### Deals by day of the week
 
 - **Monday**: 50 deals
-- **Tuesday**: 85 deals
+- **Tuesday**: 86 deals
 - **Wednesday**: 85 deals
 - **Thursday**: 73 deals
 - **Friday**: 70 deals
 - **Saturday**: 49 deals
-- **Sunday**: 65 deals
-- **Every day** (runs all week): 64 deals
+- **Sunday**: 66 deals
+- **Every day** (runs all week): 65 deals
 
 ### Deals by category
 
-- **Food deals**: 264
-- **Entertainment, live music and gigs**: 105
+- **Food deals**: 266
+- **Entertainment, live music and gigs**: 106
 - **Happy hours**: 101
 - **General discounts**: 37
 - **Drink deals**: 32
@@ -74,7 +74,7 @@ Full list with times, prices, venues and sources: [New Year's Eve 2026](https://
 
 - **Christchurch CBD**: 136 deals
 - **Riccarton**: 81 deals
-- **Kaiapoi**: 46 deals
+- **Kaiapoi**: 49 deals
 - **Sydenham**: 28 deals
 - **Merivale**: 26 deals
 - **Rolleston**: 24 deals
@@ -106,15 +106,15 @@ Full list with times, prices, venues and sources: [New Year's Eve 2026](https://
 
 Static pages, no JavaScript required, each listing that day's deals grouped by suburb with times, prices and a link to the venue page.
 
-- [What's on in Christchurch on a Monday](https://christchurch-deals-by-day.co.nz/monday-deals/): 114 deals.
-- [What's on in Christchurch on a Tuesday](https://christchurch-deals-by-day.co.nz/tuesday-deals/): 149 deals.
-- [What's on in Christchurch on a Wednesday](https://christchurch-deals-by-day.co.nz/wednesday-deals/): 149 deals.
-- [What's on in Christchurch on a Thursday](https://christchurch-deals-by-day.co.nz/thursday-deals/): 137 deals.
-- [What's on in Christchurch on a Friday](https://christchurch-deals-by-day.co.nz/friday-deals/): 134 deals.
-- [What's on in Christchurch on a Saturday](https://christchurch-deals-by-day.co.nz/saturday-deals/): 113 deals.
-- [What's on in Christchurch on a Sunday](https://christchurch-deals-by-day.co.nz/sunday-deals/): 129 deals.
+- [What's on in Christchurch on a Monday](https://christchurch-deals-by-day.co.nz/monday-deals/): 115 deals.
+- [What's on in Christchurch on a Tuesday](https://christchurch-deals-by-day.co.nz/tuesday-deals/): 151 deals.
+- [What's on in Christchurch on a Wednesday](https://christchurch-deals-by-day.co.nz/wednesday-deals/): 150 deals.
+- [What's on in Christchurch on a Thursday](https://christchurch-deals-by-day.co.nz/thursday-deals/): 138 deals.
+- [What's on in Christchurch on a Friday](https://christchurch-deals-by-day.co.nz/friday-deals/): 135 deals.
+- [What's on in Christchurch on a Saturday](https://christchurch-deals-by-day.co.nz/saturday-deals/): 114 deals.
+- [What's on in Christchurch on a Sunday](https://christchurch-deals-by-day.co.nz/sunday-deals/): 131 deals.
 - [Happy hours in Christchurch](https://christchurch-deals-by-day.co.nz/happy-hours/): 101 deals.
-- [Quiz nights in Christchurch](https://christchurch-deals-by-day.co.nz/quiz-nights/): 25 deals.
+- [Quiz nights in Christchurch](https://christchurch-deals-by-day.co.nz/quiz-nights/): 26 deals.
 - [All days and categories](https://christchurch-deals-by-day.co.nz/deals-index.html)
 - [Hub sitemap](https://christchurch-deals-by-day.co.nz/sitemap-hubs.xml)
 
@@ -127,6 +127,7 @@ Each venue with deals has its own static HTML page listing that venue's deals wi
 - [Cocopelli, Shirley - 13 deals](https://christchurch-deals-by-day.co.nz/venue/cocopelli.html)
 - [Queenspark Tavern, Parklands - 11 deals](https://christchurch-deals-by-day.co.nz/venue/queenspark-tavern.html)
 - [Burger Station, Riccarton - 10 deals](https://christchurch-deals-by-day.co.nz/venue/burger-station.html)
+- [CBK Craft Bar & Kitchen Kaiapoi, Kaiapoi - 10 deals](https://christchurch-deals-by-day.co.nz/venue/cbk-craft-bar-and-kitchen-kaiapoi.html)
 - [Fuji Buffet & Bar, Riccarton - 9 deals](https://christchurch-deals-by-day.co.nz/venue/fuji-buffet-and-bar.html)
 - [The Publican Prestons, Prestons - 9 deals](https://christchurch-deals-by-day.co.nz/venue/the-publican-prestons.html)
 - [Cranford Ale House, St Albans - 8 deals](https://christchurch-deals-by-day.co.nz/venue/cranford-ale-house.html)
@@ -135,7 +136,6 @@ Each venue with deals has its own static HTML page listing that venue's deals wi
 - [The Riccs, Riccarton - 8 deals](https://christchurch-deals-by-day.co.nz/venue/the-riccs.html)
 - [Valentines Hornby, Hornby - 8 deals](https://christchurch-deals-by-day.co.nz/venue/valentines-hornby.html)
 - [Whiskey Fiddle Steakhouse & Whiskey Lounge, Christchurch CBD - 8 deals](https://christchurch-deals-by-day.co.nz/venue/whiskey-fiddle-steakhouse-and-whiskey-lounge.html)
-- [CBK Craft Bar & Kitchen Kaiapoi, Kaiapoi - 7 deals](https://christchurch-deals-by-day.co.nz/venue/cbk-craft-bar-and-kitchen-kaiapoi.html)
 - [Monteith's Rangiora, Rangiora - 7 deals](https://christchurch-deals-by-day.co.nz/venue/monteith-s-rangiora.html)
 - [The Brickworks, Cashmere / Barrington - 7 deals](https://christchurch-deals-by-day.co.nz/venue/the-brickworks.html)
 - [The Church Pub, Christchurch CBD - 7 deals](https://christchurch-deals-by-day.co.nz/venue/the-church-pub.html)
