@@ -62,7 +62,8 @@
     {"@type": "Place", "name": "Sumner, Christchurch"},
     {"@type": "Place", "name": "Lyttelton, Christchurch"},
     {"@type": "Place", "name": "Rolleston, Selwyn"},
-    {"@type": "Place", "name": "Rangiora, Waimakariri"}
+    {"@type": "Place", "name": "Rangiora, Waimakariri"},
+    {"@type": "Place", "name": "Kaiapoi, Waimakariri"}
   ]
 }
 </script>
@@ -1057,7 +1058,12 @@ const SUBURB_REGIONS = [
     "Linwood", "Bromley", "Woolston", "Ferrymead / Redcliffs", "Sumner", "Lyttelton"
   ]},
   { region: "South & outer", label: "South/Outer", suburbs: [
-    "Cashmere / Barrington", "Hornby", "Halswell", "Rolleston", "Rangiora", "Kaiapoi"
+    "Cashmere / Barrington", "Hornby", "Halswell", "Rolleston"
+  ]},
+  // Kaiapoi and Rangiora are north of the Waimakariri, in Waimakariri District. Locals call it
+  // North Canterbury, not Christchurch, so they get their own button.
+  { region: "North Canterbury", label: "North Canterbury", suburbs: [
+    "Kaiapoi", "Rangiora"
   ]}
 ];
 const DEFAULT_REGION = "Central City";
@@ -2735,7 +2741,10 @@ loadData().then(() => {
           <option>Parklands</option><option>Prestons</option><option>Marshland</option><option>North New Brighton</option><option>New Brighton</option><option>South New Brighton</option><option>Burwood</option><option>Avondale</option><option>Bexley</option><option>Aranui</option><option>Wainoni</option><option>Dallington</option><option>Avonside</option><option>Shirley</option><option>Richmond</option><option>Linwood</option><option>Bromley</option><option>Woolston</option><option>Ferrymead / Redcliffs</option><option>Sumner</option><option>Lyttelton</option>
         </optgroup>
         <optgroup label="South &amp; outer">
-          <option>Cashmere / Barrington</option><option>Hornby</option><option>Halswell</option><option>Rolleston</option><option>Rangiora</option><option>Kaiapoi</option>
+          <option>Cashmere / Barrington</option><option>Hornby</option><option>Halswell</option><option>Rolleston</option>
+        </optgroup>
+        <optgroup label="North Canterbury">
+          <option>Kaiapoi</option><option>Rangiora</option>
         </optgroup>
         <option>Not sure</option>
       </select>
