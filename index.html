@@ -1908,9 +1908,9 @@ function suburbsFromLink() {
   try {
     const q = new URLSearchParams(location.search);
     raw = q.getAll("suburb").join(",");
-    // The Kaiapoi Facebook post (30 Dec 2026) links to the plain home page. Until 13 January, people who
+    // The Kaiapoi Facebook post (30 Dec 2026) links to the plain home page. Until midday 31 December, people who
     // tap through from Facebook without a suburb in the link start on Kaiapoi.
-    if (!raw && location.pathname === "/" && !location.hash && Date.now() < Date.parse("2027-01-13T00:00:00+13:00")
+    if (!raw && location.pathname === "/" && !location.hash && Date.now() < Date.parse("2026-12-31T12:00:00+13:00")
         && (q.has("fbclid") || /(^|\.)facebook\.com$/.test(document.referrer ? new URL(document.referrer).hostname : ""))) raw = "Kaiapoi";
   } catch (e) { return []; }
   if (!raw) return [];
